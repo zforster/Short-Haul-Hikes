@@ -1,7 +1,8 @@
 # Destinations shown on the homepage map.
 # hours: travel time from London (used to place the pin between the rings)
 # flight: true puts the pin on the outer "short flight" ring instead
-# angle: direction from London in degrees. 0 = east, 90 = south, 180 = west, 270 = north
+# angle: direction from London in degrees. 0 = east, 90 = south, 180 = west, 270 = north.
+#        Use the real bearing (compass bearing minus 90), nudged a little if labels collide.
 # country: shown in small text under the name
 # label: which side of the pin the label sits on (left, right, above, below)
 # link: the page the pin opens. Leave it out, or point it at a page that doesn't
@@ -10,7 +11,7 @@
   country: England
   how: 1.5 hrs by train
   hours: 1.5
-  angle: 60
+  angle: 83
   label: right
   link: /regions/south-downs
 
@@ -18,9 +19,17 @@
   country: England
   how: 3 hrs by train
   hours: 3
-  angle: 285
+  angle: 242
   label: right
   link: /regions/peak-district
+
+- name: Dartmoor
+  country: England
+  how: 4 hrs by car
+  hours: 4
+  angle: 162
+  label: left
+  link: /regions/dartmoor
 
 - name: Brecon Beacons
   country: Wales
@@ -50,6 +59,6 @@
   country: Montenegro
   how: Short flight
   flight: true
-  angle: 58
+  angle: 50
   label: left
   link: /countries/montenegro
