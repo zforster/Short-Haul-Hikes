@@ -1,0 +1,17 @@
+{{ define "main" }}
+<section class="wrap page-body">
+  <header class="page-head">
+    <h1>{{ .Title }}</h1>
+  </header>
+  <ul class="term-grid">
+    {{ range .Data.Terms.Alphabetical }}
+      <li>
+        <a href="{{ .Page.RelPermalink }}">
+          <span class="term-grid__name">{{ .Page.Title }}</span>
+          <span class="term-grid__count">{{ .Count }} {{ cond (eq .Count 1) "trip" "trips" }}</span>
+        </a>
+      </li>
+    {{ end }}
+  </ul>
+</section>
+{{ end }}

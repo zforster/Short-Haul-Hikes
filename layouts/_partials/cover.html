@@ -1,0 +1,21 @@
+{{/* Cover photo from the page bundle (any file named cover.*). Falls back to a contour pattern
+     so trips without photos still look deliberate. Context: dict "page" "class" ["size"] */}}
+{{ $page := .page }}
+{{ $class := .class | default "cover" }}
+{{ with $page.Resources.GetMatch "cover*" }}
+  {{ $sm := .Resize "800x webp q78" }}
+  {{ $md := .Resize "1400x webp q78" }}
+  {{ $lg := .Resize "2200x webp q76" }}
+  <figure class="{{ $class }}">
+    <img src="{{ $md.RelPermalink }}"
+         srcset="{{ $sm.RelPermalink }} 800w, {{ $md.RelPermalink }} 1400w, {{ $lg.RelPermalink }} 2200w"
+         sizes="(min-width: 1200px) 1200px, 100vw"
+         width="{{ $md.Width }}" height="{{ $md.Height }}"
+         alt="{{ $page.Params.cover_alt | default $page.Title }}" loading="eager" decoding="async">
+    {{ with $page.Params.cover_caption }}<figcaption>{{ . }}</figcaption>{{ end }}
+  </figure>
+{{ else }}
+  {{ $h := hash.FNV32a $page.Title }}
+  <div class="{{ $class }} {{ $class }}--contours" aria-hidden="true"
+       style="--cx: {{ mod $h 100 }}%; --cy: {{ mod (div $h 100) 100 }}%;"></div>
+{{ end }}

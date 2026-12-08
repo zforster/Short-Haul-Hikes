@@ -1,0 +1,50 @@
+{{ define "bodyclass" }}trip{{ end }}
+{{ define "main" }}
+<article class="trip">
+  <header class="trip-head wrap">
+    <p class="trip-head__where">
+      {{ with .GetTerms "trails" }}{{ range $i, $t := . }}{{ if $i }}, {{ end }}<a href="{{ $t.RelPermalink }}">{{ $t.LinkTitle }}</a>{{ end }}{{ end }}
+      {{ with .GetTerms "regions" }} in {{ range $i, $t := . }}{{ if $i }} and {{ end }}<a href="{{ $t.RelPermalink }}">{{ $t.LinkTitle }}</a>{{ end }}{{ end }}{{ with .GetTerms "countries" }}, {{ range $i, $t := . }}{{ if $i }} and {{ end }}<a href="{{ $t.RelPermalink }}">{{ $t.LinkTitle }}</a>{{ end }}{{ end }}
+    </p>
+    <h1 class="trip-head__title">{{ .Title }}</h1>
+    {{ with .Description }}<p class="trip-head__dek">{{ . }}</p>{{ end }}
+    <p class="trip-head__date">Hiked <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2006" }}</time>{{ with .Params.company }}, {{ . }}{{ end }}</p>
+  </header>
+
+  <div class="wrap">
+    {{ partial "ticket.html" . }}
+  </div>
+
+  {{ if or (.Resources.GetMatch "cover*") (not .Params.gpx) }}
+    {{ partial "cover.html" (dict "page" . "class" "trip-cover") }}
+  {{ end }}
+
+  {{ partial "route-map.html" . }}
+
+  <div class="wrap trip-body">
+    <div class="prose">
+      {{ .Content }}
+    </div>
+
+    {{ with .Params.plan }}
+    <aside class="plan" aria-labelledby="plan-title">
+      <h2 id="plan-title">Plan it yourself</h2>
+      <dl>
+        {{ with .getting_there }}<dt>Getting there</dt><dd>{{ . | markdownify }}</dd>{{ end }}
+        {{ with .getting_back }}<dt>Getting back</dt><dd>{{ . | markdownify }}</dd>{{ end }}
+        {{ with .sleeping }}<dt>Where to sleep</dt><dd>{{ . | markdownify }}</dd>{{ end }}
+        {{ with .food }}<dt>Food and water</dt><dd>{{ . | markdownify }}</dd>{{ end }}
+        {{ with .maps }}<dt>Maps</dt><dd>{{ . | markdownify }}</dd>{{ end }}
+        {{ with .cost }}<dt>Rough cost</dt><dd>{{ . | markdownify }}</dd>{{ end }}
+        {{ with .tip }}<dt>If I did it again</dt><dd>{{ . | markdownify }}</dd>{{ end }}
+      </dl>
+      {{ with $.Params.gpx }}{{ with $.Resources.Get . }}
+      <a class="button plan__gpx" href="{{ .RelPermalink }}" download>Download the GPX</a>
+      {{ end }}{{ end }}
+    </aside>
+    {{ end }}
+  </div>
+
+  {{ partial "trip-nav.html" . }}
+</article>
+{{ end }}

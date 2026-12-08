@@ -1,0 +1,10 @@
+<footer class="site-footer">
+  <div class="wrap site-footer__inner">
+    <ul class="site-footer__links">
+      {{ with site.Params.instagram }}<li><a href="https://www.instagram.com/{{ . }}/">Instagram</a></li>{{ end }}
+      <li><a href="{{ "index.xml" | relURL }}">RSS feed</a></li>
+      <li><a href="{{ (site.GetPage "/about").RelPermalink }}">About</a></li>
+    </ul>
+    <p class="site-footer__small">Maps &copy; OpenStreetMap contributors, OpenTopoMap (CC-BY-SA). &copy; {{ now.Year }} {{ site.Title }}.</p>
+  </div>
+</footer>

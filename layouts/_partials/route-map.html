@@ -1,0 +1,23 @@
+{{/* Route map and elevation profile from a GPX file in the page bundle.
+     Set `gpx: route.gpx` in front matter. Works with any GPX exported from OS Maps, Komoot, Strava or a watch. */}}
+{{ with .Params.gpx }}
+  {{ with $.Resources.Get . }}
+  <section class="route wrap" aria-label="Route map">
+    <div class="route__map" data-gpx="{{ .RelPermalink }}" role="img" aria-label="Map of the route for {{ $.Title }}"></div>
+    <figure class="route__profile" data-profile-for="{{ .RelPermalink }}">
+      <figcaption>Height along the route</figcaption>
+      <svg class="route__svg" viewBox="0 0 1000 160" preserveAspectRatio="none" aria-hidden="true"></svg>
+      <div class="route__axis"><span class="route__min"></span><span class="route__max"></span></div>
+    </figure>
+    <p class="route__download"><a href="{{ .RelPermalink }}" download>Download the GPX</a></p>
+  </section>
+  {{ $lcss := resources.Get "vendor/leaflet.css" | minify | fingerprint }}
+  {{ $ljs := resources.Get "vendor/leaflet.js" | fingerprint }}
+  {{ $js := resources.Get "js/route.js" | js.Build (dict "minify" true) | fingerprint }}
+  <link rel="stylesheet" href="{{ $lcss.RelPermalink }}">
+  <script src="{{ $ljs.RelPermalink }}" defer></script>
+  <script src="{{ $js.RelPermalink }}" defer></script>
+  {{ else }}
+    {{ warnf "GPX file %q not found in page bundle for %s" . $.File.Path }}
+  {{ end }}
+{{ end }}

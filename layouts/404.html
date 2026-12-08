@@ -1,0 +1,7 @@
+{{ define "main" }}
+<section class="wrap page-body not-found">
+  <h1>Wrong turn</h1>
+  <p class="page-head__dek">There's no page at this address. It may have moved, or the link had a typo.</p>
+  <p><a class="button" href="{{ "/" | relURL }}">Back to the start</a> or <a href="{{ (site.GetPage "/trips").RelPermalink }}">browse every trip</a>.</p>
+</section>
+{{ end }}

@@ -1,0 +1,10 @@
+{{ define "main" }}
+<section class="wrap page-body">
+  <header class="page-head">
+    <h1>{{ .Title }}</h1>
+  </header>
+  {{ with .Content }}<div class="prose">{{ . }}</div>{{ end }}
+
+  <div class="cards">{{ range .Pages }}{{ partial "trip-card.html" . }}{{ end }}</div>
+</section>
+{{ end }}

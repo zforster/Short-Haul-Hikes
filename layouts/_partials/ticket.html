@@ -1,0 +1,35 @@
+{{/* The trip summary, laid out like a rail ticket. Every field is optional. */}}
+{{ $p := .Params }}
+<section class="ticket" aria-label="Trip summary">
+  <div class="ticket__main">
+    <div class="ticket__route">
+      <div>
+        <span class="ticket__label">From</span>
+        <span class="ticket__place">{{ $p.depart | default "London" }}</span>
+      </div>
+      <svg class="ticket__arrow" viewBox="0 0 48 12" aria-hidden="true"><path d="M0 6h44M38 1l6 5-6 5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+      <div>
+        <span class="ticket__label">Start hiking at</span>
+        <span class="ticket__place">{{ $p.start }}</span>
+      </div>
+      {{ with $p.finish }}
+      <svg class="ticket__arrow" viewBox="0 0 48 12" aria-hidden="true"><path d="M0 6h44M38 1l6 5-6 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-dasharray="3 3"/></svg>
+      <div>
+        <span class="ticket__label">Finish at</span>
+        <span class="ticket__place">{{ . }}</span>
+      </div>
+      {{ end }}
+    </div>
+    <dl class="ticket__facts">
+      {{ with $p.leave }}<div><dt>Leave</dt><dd>{{ . }}</dd></div>{{ end }}
+      {{ with $p.nights }}<div><dt>Nights</dt><dd>{{ . }}</dd></div>{{ end }}
+      {{ with $p.distance_km }}<div><dt>Distance</dt><dd>{{ . }} km</dd></div>{{ end }}
+      {{ with $p.ascent_m }}<div><dt>Ascent</dt><dd>{{ . }} m</dd></div>{{ end }}
+      {{ with $p.transport }}<div><dt>Travel</dt><dd>{{ delimit . " and " }}</dd></div>{{ end }}
+      {{ with $p.stays }}<div><dt>Slept in</dt><dd>{{ delimit . " and " }}</dd></div>{{ end }}
+    </dl>
+  </div>
+  <div class="ticket__stub" aria-hidden="true">
+    <span class="ticket__stub-type">{{ with $p.lengths }}{{ index . 0 }}{{ else }}Weekend{{ end }}</span>
+  </div>
+</section>

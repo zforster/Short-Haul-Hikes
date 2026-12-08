@@ -1,0 +1,53 @@
+baseURL = "https://shorthaulhikes.com/"
+locale = "en-GB"
+title = "Short Haul Hikes"
+enableRobotsTXT = true
+removePathAccents = true
+summaryLength = 40
+capitalizeListTitles = false
+titleCaseStyle = "none"
+
+[params]
+  description = "Long-weekend hiking trips from London: hills a train ride away and trails across Europe a short flight away. Routes, logistics and honest trip reports."
+  tagline = "Big hikes. Long weekends. Light on annual leave."
+  instagram = "shorthaulhikes"
+
+[taxonomies]
+  country = "countries"
+  region = "regions"
+  trail = "trails"
+  stay = "stays"
+  length = "lengths"
+  transport = "transport"
+
+[menus]
+  [[menus.main]]
+    name = "Trips"
+    pageRef = "/trips"
+    weight = 10
+  [[menus.main]]
+    name = "Countries"
+    pageRef = "/countries"
+    weight = 30
+  [[menus.main]]
+    name = "About"
+    pageRef = "/about"
+    weight = 40
+
+[markup.goldmark.renderer]
+  unsafe = true
+
+[markup.goldmark.parser.attribute]
+  block = true
+
+[imaging]
+  resampleFilter = "Lanczos"
+  [imaging.webp]
+    quality = 80
+
+[outputs]
+  home = ["HTML", "RSS"]
+  section = ["HTML", "RSS"]
+
+[sitemap]
+  changeFreq = "weekly"

@@ -1,0 +1,22 @@
+{{/* A trip as a photo card. Uses the trip's cover photo, or a contour pattern if it has none. */}}
+<a class="card" href="{{ .RelPermalink }}">
+  {{ with .Resources.GetMatch "cover*" }}
+    {{ $img := .Fill "800x500 Center webp q78" }}
+    <img class="card__img" src="{{ $img.RelPermalink }}" width="{{ $img.Width }}" height="{{ $img.Height }}" alt="" loading="lazy" decoding="async">
+  {{ else }}
+    {{ $h := hash.FNV32a .Title }}
+    <div class="card__img card__img--contours" style="--cx: {{ mod $h 100 }}%; --cy: {{ mod (div $h 100) 100 }}%;" aria-hidden="true"></div>
+  {{ end }}
+  <div class="card__body">
+    <span class="card__where">
+      {{- with .GetTerms "regions" }}{{ range $i, $t := . }}{{ if $i }} and {{ end }}{{ $t.LinkTitle }}{{ end }}{{ end -}}
+      {{- with .GetTerms "countries" }}, {{ range $i, $t := . }}{{ if $i }} and {{ end }}{{ $t.LinkTitle }}{{ end }}{{ end -}}
+    </span>
+    <span class="card__title">{{ .Title }}</span>
+    <span class="card__facts">
+      {{ with .Params.lengths }}<span>{{ index . 0 }}</span>{{ end }}
+      {{ with .Params.transport }}<span>{{ delimit . " and " }}</span>{{ end }}
+      {{ with .Params.stays }}<span>{{ index . 0 }}</span>{{ end }}
+    </span>
+  </div>
+</a>

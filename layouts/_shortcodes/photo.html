@@ -1,0 +1,17 @@
+{{/* Responsive photo from the page bundle.
+  Usage: {{< photo src="ridge.jpg" alt="Looking west along the ridge" caption="Saturday, late afternoon" wide="true" >}} */}}
+{{ $src := .Get "src" }}
+{{ $alt := .Get "alt" | default "" }}
+{{ $wide := eq (.Get "wide") "true" }}
+{{ with .Page.Resources.Get $src }}
+  {{ $sm := .Resize "700x webp q78" }}
+  {{ $lg := .Resize "1600x webp q78" }}
+  <figure class="photo{{ if $wide }} photo--wide{{ end }}">
+    <img src="{{ $sm.RelPermalink }}" srcset="{{ $sm.RelPermalink }} 700w, {{ $lg.RelPermalink }} 1600w"
+         sizes="{{ if $wide }}(min-width: 1100px) 1100px, 100vw{{ else }}(min-width: 700px) 680px, 100vw{{ end }}"
+         width="{{ $sm.Width }}" height="{{ $sm.Height }}" alt="{{ $alt }}" loading="lazy" decoding="async">
+    {{ with $.Get "caption" }}<figcaption>{{ . | markdownify }}</figcaption>{{ end }}
+  </figure>
+{{ else }}
+  {{ errorf "photo shortcode: %q not found in %s" $src .Page.File.Path }}
+{{ end }}

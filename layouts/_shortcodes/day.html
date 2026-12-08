@@ -1,0 +1,8 @@
+{{/* Marks the start of a hiking day in a trip report.
+  Usage: {{< day n="1" title="Goring to Watlington" km="24" >}} */}}
+{{ $n := .Get "n" }}
+<h2 class="day" id="day-{{ $n }}">
+  <span class="day__n">Day {{ $n }}</span>
+  <span class="day__title">{{ .Get "title" }}</span>
+  {{ with .Get "km" }}<span class="day__km">{{ . }} km</span>{{ end }}
+</h2>

@@ -1,0 +1,37 @@
+{{ define "bodyclass" }}home{{ end }}
+{{ define "main" }}
+{{ $trips := where site.RegularPages "Section" "trips" }}
+
+<section class="hero">
+  <div class="hero__contours" aria-hidden="true"></div>
+  <div class="wrap hero__inner">
+    <div class="hero__text">
+      <h1 class="hero__title">{{ site.Params.tagline }}</h1>
+      <div class="hero__intro">
+        {{ .Content }}
+      </div>
+      <a class="button button--dark" href="{{ (site.GetPage "/trips").RelPermalink }}">See every trip</a>
+    </div>
+    {{ partial "destination-map.html" . }}
+  </div>
+</section>
+
+<section class="wrap latest" aria-labelledby="latest-title">
+  <div class="latest__head">
+    <h2 id="latest-title">Latest trips</h2>
+    <a href="{{ (site.GetPage "/trips").RelPermalink }}">All {{ len $trips }} trips</a>
+  </div>
+  <div class="cards">
+    {{ range first 6 $trips }}{{ partial "trip-card.html" . }}{{ end }}
+  </div>
+</section>
+
+<section class="wrap lengths" aria-labelledby="lengths-title">
+  <h2 id="lengths-title">How long have you got?</h2>
+  <ul class="chips">
+    {{ range site.Taxonomies.lengths.Alphabetical }}
+      <li><a href="{{ .Page.RelPermalink }}">{{ .Page.Title }} <span class="count">{{ .Count }}</span></a></li>
+    {{ end }}
+  </ul>
+</section>
+{{ end }}
