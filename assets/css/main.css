@@ -58,7 +58,7 @@
   --fs-h3: 1.25rem;
   --fs-h2: clamp(1.75rem, 1.4rem + 1.4vw, 2.375rem);
   --fs-h1: clamp(2.5rem, 1.6rem + 4vw, 4.75rem);
-  --fs-hero: clamp(3rem, 1.4rem + 5vw, 6.5rem);
+  --fs-hero: clamp(2.75rem, 1.2rem + 4.2vw, 5.5rem);
 
   --wrap: 72rem;
   --measure: 40rem;
@@ -151,11 +151,11 @@ p { margin: 0 0 1em; }
 }
 .hero__inner {
   position: relative;
-  padding-block: clamp(2.5rem, 6vw, 4.5rem);
+  padding-block: clamp(3rem, 8vw, 5rem);
   display: grid; gap: 2rem; align-items: center;
 }
-.hero .wrap { max-width: 84rem; }
-.hero__text { display: grid; gap: 1.5rem; justify-items: start; }
+.hero .wrap, .site-header .wrap { max-width: 84rem; }
+.hero__text { display: grid; gap: 1.75rem; justify-items: start; }
 .hero__title {
   font-size: var(--fs-hero);
   font-stretch: 66%;
@@ -173,7 +173,7 @@ p { margin: 0 0 1em; }
     -webkit-mask-image: linear-gradient(to right, rgba(0,0,0,.45) 0, rgba(0,0,0,.45) 40%, #000 55%);
             mask-image: linear-gradient(to right, rgba(0,0,0,.45) 0, rgba(0,0,0,.45) 40%, #000 55%);
   }
-  .hero__inner { grid-template-columns: minmax(0, 1fr) minmax(0, 700px); gap: 1.5rem; min-height: 700px; padding-block: 0; }
+  .hero__inner { grid-template-columns: minmax(0, 1fr) minmax(0, 700px); gap: 1.5rem; min-height: 700px; padding-block: clamp(4.5rem, 7vw, 6.5rem); }
 }
 @media (prefers-reduced-motion: no-preference) {
   .hero__title { animation: rise 0.9s cubic-bezier(.2,.7,.2,1) both; }
@@ -198,19 +198,16 @@ p { margin: 0 0 1em; }
 .dmap__pin { fill: var(--ink); stroke: #fff; stroke-width: 3; }
 .dmap__chip { fill: #fff; }
 .dmap__name { font-size: 17px; font-weight: 800; fill: var(--ink); }
-.dmap__how { font-size: 14.5px; font-weight: 500; fill: var(--ink-2); }
+.dmap__how { font-size: 13px; font-weight: 500; fill: var(--ink-2); }
+.dmap__country { font-size: 12px; font-weight: 600; fill: var(--brand-ink); }
 .dmap__dest a:hover .dmap__name, .dmap__dest a:focus .dmap__name { fill: var(--brand-ink); text-decoration: underline; }
 .dmap__dest a:hover .dmap__pin { fill: var(--brand-ink); }
 .dmap__dest a:focus-visible { outline: none; }
 .dmap__dest a:focus-visible .dmap__chip { stroke: var(--ink); stroke-width: 3; }
-.dmap__list { display: none; }
-@media (max-width: 600px) {
-  .dmap__chip, .dmap__name, .dmap__how { display: none; }
-  .dmap__pin { r: 12px; }
-  .dmap__list { display: grid; gap: .5rem; list-style: none; margin: 1rem 0 0; padding: 0; font-family: var(--sans); }
-  .dmap__row { display: flex; justify-content: space-between; gap: 1rem; background: #fff; border-radius: 8px; padding: .65rem .9rem; color: var(--ink); text-decoration: none; }
-  a.dmap__row:hover { color: var(--brand-ink); }
-  .dmap__row span { color: var(--ink-2); }
+/* Below this width the labels get too small to read, so the map shows as a graphic with pins only */
+@media (max-width: 719px) {
+  .dmap__chip, .dmap__name, .dmap__country, .dmap__how { display: none; }
+  .dmap__pin { r: 13px; }
 }
 
 /* Latest trips and trip cards */

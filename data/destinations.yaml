@@ -2,45 +2,52 @@
 # hours: travel time from London (used to place the pin between the rings)
 # flight: true puts the pin on the outer "short flight" ring instead
 # angle: direction from London in degrees. 0 = east, 90 = south, 180 = west, 270 = north
+# country: shown in small text under the name
 # label: which side of the pin the label sits on (left, right, above, below)
 # link: the page the pin opens. Leave it out, or point it at a page that doesn't
 #       exist yet, and the pin shows without a link.
-- name: Chilterns
-  how: 1 hr by train
-  hours: 1
-  angle: 200
-  label: left
-  link: /regions/chilterns
-
 - name: South Downs
+  country: England
   how: 1.5 hrs by train
   hours: 1.5
   angle: 60
   label: right
   link: /regions/south-downs
 
+- name: Peak District
+  country: England
+  how: 3 hrs by train
+  hours: 3
+  angle: 285
+  label: right
+  link: /regions/peak-district
+
 - name: Brecon Beacons
+  country: Wales
   how: 6 hrs by car
   hours: 6
   angle: 190
   label: above
   link: /regions/brecon-beacons
 
-- name: The Alps
+- name: Rätikon
+  country: Austria
   how: Short flight
   flight: true
   angle: 32
   label: left
   link: /regions/ratikon
 
-- name: Zakopane
+- name: Tatra Mountains
+  country: Poland
   how: Short flight
   flight: true
-  angle: 6
+  angle: -2
   label: left
   link: /countries/poland
 
-- name: Montenegro
+- name: Lovćen
+  country: Montenegro
   how: Short flight
   flight: true
   angle: 58

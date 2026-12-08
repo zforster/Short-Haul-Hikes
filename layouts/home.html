@@ -19,7 +19,7 @@
 <section class="wrap latest" aria-labelledby="latest-title">
   <div class="latest__head">
     <h2 id="latest-title">Latest trips</h2>
-    <a href="{{ (site.GetPage "/trips").RelPermalink }}">All {{ len $trips }} trips</a>
+    {{ if gt (len $trips) 1 }}<a href="{{ (site.GetPage "/trips").RelPermalink }}">All {{ len $trips }} trips</a>{{ end }}
   </div>
   <div class="cards">
     {{ range first 6 $trips }}{{ partial "trip-card.html" . }}{{ end }}
