@@ -1,16 +1,16 @@
 ---
 title: "About"
 # TODO: hello@shorthaulhikes.com is a placeholder, replace once the inbox exists
-description: "Hiking guides for people with desk jobs and not much annual leave. Every trip fits in a long weekend."
+description: "Hiking guides for people with desk jobs and not much annual leave. Most trips fit in a long weekend."
 ---
 
-Short Haul Hikes is a collection of hiking guides for people who work a desk job, feel a bit stuck in the weekly routine, and want to get outside without waiting for the summer holiday. Every trip fits into a long weekend. Take the Friday or the Monday off, and you're back at work having explored the peaks.
+Short Haul Hikes is a collection of hiking guides for people who work a desk job, feel a bit stuck in the weekly routine, and want to get outdoors regularly without using up their annual leave, spending weeks planning or paying a fortune. Most trips fit into a long weekend: take the Friday or the Monday off, and you're back at work having explored the peaks.
 
-The idea is to make annual leave go further. A few days at a time is enough for a wild camp in Wales, a two-day hike along the South Downs Way or a night in an Alpine hut, so you can fit several adventures into a year instead of saving everything for one.
+The idea is to make annual leave go further. From the south of England, a couple of days is enough for a wild camp in Wales or a two-day hike along the South Downs Way, and a few more gets you hut to hut in the Alps. Small trips like these mean you can fit several adventures into a year instead of saving everything for one.
 
 ## Who's behind it
 
-The site is run by Zak, who lives in London. He started it after a few years of long hours at a screen had left him burnt out and craving open space, and found that a weekend in the hills reset things in a way nothing else did. He hikes sometimes solo and sometimes with friends or his partner.
+I'm Zak, and I live in London. I started Short Haul Hikes after a few years of long hours at a screen left me burnt out and craving open space. A weekend in the hills reset things in a way nothing else did.
 
 ## What's in each guide
 
@@ -18,7 +18,7 @@ Every route on the site has been hiked, not researched from a desk. Each guide c
 
 ## Where the hikes are
 
-Most of the trips start within easy reach of London, but nearly all of them work just as well from anywhere else in the UK. Some are in Britain, and some are a short flight away in Europe. Now and then a longer trip will appear too, for the times when you do have more than a weekend.
+Every trip is planned from the south of England, so most are an easy train ride or drive from London and the South East, or a short flight from its airports. Some are in Britain, and some are in the mountains of Europe. Now and then a longer trip will appear too, for the times when you do have more than a weekend.
 
 ## Get in touch
 

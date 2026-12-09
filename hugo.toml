@@ -10,7 +10,7 @@ titleCaseStyle = "none"
 [params]
   description = "Long-weekend hiking trips from London: hills a train ride away and trails across Europe a short flight away. Routes, logistics and honest trip reports."
   tagline = "Small trips. Proper adventures."
-  instagram = "shorthaulhikes"
+  # instagram = "shorthaulhikes"  # uncomment once the account is live
 
 [taxonomies]
   country = "countries"
