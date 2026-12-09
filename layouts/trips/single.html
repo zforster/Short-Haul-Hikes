@@ -8,7 +8,7 @@
     </p>
     <h1 class="trip-head__title">{{ .Title }}</h1>
     {{ with .Description }}<p class="trip-head__dek">{{ . }}</p>{{ end }}
-    <p class="trip-head__date">Hiked <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2006" }}</time>{{ with .Params.company }}, {{ . }}{{ end }}</p>
+    <p class="trip-head__date">Hiked <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2006" }}</time>{{ with .Params.company }}, {{ . }}{{ end }}.{{ if gt .Lastmod .Date }} Updated <time datetime="{{ .Lastmod.Format "2006-01-02" }}">{{ .Lastmod.Format "2 January 2006" }}</time>.{{ end }}</p>
   </header>
 
   <div class="wrap">
@@ -24,6 +24,7 @@
   <div class="wrap trip-body">
     <div class="prose">
       {{ .Content }}
+      {{ partial "author.html" . }}
     </div>
 
     {{ with .Params.plan }}

@@ -1,0 +1,6 @@
+{{/* "Read this before you go" box near the top of a trip.
+  Usage: {{< before >}}- **Point.** Detail.{{< /before >}} */}}
+<aside class="before" aria-labelledby="before-{{ .Ordinal }}">
+  <h2 class="before__title" id="before-{{ .Ordinal }}">{{ .Get "title" | default "Read this before you go" }}</h2>
+  {{ .Inner | .Page.RenderString (dict "display" "block") }}
+</aside>
