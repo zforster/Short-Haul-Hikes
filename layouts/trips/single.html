@@ -30,10 +30,12 @@
     <aside class="plan" aria-labelledby="plan-title">
       <h2 id="plan-title">Plan it yourself</h2>
       <dl>
+        {{ with .best_time }}<dt>Best time to go</dt><dd>{{ . | markdownify }}</dd>{{ end }}
         {{ with .getting_there }}<dt>Getting there</dt><dd>{{ . | markdownify }}</dd>{{ end }}
         {{ with .getting_back }}<dt>Getting back</dt><dd>{{ . | markdownify }}</dd>{{ end }}
         {{ with .sleeping }}<dt>Where to sleep</dt><dd>{{ . | markdownify }}</dd>{{ end }}
         {{ with .food }}<dt>Food and water</dt><dd>{{ . | markdownify }}</dd>{{ end }}
+        {{ with .kit }}<dt>Kit</dt><dd>{{ . | markdownify }}</dd>{{ end }}
         {{ with .maps }}<dt>Maps</dt><dd>{{ . | markdownify }}</dd>{{ end }}
         {{ with .cost }}<dt>Rough cost</dt><dd>{{ . | markdownify }}</dd>{{ end }}
         {{ with .tip }}<dt>If I did it again</dt><dd>{{ . | markdownify }}</dd>{{ end }}

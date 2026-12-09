@@ -1,0 +1,15 @@
+{{- /* Google Analytics 4. Renders only when params.googleAnalytics is set, and only fires on the live domain so previews and local builds don't pollute the stats. */ -}}
+{{- with site.Params.googleAnalytics }}
+<script>
+  if (/(^|\.)shorthaulhikes\.com$/.test(location.hostname)) {
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id={{ . }}';
+    document.head.appendChild(s);
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', '{{ . }}');
+  }
+</script>
+{{- end }}

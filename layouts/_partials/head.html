@@ -1,6 +1,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-{{ $title := cond .IsHome site.Title (printf "%s | %s" .Title site.Title) }}
+{{ $title := cond .IsHome (site.Params.homeTitle | default site.Title) (printf "%s | %s" .Title site.Title) }}
 {{ $desc := cond .IsHome site.Params.description (.Description | default .Summary | default site.Params.description | plainify | truncate 160) }}
 <title>{{ $title }}</title>
 <meta name="description" content="{{ $desc }}">
@@ -22,6 +22,8 @@
 {{ $css := resources.Get "css/main.css" | minify | fingerprint }}
 <link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
 <link rel="icon" href="{{ "favicon.svg" | relURL }}" type="image/svg+xml">
+{{ partial "schema.html" . }}
+{{ partial "analytics.html" . }}
 {{ range .AlternativeOutputFormats -}}
   {{ printf `<link rel="%s" type="%s" href="%s" title="%s">` .Rel .MediaType.Type .Permalink site.Title | safeHTML }}
 {{ end -}}

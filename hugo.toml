@@ -8,9 +8,11 @@ capitalizeListTitles = false
 titleCaseStyle = "none"
 
 [params]
-  description = "Long-weekend hiking trips from London: hills a train ride away and trails across Europe a short flight away. Routes, logistics and honest trip reports."
+  description = "Hiking trips that fit in a long weekend, from UK trails and peaks to European mountains a short flight away. Routes, GPX files and honest trip reports."
+  homeTitle = "Short Haul Hikes: long-weekend hiking trips in the UK and Europe"
   tagline = "Small trips. Proper adventures."
   # instagram = "shorthaulhikes"  # uncomment once the account is live
+  # googleAnalytics = "G-XXXXXXXXXX"  # GA4 measurement ID; uncomment and fill in to switch tracking on
 
 [taxonomies]
   country = "countries"

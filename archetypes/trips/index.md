@@ -4,7 +4,6 @@ description: ""
 date: {{ .Date }}
 draft: true
 leave: "Fri evening"
-depart: "London "
 start: ""
 finish: ""
 nights: 2
@@ -19,16 +18,23 @@ stays: []          # e.g. "Pubs and inns", "Wild camp", "Bunkhouse", "Mountain h
 lengths: []        # "1 night", "2 nights" or "3 nights"
 transport: []      # "Train", "Car", "Plane"
 plan:
+  best_time: ""      # months it works, and what changes outside them
   getting_there: ""
   getting_back: ""
   sleeping: ""
   food: ""
+  kit: ""            # the few things this trip specifically needs
   maps: ""
   cost: ""
   tip: ""
 ---
 
-Opening paragraph.
+Opening paragraph: what the trip is and who it suits.
+
+## Getting there
+
+## The route
+
 
 {{</* day n="1" title="" km="" */>}}
 
