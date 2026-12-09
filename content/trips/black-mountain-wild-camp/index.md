@@ -25,7 +25,7 @@ plan:
   getting_back: "The same way. Set off early to beat the traffic on a bank holiday."
   sleeping: "Wild camp on the ridgeline at Twr y Fan Foel, just off the summit of Fan Brycheiniog. [TODO: campsite or B&B alternative]"
   food: "Nothing on the hill. Carry all your water, and extra in hot weather."
-  kit: "A tent that copes with wind, all your water, a stove with two lighters, and permethrin for ticks."
+  kit: "A tent that copes with wind, all your water, a stove with two lighters, hand warmers for the night, and permethrin for ticks."
   maps: "[Komoot route](https://www.komoot.com/tour/3018561689?share_token=aHBE3WcFTrW7fdbqiL1prLSBxflpNiKaN723bVjHYea6ZnpLWb), OS Maps or OS Explorer OL12."
   cost: "Parking is free. Fuel is the main cost."
   tip: "Pack two lighters. Then check you've packed them."
@@ -123,14 +123,19 @@ Whatever the month, the wind decides it. The pitch has no shelter, so wait for a
 
 ## What to pack
 
-The full kit list is [on LighterPack](https://lighterpack.com/r/d4v8q5). The essentials for this trip:
+You don't need much for one night, but a few things matter more on this hike than usual:
 
-- **Plenty of water.** Carry everything you need for the climb, the evening and the morning, and more in hot weather.
-- **A tent that copes with wind.** I used a Naturehike Cloud Up Pro.
-- **A stove, fuel and two lighters.** If you use a hexi stove, hexamine fuel is now regulated in the UK, with possession punishable by up to two years in prison. Use non-hexamine solid fuel tablets.
-- **Food you can eat cold, as a backup.** Wayfarer meals work hot or cold.
-- **Permethrin and a tick check.** Treat your clothes before you go and check yourself before you sleep.
-- **The route on a GPS watch or phone,** for the easy-to-miss turn after the reservoir.
+- **Water.** There's no source on the hill, so carry everything for the climb, dinner and breakfast, and extra in hot weather. I took an 0.8 L Ecozen flask and a 58 Pattern bottle.
+- **A tent that copes with wind.** I used the Naturehike Cloud Up Pro (1.53 kg). Peg it out fully, because the ridge is completely exposed.
+- **Sleep kit, plus hand warmers.** I used a Simond 5°C sleeping bag and inflatable mat. It was a little chilly even in a heatwave, so I put hand warmers in the bag.
+- **Stove, fuel and two lighters.** A hexi stove with Godora solid fuel tablets and an aluminium mess tin. Hexamine fuel is now regulated in the UK, with possession punishable by up to two years in prison, so use non-hexamine tablets. Pack two lighters, then check you've packed them.
+- **Backup food.** Wayfarer meals work hot or cold, which saved dinner when I forgot the lighters.
+- **Warm and waterproof layers.** A Rab Tecton fleece, Rab Downpour jacket and a beanie, for the wind after dark and at sunrise.
+- **Tick protection.** Permethrin on your clothes, Smidge on your skin, and a tick check before bed.
+- **Navigation.** The route on a GPS watch for the easy-to-miss turn after the reservoir, with OS Explorer OL12 and a compass as backup.
+- **A head torch** if you're finishing the climb near dusk.
+
+My full kit list, with weights, is [on LighterPack](https://lighterpack.com/r/d4v8q5).
 
 {{< photo src="pitching.jpg" alt="Pitching a tent at Twr y Fan Foel" caption="The Naturehike Cloud Up Pro going up at Twr y Fan Foel." >}}
 
