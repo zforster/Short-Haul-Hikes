@@ -1,5 +1,5 @@
 ---
-title: "Wild camping on Fan Brycheiniog, above Llyn y Fan Fach"
+title: "A one-night wild camp on Fan Brycheiniog, via Llyn y Fan Fach"
 description: "A one-night wild camp in the Brecon Beacons: a steep hike from Llyn y Fan Fach to Fan Brycheiniog, a ridgeline pitch and a big sunrise. A good first solo camp."
 date: 2026-07-05       # TODO: set to the date you actually hiked (a bank holiday weekend)
 draft: false
