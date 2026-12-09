@@ -3,20 +3,20 @@
 <section class="ticket" aria-label="Trip summary">
   <div class="ticket__main">
     <div class="ticket__route">
+      {{ if or (not $p.finish) (eq $p.finish $p.start) }}
       <div>
-        <span class="ticket__label">From</span>
-        <span class="ticket__place">{{ $p.depart | default "London" }}</span>
+        <span class="ticket__label">{{ if $p.finish }}Start and finish{{ else }}Start{{ end }}</span>
+        <span class="ticket__place">{{ $p.start }}</span>
+      </div>
+      {{ else }}
+      <div>
+        <span class="ticket__label">Start</span>
+        <span class="ticket__place">{{ $p.start }}</span>
       </div>
       <svg class="ticket__arrow" viewBox="0 0 48 12" aria-hidden="true"><path d="M0 6h44M38 1l6 5-6 5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
       <div>
-        <span class="ticket__label">Start hiking at</span>
-        <span class="ticket__place">{{ $p.start }}</span>
-      </div>
-      {{ with $p.finish }}
-      <svg class="ticket__arrow" viewBox="0 0 48 12" aria-hidden="true"><path d="M0 6h44M38 1l6 5-6 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-dasharray="3 3"/></svg>
-      <div>
-        <span class="ticket__label">Finish at</span>
-        <span class="ticket__place">{{ . }}</span>
+        <span class="ticket__label">Finish</span>
+        <span class="ticket__place">{{ $p.finish }}</span>
       </div>
       {{ end }}
     </div>

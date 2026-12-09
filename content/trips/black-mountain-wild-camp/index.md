@@ -4,7 +4,6 @@ description: "A short, steep hike to Fan Brycheiniog, the highest point on the B
 date: 2026-07-05       # TODO: set to the date you actually hiked (a bank holiday weekend)
 draft: false
 leave: "Bank holiday"
-depart: "London"
 start: "Llyn y Fan Fach car park"
 finish: "Llyn y Fan Fach car park"
 nights: 1
