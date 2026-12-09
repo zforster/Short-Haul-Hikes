@@ -14,7 +14,7 @@ I'm Zak, a software engineer working in London's finance sector. Long hours behi
 
 ## What's in each guide
 
-Every route on the site has been hiked, not researched from a desk. Each guide covers how to get there and back, where to sleep, and who the hike suits, including who it doesn't. Most come with a route map, an elevation profile and a GPX file you can download to your phone or watch.
+Every route on the site has been hiked by me personally, and each guide shares my own reflections alongside the practical details. They cover how to get there and back, where to sleep, and who the hike suits, including who it doesn't. Most come with a route map, an elevation profile and a GPX file you can download to your phone or watch.
 
 ## Where the hikes are
 
