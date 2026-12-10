@@ -1,5 +1,6 @@
 ---
 title: "{{ replace .File.ContentBaseName "-" " " | title }}"
+linkTitle: ""   # short title for the page heading and cards; title is the longer one Google and the browser tab show
 description: ""
 date: {{ .Date }}
 draft: true

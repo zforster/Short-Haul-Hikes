@@ -8,6 +8,6 @@
 {{- with .Resources.GetMatch "cover*" }}{{ with .Fill "1200x630 Center webp" }}{{ $a = merge $a (dict "image" .Permalink) }}{{ end }}{{ end }}
 {{- with .GetTerms "regions" }}{{ $a = merge $a (dict "about" (dict "@type" "Place" "name" (index . 0).LinkTitle)) }}{{ end }}
 <script type="application/ld+json">{{ $a | jsonify | safeJS }}</script>
-{{- $crumbs := slice (dict "@type" "ListItem" "position" 1 "name" "Trips" "item" (site.GetPage "/trips").Permalink) (dict "@type" "ListItem" "position" 2 "name" .Title "item" .Permalink) }}
+{{- $crumbs := slice (dict "@type" "ListItem" "position" 1 "name" "Trips" "item" (site.GetPage "/trips").Permalink) (dict "@type" "ListItem" "position" 2 "name" .LinkTitle "item" .Permalink) }}
 <script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "BreadcrumbList" "itemListElement" $crumbs | jsonify | safeJS }}</script>
 {{- end }}

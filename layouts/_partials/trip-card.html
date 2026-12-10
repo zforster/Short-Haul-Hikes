@@ -12,7 +12,7 @@
       {{- with .GetTerms "regions" }}{{ range $i, $t := . }}{{ if $i }} and {{ end }}{{ $t.LinkTitle }}{{ end }}{{ end -}}
       {{- with .GetTerms "countries" }}, {{ range $i, $t := . }}{{ if $i }} and {{ end }}{{ $t.LinkTitle }}{{ end }}{{ end -}}
     </span>
-    <span class="card__title">{{ .Title }}</span>
+    <span class="card__title">{{ .LinkTitle }}</span>
     <span class="card__facts">
       {{ with .Params.lengths }}<span>{{ index . 0 }}</span>{{ end }}
       {{ with .Params.transport }}<span>{{ delimit . " and " }}</span>{{ end }}

@@ -6,7 +6,7 @@
       {{ with .GetTerms "trails" }}{{ range $i, $t := . }}{{ if $i }}, {{ end }}<a href="{{ $t.RelPermalink }}">{{ $t.LinkTitle }}</a>{{ end }}{{ end }}
       {{ with .GetTerms "regions" }} in {{ range $i, $t := . }}{{ if $i }} and {{ end }}<a href="{{ $t.RelPermalink }}">{{ $t.LinkTitle }}</a>{{ end }}{{ end }}{{ with .GetTerms "countries" }}, {{ range $i, $t := . }}{{ if $i }} and {{ end }}<a href="{{ $t.RelPermalink }}">{{ $t.LinkTitle }}</a>{{ end }}{{ end }}
     </p>
-    <h1 class="trip-head__title">{{ .Title }}</h1>
+    <h1 class="trip-head__title">{{ .LinkTitle }}</h1>
     {{ with .Description }}<p class="trip-head__dek">{{ . }}</p>{{ end }}
     <p class="trip-head__date">Hiked <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2006" }}</time>{{ with .Params.company }}, {{ . }}{{ end }}.{{ if gt .Lastmod .Date }} Updated <time datetime="{{ .Lastmod.Format "2006-01-02" }}">{{ .Lastmod.Format "2 January 2006" }}</time>.{{ end }}</p>
   </header>

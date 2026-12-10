@@ -3,7 +3,7 @@
 {{ with .Params.gpx }}
   {{ with $.Resources.Get . }}
   <section class="route wrap" aria-label="Route map">
-    <div class="route__map" data-gpx="{{ .RelPermalink }}" role="img" aria-label="Map of the route for {{ $.Title }}"></div>
+    <div class="route__map" data-gpx="{{ .RelPermalink }}" role="img" aria-label="Map of the route for {{ $.LinkTitle }}"></div>
     <figure class="route__profile" data-profile-for="{{ .RelPermalink }}">
       <figcaption>Height along the route</figcaption>
       <svg class="route__svg" viewBox="0 0 1000 160" preserveAspectRatio="none" aria-hidden="true"></svg>

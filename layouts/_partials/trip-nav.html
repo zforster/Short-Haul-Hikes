@@ -1,8 +1,8 @@
 <nav class="trip-nav wrap" aria-label="More trips">
   {{ with .NextInSection }}
-    <a class="trip-nav__link" href="{{ .RelPermalink }}"><span>Newer trip</span><strong>{{ .Title }}</strong></a>
+    <a class="trip-nav__link" href="{{ .RelPermalink }}"><span>Newer trip</span><strong>{{ .LinkTitle }}</strong></a>
   {{ end }}
   {{ with .PrevInSection }}
-    <a class="trip-nav__link trip-nav__link--prev" href="{{ .RelPermalink }}"><span>Older trip</span><strong>{{ .Title }}</strong></a>
+    <a class="trip-nav__link trip-nav__link--prev" href="{{ .RelPermalink }}"><span>Older trip</span><strong>{{ .LinkTitle }}</strong></a>
   {{ end }}
 </nav>
