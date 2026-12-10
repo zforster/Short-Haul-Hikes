@@ -101,7 +101,7 @@ There's another dramatic spot on the far side of Fan Foel, looking down on Picws
 
 There are two ways back. Both start by following the ridgeline round to the summit of Fan Foel (781m), past a small pool, for the best view of the trip, looking down on Picws Du and Llyn y Fan Fach.
 
-**Quickest: back the way you came.** Retrace your steps down the steep path between the two peaks, across the grass and back onto the gravel track to the car park. This is the way I came down.
+**Quickest: back the way you came.** Retrace your steps down the steep path between the two peaks, across the grass and back onto the gravel track to the car park. This is the way I came down. My full route, with the walk on to the camp and round to Fan Foel in the morning, came to 12 km.
 
 **Best, if you have time: over Picws Du.** Carry on over the summit of Picws Du and down to Llyn y Fan Fach, where you pick up the gravel track back to the car park. It's a more varied way down, and the one I'd take with more time.
 
