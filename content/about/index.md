@@ -30,6 +30,6 @@ Some trips are in Britain, a train ride or drive away, and some are in the mount
 
 ## Get in touch
 
-You can contact me at <hello@shorthaulhikes.com>.
+If you have a question about a trip or a route to recommend, I'd love to hear from you at <hello@shorthaulhikes.com>.
 
-Or [browse every trip]({{< relref "/trips" >}}).
+Got a free weekend coming up? See [every trip]({{< relref "/trips" >}}).
