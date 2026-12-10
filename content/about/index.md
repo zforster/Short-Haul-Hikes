@@ -16,7 +16,7 @@ I'm Zak, a software engineer working in London's finance sector. Long hours behi
 
 {{< photo src="tent.jpg" alt="Zak standing next to his tent on Fan Brycheiniog" caption="After my first solo wild camp, on Fan Brycheiniog in the Brecon Beacons." >}}
 
-## What's in each guide
+## What to expect from each guide
 
 **Hiked by me.** Every route here is one I've hiked myself. Each guide includes my own independent reflections and opinions.
 
