@@ -29,7 +29,7 @@ plan:
   tip: "Pack two lighters. Then check you've packed them."
 ---
 
-The Black Mountain is the quiet western end of the Brecon Beacons, not to be confused with the Black Mountains at the eastern end. It's a range of glacier-carved escarpments and lakes that sees far fewer people than Pen y Fan, and its highest point, Fan Brycheiniog (802m), is only 2.5 miles from the free car park at Llyn y Fan Fach, which allows overnight parking.
+The Black Mountain is the quiet western end of the Brecon Beacons, not to be confused with the Black Mountains at the eastern end. It's a range of glacier-carved escarpments and lakes that sees far fewer people than Pen y Fan, and its highest point, Fan Brycheiniog (802m), is only 2.5 miles from a free car park at Llyn y Fan Fach, which allows overnight parking.
 
 That makes it an ideal one-night wild camp. You can drive from London, start hiking in the late afternoon, pitch on the ridge before sunset and be back at the car by breakfast. It's short enough for a first solo wild camp, and steep enough to feel like you've earned the view.
 
