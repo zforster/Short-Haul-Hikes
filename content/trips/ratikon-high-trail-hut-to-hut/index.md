@@ -11,7 +11,6 @@ nights: 2
 distance_km: 38        # from the GPX
 ascent_m: 2050         # from the GPX, approximate
 gpx: "route.gpx"
-company: ""            # TODO: solo or with someone?
 countries: ["Austria", "Switzerland"]
 regions: ["Rätikon"]
 stays: ["Mountain huts"]

@@ -11,7 +11,6 @@ finish: "Wendover"
 nights: 2
 distance_km: 55        # TODO: check against your GPX
 ascent_m: 750          # TODO: check against your GPX
-company: "with my brother"
 gpx: "route.gpx"       # APPROXIMATE SAMPLE. Replace with your recorded track.
 countries: ["England"]
 regions: ["Chilterns"]

@@ -10,7 +10,6 @@ finish: "Beachy Head"
 nights: 1
 distance_km: 30        # TODO: check against your GPX
 ascent_m: 800          # TODO: check against your GPX
-company: "with a friend"
 gpx: "route.gpx"       # APPROXIMATE SAMPLE. Replace with your recorded track.
 countries: ["England"]
 regions: ["South Downs"]

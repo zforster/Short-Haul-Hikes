@@ -10,7 +10,6 @@ finish: ""
 nights: 2
 distance_km:
 ascent_m:
-company: ""
 gpx: "route.gpx"
 countries: []     # e.g. "England", "Wales", "Austria"
 regions: []
