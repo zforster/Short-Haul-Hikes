@@ -24,7 +24,7 @@ plan:
   best_time: "May to September, for long evenings and milder nights. Pick a calm forecast: the ridge has no shelter."
   getting_there: "Drive. It's about 240 miles and six hours from London. The last few miles are single-track lanes with limited visibility."
   getting_back: "The same way. Set off early to beat the traffic on a bank holiday."
-  sleeping: "Wild camp on the ridgeline at Twr y Fan Foel, just off the summit of Fan Brycheiniog."  # TODO: add a campsite or B&B alternative
+  sleeping: "Wild camp on the ridgeline at Twr y Fan Foel, just off the summit of Fan Brycheiniog. Not wild camping? There are campsite, pub and hotel options below."
   food: "Nothing on the hill. Carry all your water, and extra in hot weather."
   kit: "A tent that copes with wind, all your water, a stove with two lighters, hand warmers for the night, and permethrin for ticks."
   maps: "[Komoot route](https://www.komoot.com/tour/3018561689?share_token=aHBE3WcFTrW7fdbqiL1prLSBxflpNiKaN723bVjHYea6ZnpLWb), OS Maps or OS Explorer OL12."
@@ -112,11 +112,14 @@ There are two ways back. Both start by following the ridgeline round to the summ
 
 {{< photo src="water.jpg" alt="A water stop near the reservoir" caption="Back near the reservoir, a good place for a water stop." >}}
 
-<!--
 ## If you'd rather not wild camp
 
-[TODO: your pick. One place to stay, why it's the one, and a simpler fallback. For example a campsite near Llanddeusant for a night under canvas with toilets, or a room in Llandovery, about half an hour's drive away, and hike Fan Brycheiniog as a day hike instead.]
--->
+I slept on the ridge, so I haven't stayed at these, but they cover every budget and all are close enough to do Fan Brycheiniog as a day hike instead.
+
+- **Campsite: The Wildman Woods, Llanddeusant.** A back-to-basics, almost-wild site on the River Sawdde, a few minutes' drive from the car park, with the Beacons Way passing by. Pitch in a field or in the woods, or book one of their bell tents if you don't have a tent. The lane in is long and narrow, so take it slowly.
+- **Hostel: Llanddeusant Youth Hostel.** A small, remote hostel in the old Red Lion pub, with the Black Mountain right behind it and a few tent pitches in the garden. Check opening dates directly before you go.
+- **Pub with rooms: Y Castell, Llangadog.** An 18th-century coaching inn about 20 minutes' drive away, with six rooms, a proper Welsh breakfast and a two-AA-Rosette kitchen. Book dinner ahead, and note the kitchen is closed on Mondays and Tuesdays.
+- **Town hotel: Llandovery.** If you want shops and a choice of places to eat, Llandovery is about half an hour's drive away. The Castle Hotel is a traditional coaching inn, and The New White Lion is the smarter boutique option.
 
 ## When to go
 
