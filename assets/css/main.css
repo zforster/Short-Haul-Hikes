@@ -341,15 +341,31 @@ p { margin: 0 0 1em; }
   background: var(--paper-2);
 }
 .prose .route__map { height: clamp(18rem, 60vw, 26rem); }
+/* Calm the topo tiles so the route stands out */
+.route__map .leaflet-tile-pane { filter: saturate(0.45) contrast(0.92) brightness(1.04); }
 .route__map--error { display: grid; place-items: center; padding: 2rem; text-align: center; color: var(--ink-2); }
-.route__profile { margin: 0; padding: 1rem 1.25rem 0; }
-.route__profile figcaption { font-size: var(--fs-small); font-weight: 600; margin-bottom: 0.4rem; }
-.route__svg { width: 100%; height: 6rem; display: block; }
-.route__fill { fill: color-mix(in srgb, var(--water) 18%, transparent); }
-.route__line { fill: none; stroke: var(--water); stroke-width: 2; }
-.route__axis { display: flex; justify-content: space-between; font-size: 0.8125rem; color: var(--ink-2); margin-top: 0.35rem; font-variant-numeric: tabular-nums; }
-.route__foot { padding: 1rem 1.25rem 1.25rem; }
-.prose .route__gpx { color: #fff; text-decoration: none; }
+.route__profile { margin: 0; padding: 0.9rem 1.1rem 0.6rem; }
+.route__bar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: 0.4rem; }
+.route__bar figcaption { font-size: var(--fs-small); font-weight: 600; color: var(--ink); }
+.prose .route__gpx, .route__gpx {
+  display: inline-flex; align-items: center; gap: 0.35rem;
+  font-size: var(--fs-small); font-weight: 600; color: var(--brand-ink); text-decoration: none;
+  padding: 0.35rem 0.7rem; border: 1px solid var(--rule); border-radius: 999px;
+}
+.route__gpx:hover { border-color: var(--brand-ink); }
+.route__chart { position: relative; }
+.route__svg { width: 100%; height: 9rem; display: block; touch-action: pan-y; cursor: crosshair; overflow: visible; }
+.route__grid { stroke: var(--rule); stroke-width: 1; }
+.route__tick { font-size: 11px; fill: var(--ink-2); font-variant-numeric: tabular-nums; }
+.route__fill { fill: color-mix(in srgb, var(--brand) 12%, transparent); }
+.route__line { fill: none; stroke: var(--brand-ink); stroke-width: 2; stroke-linejoin: round; }
+.route__hair { stroke: var(--ink); stroke-width: 1; stroke-dasharray: 3 3; }
+.route__dot { fill: var(--brand); stroke: #fff; stroke-width: 2; }
+.route__tip {
+  position: absolute; pointer-events: none; white-space: nowrap;
+  background: var(--ink); color: #fff; font-size: 0.8125rem; padding: 0.3rem 0.55rem; border-radius: 6px;
+  font-variant-numeric: tabular-nums;
+}
 .leaflet-container { font-family: var(--sans); }
 .leaflet-tooltip { font-weight: 600; }
 
