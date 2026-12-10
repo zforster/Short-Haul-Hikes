@@ -18,7 +18,7 @@ I'm Zak, a software engineer working in London's finance sector. Long hours behi
 
 ## What to expect from each guide
 
-**Authentic.** Every route here is one I've hiked myself. Each guide includes my own independent reflections and opinions.
+**Authenticity.** Every route here is one I've hiked myself. Each guide includes my own independent reflections and opinions.
 
 **Mapped from my own track.** The route map, distance and ascent come from the GPS track I recorded on the trip. You can download it as a GPX file for your phone or watch.
 
