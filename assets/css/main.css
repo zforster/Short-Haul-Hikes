@@ -492,3 +492,13 @@ p { margin: 0 0 1em; }
 .prose th, .prose td { text-align: left; padding: 0.5rem 0.6rem; border-bottom: 1px solid var(--rule); }
 .prose th { font-weight: 600; color: var(--ink-2); border-bottom-width: 2px; }
 .prose td:last-child, .prose th:last-child { text-align: right; white-space: nowrap; }
+
+/* Full-width hero cover across the top of a trip */
+.trip-cover--hero { max-width: none; margin: 0; padding: 0; }
+.trip-cover--hero img {
+  width: 100%; height: clamp(15rem, 42vw, 32rem);
+  object-fit: cover; object-position: center 40%;
+  border-radius: 0;
+}
+.trip-cover--hero + .trip-head { padding-top: clamp(2rem, 5vw, 3rem); }
+.trip-cover--hero.trip-cover--contours { height: clamp(8rem, 18vw, 12rem); border-radius: 0; }

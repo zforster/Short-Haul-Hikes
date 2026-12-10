@@ -1,6 +1,10 @@
 {{ define "bodyclass" }}trip{{ end }}
 {{ define "main" }}
 <article class="trip">
+  {{ if or (.Resources.GetMatch "cover*") (not .Params.gpx) }}
+    {{ partial "cover.html" (dict "page" . "class" "trip-cover trip-cover--hero") }}
+  {{ end }}
+
   <header class="trip-head wrap">
     <p class="trip-head__where">
       {{ with .GetTerms "regions" }}{{ range $i, $t := . }}{{ if $i }} and {{ end }}<a href="{{ $t.RelPermalink }}">{{ $t.LinkTitle }}</a>{{ end }}{{ end }}{{ with .GetTerms "countries" }}, {{ range $i, $t := . }}{{ if $i }} and {{ end }}<a href="{{ $t.RelPermalink }}">{{ $t.LinkTitle }}</a>{{ end }}{{ end }}
@@ -14,9 +18,6 @@
     {{ partial "ticket.html" . }}
   </div>
 
-  {{ if or (.Resources.GetMatch "cover*") (not .Params.gpx) }}
-    {{ partial "cover.html" (dict "page" . "class" "trip-cover") }}
-  {{ end }}
 
   {{ if not (.HasShortcode "route") }}{{ partial "route-map.html" . }}{{ end }}
 
