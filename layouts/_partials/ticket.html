@@ -21,7 +21,6 @@
       {{ end }}
     </div>
     <dl class="ticket__facts">
-      {{ with $p.nights }}<div><dt>Nights</dt><dd>{{ . }}</dd></div>{{ end }}
       {{ with $p.distance_km }}<div><dt>Distance hiked</dt><dd>{{ . }} km{{ if or (not $p.finish) (eq $p.finish $p.start) }} round trip{{ end }}</dd></div>{{ end }}
       {{ with $p.ascent_m }}<div><dt>Ascent</dt><dd>{{ . }} m</dd></div>{{ end }}
       {{ with $p.transport }}<div><dt>Travel</dt><dd>{{ delimit . " and " }}</dd></div>{{ end }}
