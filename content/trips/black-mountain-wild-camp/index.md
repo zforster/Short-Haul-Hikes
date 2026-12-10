@@ -67,6 +67,8 @@ The last few miles are narrow single-track lanes with limited visibility and onl
 
 **Car park to Fan Brycheiniog: 2.5 miles (4 km), about 1,700 ft (520m) of ascent, around 2 hours.**
 
+{{< route >}}
+
 {{< photo src="picws_du_up.jpg" alt="The gravel trail leading away from the car park" caption="The gravel track out of the car park, heading towards Fan Foel (781m) and Picws Du (749m)." >}}
 
 **1. Car park to the reservoir (0.5 miles).** Follow the gravel track uphill out of the car park. It climbs steadily to a small reservoir.

@@ -18,7 +18,7 @@
     {{ partial "cover.html" (dict "page" . "class" "trip-cover") }}
   {{ end }}
 
-  {{ partial "route-map.html" . }}
+  {{ if not (.HasShortcode "route") }}{{ partial "route-map.html" . }}{{ end }}
 
   <div class="wrap trip-body">
     <div class="prose">
