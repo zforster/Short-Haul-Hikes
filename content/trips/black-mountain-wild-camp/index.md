@@ -31,7 +31,7 @@ plan:
 
 The Black Mountain (Y Mynydd Du) is the quiet western end of the Brecon Beacons, or Bannau Brycheiniog, not to be confused with the Black Mountains at the eastern end. It's a range of glacier-carved escarpments and lakes that sees far fewer people than Pen y Fan, and its highest point, Fan Brycheiniog (802m), is only 2.5 miles from the free car park at Llyn y Fan Fach, which allows overnight parking.
 
-That makes it an ideal one-night wild camp. You can drive from London, start hiking in the early evening, pitch on the ridge before sunset and be back at the car by breakfast. It's short enough for a first solo wild camp, and steep enough to feel like you've earned the view.
+That makes it an ideal one-night wild camp. You can drive from London, start hiking in the late afternoon, pitch on the ridge before sunset and be back at the car by breakfast. It's short enough for a first solo wild camp, and steep enough to feel like you've earned the view.
 
 {{< before >}}
 - **Wild camping needs the landowner's permission in Wales.** The national park says most landowners don't give it, and there's none on National Park Authority land. In practice, a single night high on open hillside, pitched late and gone early, is widely tolerated. If you go, keep it small and leave no trace.
@@ -48,14 +48,14 @@ That makes it an ideal one-night wild camp. You can drive from London, start hik
 One night. Take the Friday or the Monday off and you'll have the rest of the weekend free. A typical summer timing:
 
 <ul class="timing">
-<li><strong>Afternoon:</strong> drive in. It’s about six hours from London.</li>
-<li><strong>Early evening:</strong> start hiking. The climb takes about two hours.</li>
+<li><strong>Late morning:</strong> drive in. It’s about six hours from London.</li>
+<li><strong>Mid to late afternoon:</strong> start hiking. The climb takes about two hours, longer in the heat.</li>
 <li><strong>Sunset:</strong> pitch at Twr y Fan Foel, eat and watch the light go.</li>
 <li><strong>Sunrise:</strong> up early for the best of the trip, with the valleys often full of fog.</li>
 <li><strong>Breakfast time:</strong> pack up and head down. You can be back at the car by 9am.</li>
 </ul>
 
-Leave yourself a margin on the climb. The steep section is the last place you want to be racing the light.
+I started in the early evening and it was cutting it fine. Rushing the climb in the heat made it much tougher than it needed to be, so aim to start at least three hours before sunset.
 
 ## Getting there and parking
 
