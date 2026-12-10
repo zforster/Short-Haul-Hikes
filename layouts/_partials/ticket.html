@@ -21,13 +21,11 @@
       {{ end }}
     </div>
     <dl class="ticket__facts">
+      {{ with $p.lengths }}<div><dt>Trip length</dt><dd>{{ index . 0 }}</dd></div>{{ end }}
       {{ with $p.distance_km }}<div><dt>Distance hiked</dt><dd>{{ . }} km</dd></div>{{ end }}
       {{ with $p.ascent_m }}<div><dt>Ascent</dt><dd>{{ . }} m</dd></div>{{ end }}
       {{ with $p.transport }}<div><dt>Travel</dt><dd>{{ delimit . " and " }}</dd></div>{{ end }}
       {{ with $p.stays }}<div><dt>Accommodation</dt><dd>{{ delimit . " and " }}</dd></div>{{ end }}
     </dl>
-  </div>
-  <div class="ticket__stub" aria-hidden="true">
-    <span class="ticket__stub-type">{{ with $p.lengths }}{{ index . 0 }}{{ else }}Weekend{{ end }}</span>
   </div>
 </section>
