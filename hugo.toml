@@ -12,7 +12,7 @@ titleCaseStyle = "none"
   homeTitle = "Short Haul Hikes: long-weekend hiking trips in the UK and Europe"
   tagline = "Small trips. Proper adventures."
   # instagram = "shorthaulhikes"  # uncomment once the account is live
-  # googleAnalytics = "G-XXXXXXXXXX"  # GA4 measurement ID; uncomment and fill in to switch tracking on
+  googleAnalytics = "G-S3N5BE6LYF"  # GA4 measurement ID
 
 [taxonomies]
   country = "countries"
