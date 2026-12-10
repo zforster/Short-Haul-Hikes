@@ -25,7 +25,7 @@
       {{ with $p.distance_km }}<div><dt>Distance hiked</dt><dd>{{ . }} km{{ if or (not $p.finish) (eq $p.finish $p.start) }} round trip{{ end }}</dd></div>{{ end }}
       {{ with $p.ascent_m }}<div><dt>Ascent</dt><dd>{{ . }} m</dd></div>{{ end }}
       {{ with $p.transport }}<div><dt>Travel</dt><dd>{{ delimit . " and " }}</dd></div>{{ end }}
-      {{ with $p.stays }}<div><dt>Slept in</dt><dd>{{ delimit . " and " }}</dd></div>{{ end }}
+      {{ with $p.stays }}<div><dt>Accommodation</dt><dd>{{ delimit . " and " }}</dd></div>{{ end }}
     </dl>
   </div>
   <div class="ticket__stub" aria-hidden="true">
