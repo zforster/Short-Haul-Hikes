@@ -114,7 +114,7 @@ There are two ways back. Both start by following the ridgeline round to the summ
 
 ## If you'd rather not wild camp
 
-I slept on the ridge, so I haven't stayed at these, but they cover every budget and all are close enough to do Fan Brycheiniog as a day hike instead.
+**I haven't stayed at any of these myself**, as I wild camped on the ridge. I've picked them from research to cover every budget, and all are close enough to do Fan Brycheiniog as a day hike instead. Check reviews and opening times before you book.
 
 - **Campsite: The Wildman Woods, Llanddeusant.** A back-to-basics, almost-wild site on the River Sawdde, a few minutes' drive from the car park, with the Beacons Way passing by. Pitch in a field or in the woods, or book one of their bell tents if you don't have a tent. The lane in is long and narrow, so take it slowly.
 - **Hostel: Llanddeusant Youth Hostel.** A small, remote hostel in the old Red Lion pub, with the Black Mountain right behind it and a few tent pitches in the garden. Check opening dates directly before you go.
