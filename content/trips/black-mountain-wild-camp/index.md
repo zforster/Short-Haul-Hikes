@@ -12,7 +12,6 @@ nights: 1
 distance_km: 12       # from the GPX
 ascent_m: 570          # whole route, heights from EU-DEM so approximate
 gpx: "route.gpx"
-company: "solo"
 cover_alt: "Hiking across open moorland towards the Black Mountain escarpment"
 countries: ["Wales"]
 regions: ["Brecon Beacons"]
