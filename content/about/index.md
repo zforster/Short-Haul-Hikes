@@ -12,7 +12,7 @@ The idea is to make annual leave go further. A couple of days is enough for a wi
 
 ## Who's behind it
 
-I'm Zak, a software engineer working in London's finance sector. Long hours behind a desk left me craving the outdoors, and getting out into the hills, even for a weekend, became my reset. Short Haul Hikes is where I share the trips that fit around work.
+I'm Zak, a software engineer working in London's finance sector. Long hours behind a desk left me craving the outdoors. Getting out into the hills, even for a weekend, became my reset. Short Haul Hikes is where I share the trips that fit around work.
 
 {{< photo src="tent.jpg" alt="Zak standing next to his tent on Fan Brycheiniog" caption="After my first solo wild camp, on Fan Brycheiniog in the Brecon Beacons." >}}
 
