@@ -24,7 +24,7 @@ plan:
   best_time: "May to September, for long evenings and milder nights. Pick a calm forecast: the ridge has no shelter."
   getting_there: "Drive. It's about 240 miles and six hours from London. The last few miles are single-track lanes with limited visibility."
   getting_back: "The same way. Set off early to beat the traffic on a bank holiday."
-  sleeping: "Wild camp on the ridgeline at Twr y Fan Foel, just off the summit of Fan Brycheiniog. [TODO: campsite or B&B alternative]"
+  sleeping: "Wild camp on the ridgeline at Twr y Fan Foel, just off the summit of Fan Brycheiniog."  # TODO: add a campsite or B&B alternative
   food: "Nothing on the hill. Carry all your water, and extra in hot weather."
   kit: "A tent that copes with wind, all your water, a stove with two lighters, hand warmers for the night, and permethrin for ticks."
   maps: "[Komoot route](https://www.komoot.com/tour/3018561689?share_token=aHBE3WcFTrW7fdbqiL1prLSBxflpNiKaN723bVjHYea6ZnpLWb), OS Maps or OS Explorer OL12."
@@ -112,9 +112,11 @@ There are two ways back. Both start by following the ridgeline round to the summ
 
 {{< photo src="water.jpg" alt="A water stop near the reservoir" caption="Back near the reservoir, a good place for a water stop." >}}
 
+<!--
 ## If you'd rather not wild camp
 
 [TODO: your pick. One place to stay, why it's the one, and a simpler fallback. For example a campsite near Llanddeusant for a night under canvas with toilets, or a room in Llandovery, about half an hour's drive away, and hike Fan Brycheiniog as a day hike instead.]
+-->
 
 ## When to go
 
