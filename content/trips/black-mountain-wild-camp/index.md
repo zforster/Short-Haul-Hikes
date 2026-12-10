@@ -49,13 +49,13 @@ One night. Take the Friday or the Monday off and you'll have the rest of the wee
 
 <ul class="timing">
 <li><strong>Late morning:</strong> drive in. It’s about six hours from London.</li>
-<li><strong>Mid to late afternoon:</strong> start hiking. The climb takes about two hours, longer in the heat.</li>
+<li><strong>Mid to late afternoon:</strong> start hiking. The climb takes about two hours.</li>
 <li><strong>Sunset:</strong> pitch at Twr y Fan Foel, eat and watch the light go.</li>
 <li><strong>Sunrise:</strong> up early for the best of the trip, with the valleys often full of fog.</li>
 <li><strong>Breakfast time:</strong> pack up and head down. You can be back at the car by 9am.</li>
 </ul>
 
-I started in the early evening and it was cutting it fine. Rushing the climb in the heat made it much tougher than it needed to be, so aim to start at least three hours before sunset.
+Aim to start at least three hours before sunset. The climb is much tougher if you're rushing to beat the light.
 
 ## Getting there and parking
 
@@ -132,7 +132,7 @@ You don't need much for one night, but a few things matter more on this hike tha
 
 - **Water.** There's no source on the hill, so carry everything for the climb, dinner and breakfast, and extra in hot weather. I took an 0.8 L Ecozen flask and a 58 Pattern bottle.
 - **A tent that copes with wind.** I used the Naturehike Cloud Up Pro (1.53 kg). Peg it out fully, because the ridge is completely exposed.
-- **Sleep kit, plus hand warmers.** I used a Simond 5°C sleeping bag and inflatable mat. It was a little chilly even in a heatwave, so I put hand warmers in the bag.
+- **Sleep kit, plus hand warmers.** I used a Simond 5°C sleeping bag and inflatable mat. It can be chilly on the ridge overnight, even in summer, so I put hand warmers in the bag.
 - **Stove, fuel and two lighters.** A hexi stove with Godora solid fuel tablets and an aluminium mess tin. Hexamine fuel is now regulated in the UK, with possession punishable by up to two years in prison, so use non-hexamine tablets. Pack two lighters, then check you've packed them.
 - **Backup food.** Wayfarer meals work hot or cold, which saved dinner when I forgot the lighters.
 - **Warm and waterproof layers.** A Rab Tecton fleece, Rab Downpour jacket and a beanie, for the wind after dark and at sunrise.
@@ -146,7 +146,7 @@ My full kit list, with weights, is [on LighterPack](https://lighterpack.com/r/d4
 
 ## How it went for me
 
-This was my first solo wild camp, on a bank holiday weekend in the middle of a heatwave. I missed the turn after the reservoir until my watch buzzed at me, hurried up to beat the fading light, then found I'd left both lighters in London. Dinner was cold chilli and a cold cup of black tea, which was surprisingly refreshing after the climb.
+This was my first solo wild camp, on a bank holiday weekend in the middle of a heatwave. I started in the early evening, which was cutting it fine. I missed the turn after the reservoir until my watch buzzed at me, then rushed the climb to beat the fading light, which in the heat made it much tougher than it needed to be. At the top I found I'd left both lighters in London. Dinner was cold chilli and a cold cup of black tea, which was surprisingly refreshing after the climb.
 
 The wind rattled the tent all night and I got two and a half hours of sleep, but waking up to the sunrise made up for it. I found a couple of squashed ticks under the ground sheet while packing up, and was moving by seven and back at the car with time to spare for the rest of the weekend.
 
