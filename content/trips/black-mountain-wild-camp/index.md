@@ -16,7 +16,6 @@ company: "solo"
 cover_alt: "Hiking across open moorland towards the Black Mountain escarpment"
 countries: ["Wales"]
 regions: ["Brecon Beacons"]
-trails: ["Black Mountain"]
 stays: ["Wild camp"]
 lengths: ["1 night"]
 transport: ["Car"]

@@ -14,7 +14,6 @@ company: "with a friend"
 gpx: "route.gpx"       # APPROXIMATE SAMPLE. Replace with your recorded track.
 countries: ["England"]
 regions: ["South Downs"]
-trails: ["South Downs Way"]
 stays: ["Pubs and inns"]   # TODO: check
 lengths: ["1 night"]
 transport: ["Train"]

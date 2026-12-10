@@ -14,7 +14,6 @@ gpx: "route.gpx"
 company: ""            # TODO: solo or with someone?
 countries: ["Austria", "Switzerland"]
 regions: ["Rätikon"]
-trails: ["Rätikon High Trail"]
 stays: ["Mountain huts"]
 lengths: ["2 nights"]
 transport: ["Plane", "Train"]

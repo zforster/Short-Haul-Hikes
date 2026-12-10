@@ -3,8 +3,7 @@
 <article class="trip">
   <header class="trip-head wrap">
     <p class="trip-head__where">
-      {{ with .GetTerms "trails" }}{{ range $i, $t := . }}{{ if $i }}, {{ end }}<a href="{{ $t.RelPermalink }}">{{ $t.LinkTitle }}</a>{{ end }}{{ end }}
-      {{ with .GetTerms "regions" }} in {{ range $i, $t := . }}{{ if $i }} and {{ end }}<a href="{{ $t.RelPermalink }}">{{ $t.LinkTitle }}</a>{{ end }}{{ end }}{{ with .GetTerms "countries" }}, {{ range $i, $t := . }}{{ if $i }} and {{ end }}<a href="{{ $t.RelPermalink }}">{{ $t.LinkTitle }}</a>{{ end }}{{ end }}
+      {{ with .GetTerms "regions" }}{{ range $i, $t := . }}{{ if $i }} and {{ end }}<a href="{{ $t.RelPermalink }}">{{ $t.LinkTitle }}</a>{{ end }}{{ end }}{{ with .GetTerms "countries" }}, {{ range $i, $t := . }}{{ if $i }} and {{ end }}<a href="{{ $t.RelPermalink }}">{{ $t.LinkTitle }}</a>{{ end }}{{ end }}
     </p>
     <h1 class="trip-head__title">{{ .LinkTitle }}</h1>
     {{ with .Description }}<p class="trip-head__dek">{{ . }}</p>{{ end }}

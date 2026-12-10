@@ -14,7 +14,6 @@ company: ""
 gpx: "route.gpx"
 countries: []     # e.g. "England", "Wales", "Austria"
 regions: []
-trails: []
 stays: []          # e.g. "Pubs and inns", "Wild camp", "Bunkhouse", "Mountain huts"
 lengths: []        # "1 night", "2 nights" or "3 nights"
 transport: []      # "Train", "Car", "Plane"

@@ -17,7 +17,6 @@ titleCaseStyle = "none"
 [taxonomies]
   country = "countries"
   region = "regions"
-  trail = "trails"
   stay = "stays"
   length = "lengths"
   transport = "transport"

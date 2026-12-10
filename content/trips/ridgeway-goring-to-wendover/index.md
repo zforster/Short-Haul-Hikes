@@ -15,7 +15,6 @@ company: "with my brother"
 gpx: "route.gpx"       # APPROXIMATE SAMPLE. Replace with your recorded track.
 countries: ["England"]
 regions: ["Chilterns"]
-trails: ["The Ridgeway"]
 stays: ["Pubs and inns"]
 lengths: ["2 nights"]
 transport: ["Train"]
