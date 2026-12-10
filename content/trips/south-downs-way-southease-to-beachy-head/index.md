@@ -3,7 +3,6 @@ title: "South Downs Way, Southease to Beachy Head"
 description: "A simple weekend on the chalk, with a night in Alfriston and a World Cup quarter-final in the pub."
 date: 2026-07-11       # TODO: set the real date
 draft: true
-leave: "Sat morning"   # TODO: check
 depart: "London Victoria"   # TODO: check
 start: "Southease"
 finish: "Beachy Head"

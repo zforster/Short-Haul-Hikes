@@ -3,7 +3,6 @@ title: "Hut to hut on the Rätikon High Trail"
 description: "A three-day loop from the Lünersee through Austria and Switzerland, with nights at the Lindauer Hütte and the Carschinahütte. A first Alpine hut trip that fits in a long weekend from London."
 date: 2026-06-26       # TODO: check, taken from the GPX
 draft: true
-leave: "Fri morning"   # TODO: check
 depart: "London (TODO: which airport)"
 start: "Lünerseebahn, Brand"
 finish: "Lünerseebahn, Brand"

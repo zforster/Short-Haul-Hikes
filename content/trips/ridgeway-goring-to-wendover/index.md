@@ -4,7 +4,6 @@ description: "Two nights in Chiltern pubs, hiking the eastern half of the Ridgew
 date: 2026-11-13
 draft: true
 # Sample values below. Check every number before publishing.
-leave: "Fri evening"
 depart: "London Paddington"
 start: "Goring & Streatley"
 finish: "Wendover"

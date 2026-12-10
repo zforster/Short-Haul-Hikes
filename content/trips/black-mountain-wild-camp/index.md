@@ -5,7 +5,6 @@ description: "A one-night wild camp in the Brecon Beacons: a steep hike from the
 date: 2026-07-05       # TODO: set to the date you actually hiked (a bank holiday weekend)
 draft: false
 lastmod: 2026-12-09
-leave: "Bank holiday"
 start: "Llyn y Fan Fach car park"
 finish: "Llyn y Fan Fach car park"
 nights: 1
@@ -21,7 +20,7 @@ transport: ["Car"]
 plan:
   best_time: "May to September, for long evenings and milder nights. Pick a calm forecast: the ridge has no shelter."
   getting_there: "Drive. It's about 240 miles and six hours from London. The last few miles are single-track lanes with limited visibility."
-  getting_back: "The same way. Set off early to beat the traffic on a bank holiday."
+  getting_back: "The same way. Set off early to beat the traffic."
   sleeping: "Wild camp on the ridgeline at Twr y Fan Foel, just off the summit of Fan Brycheiniog. Not wild camping? There are campsite, pub and hotel options below."
   food: "Nothing on the hill. Carry all your water, and extra in hot weather."
   kit: "A tent that copes with wind, all your water, a stove with two lighters, hand warmers for the night, and permethrin for ticks."
@@ -49,7 +48,7 @@ That makes it an ideal one-night wild camp. You can drive from London, start hik
 One night. Take the Friday or the Monday off and you'll have the rest of the weekend free. A typical summer timing:
 
 <ul class="timing">
-<li><strong>Midday:</strong> leave London. It’s about six hours to the car park.</li>
+<li><strong>Afternoon:</strong> drive in. It’s about six hours from London.</li>
 <li><strong>Early evening:</strong> start hiking. The climb takes about two hours.</li>
 <li><strong>Sunset:</strong> pitch at Twr y Fan Foel, eat and watch the light go.</li>
 <li><strong>Sunrise:</strong> up early for the best of the trip, with the valleys often full of fog.</li>
@@ -62,7 +61,7 @@ Leave yourself a margin on the climb. The steep section is the last place you wa
 
 Park at **Llyn y Fan Fach car park (SA19 9UN)**. It's a small, free gravel car park, and overnight parking is allowed. From London it's about 240 miles, or six hours' drive.
 
-The last few miles are narrow single-track lanes with limited visibility and only just enough room for one car. Take it slowly. On a sunny bank holiday weekend there was still plenty of space.
+The last few miles are narrow single-track lanes with limited visibility and only just enough room for one car. Take it slowly. Even on a sunny summer weekend there was plenty of space.
 
 ## The route up
 

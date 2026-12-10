@@ -4,7 +4,6 @@ linkTitle: ""   # short title for the page heading and cards; title is the longe
 description: ""
 date: {{ .Date }}
 draft: true
-leave: "Fri evening"
 start: ""
 finish: ""
 nights: 2
