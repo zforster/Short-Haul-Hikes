@@ -6,7 +6,7 @@ build:
 description: "Hiking guides for people with desk jobs and not much annual leave. Most trips fit in a long weekend."
 ---
 
-Short Haul Hikes is a collection of hiking guides for people who work a desk job, feel a bit stuck in the weekly routine, and want to get outdoors regularly without using up their annual leave, spending weeks planning or paying a fortune. Most trips fit into a long weekend: take the Friday or the Monday off, and you're back at work having explored the peaks. The trips are planned from the south east of England, but most work just as well from elsewhere in the UK or Europe.
+Short Haul Hikes is a collection of hiking guides for people who work a desk job, feel a bit stuck in the weekly routine, and want to get outdoors regularly without using big chunks of their annual leave, spending weeks planning or paying a fortune. Most trips fit into a long weekend: take the Friday or the Monday off, and you're back at work having explored the peaks. The trips are planned from the south east of England, but most work just as well from elsewhere in the UK or Europe.
 
 The idea is to make annual leave go further. A couple of days is enough for a wild camp in Wales or a two-day hike along the South Downs Way, and a few more gets you hut to hut in the Alps. Small trips like these mean you can fit several adventures into a year instead of saving everything for one.
 
