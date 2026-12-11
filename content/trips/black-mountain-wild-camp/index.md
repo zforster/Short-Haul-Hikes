@@ -20,23 +20,22 @@ transport: ["Car"]
 plan:
   best_time: "May to September, for the best chance of good weather, long evenings and milder nights."
   getting_there: "Drive. It's about five hours from London. The last few miles are single-track lanes with limited visibility."
-  getting_back: "The same way. Set off early to beat the traffic."
   sleeping: "Wild camp on the ridgeline at Twr y Fan Foel, just off the summit of Fan Brycheiniog. Not wild camping? There are campsite, pub and hotel options below."
   food: "Nothing on the hill. Carry all your water, and extra in hot weather."
-  kit: "A tent, all your water, a stove with two lighters, hand warmers for the night, and permethrin for ticks."
+  kit: "A tent, all your water, a cooking system, hand warmers for the night, and permethrin for ticks."
   maps: "[Komoot route](https://www.komoot.com/tour/3018561689?share_token=aHBE3WcFTrW7fdbqiL1prLSBxflpNiKaN723bVjHYea6ZnpLWb), OS Maps or OS Explorer OL12."
   cost: "Parking is free. Fuel is the main cost."
-  tip: "Pack two lighters. Then check you've packed them."
+  tip: "Allow more time, so you're not rushing to beat the sunset."
 ---
 
-The Brecon Beacons is one of 15 national parks in the UK, and a popular destination for hikers and wild campers. Nestled within its quieter western end sits the Black Mountain, not to be confused with the Black Mountains in the east. It's a range of escarpments and lakes carved by glaciers during the last ice age, and it sees far fewer people than the most popular peak in the area, Pen y Fan, so the lower footfall gives it more of a feeling of being somewhere remote. Its highest point, Fan Brycheiniog (802m), is only 2.5 miles from a free car park at Llyn y Fan Fach, which allows overnight parking.
+The Brecon Beacons is one of 15 national parks in the UK, and a popular destination for hikers and wild campers. Nestled within its quieter western end sits the Black Mountain (not to be confused with the Black Mountains in the east). It's a range of escarpments and lakes carved by glaciers during the last ice age, and it sees far fewer people than the most popular peak in the area, Pen y Fan. You'll still meet people on the hike, but it has a more remote feel. Its highest point, Fan Brycheiniog (802m), is only 2.5 miles from a free car park at Llyn y Fan Fach, which allows overnight parking.
 
 That makes it an ideal location for a one-night wild camp. You can drive from London, start hiking in the late afternoon, pitch on the ridge before sunset and be back at the car by breakfast. It's a perfect candidate for a first solo wild camp, and it's steep enough to feel like you've earned the view.
 
 {{< before >}}
 - **Wild camping isn't technically permitted in Wales without the landowner's permission.** In practice, it's widely tolerated if you pitch high, arrive late, leave early and leave no trace. Be respectful of the land and anyone else using it.
-- **Check the weather forecast.** You'll be camping on an exposed ridge near the summit, where the wind can pick up after sunset, so avoid nights with strong wind. Depending on the weather, pack sun protection too.
-- **Prepare properly.** Pack everything you need, including all your water. Beyond the reservoir near the start, there's nowhere reliable to fill up on the route. Bring warm and waterproof layers for the night too. See What to pack below.
+- **Check the weather forecast.** You'll be camping on an exposed ridge near the summit, so check the forecast to make sure your trip is free from bad weather. Depending on the weather, pack sun protection too.
+- **Prepare properly.** Pack everything you need, including all your water. Beyond the reservoir near the start, there's nowhere reliable to fill up on the route. Bring warm and waterproof layers for the night too. See [What to pack](#what-to-pack) below.
 - **The drive to the car park ends on narrow single-track lanes.** You may need to reverse to let oncoming cars pass, so drive slowly and carefully, especially in the early evening when day hikers are leaving.
 - **Ticks are common.** Stay out of long grass where you can, treat your clothes with permethrin, and check yourself before you sleep.
 {{< /before >}}
@@ -49,7 +48,7 @@ One night. Take the Friday or the Monday off and you'll have the rest of the wee
 
 <ul class="timing">
 <li><strong>Late morning:</strong> drive in. It’s about five hours from London.</li>
-<li><strong>Mid to late afternoon:</strong> start hiking. The climb takes about two hours.</li>
+<li><strong>Mid to late afternoon:</strong> start hiking. The hike up takes about two hours.</li>
 <li><strong>Sunset:</strong> pitch at Twr y Fan Foel, eat and watch the light go.</li>
 <li><strong>Sunrise:</strong> get up early to watch a dramatic sunrise, with the clag clinging to the valleys below.</li>
 <li><strong>Early morning:</strong> pack up and head down. You can be back at the car by 9am.</li>
@@ -113,9 +112,9 @@ There are two ways back. Both start by following the ridgeline round to the summ
 
 **I haven't stayed at any of these myself**, as I wild camped on the ridge. I've picked them from research to cover a range of options, and all are close enough to do Fan Brycheiniog as a day hike instead. Check reviews and opening times before you book.
 
-- **Campsite: The Wildman Woods, Llanddeusant.** A back-to-basics, almost-wild site on the River Sawdde, a few minutes' drive from the car park, with the Beacons Way passing by. Pitch in a field or in the woods, or book one of their bell tents if you don't have a tent. The lane in is long and narrow, so take it slowly.
+- **Campsite: The Wildman Woods, Llanddeusant.** A back-to-basics, almost-wild site on the River Sawdde, a few minutes' drive from the car park, with the Beacons Way passing by. Pitch in a field or in the woods, or book one of their bell tents if you don't have a tent.
 - **Hostel: Llanddeusant Youth Hostel.** A small, remote hostel in the old Red Lion pub, with the Black Mountain right behind it and a few tent pitches in the garden. Check opening dates directly before you go.
-- **Pub with rooms: Y Castell, Llangadog.** An 18th-century coaching inn about 20 minutes' drive away, with six rooms and a restaurant. Book dinner ahead, as the kitchen is closed on Mondays and Tuesdays.
+- **Pub with rooms: Y Castell, Llangadog.** An 18th-century coaching inn about 20 minutes' drive away, with six rooms and a restaurant. Book dinner ahead and check which days the kitchen is open.
 - **Town hotel: Llandovery.** If you want shops and a choice of places to eat, Llandovery is about half an hour's drive away. The Castle Hotel is a traditional coaching inn, and The New White Lion is the smarter boutique option.
 
 ## When to go
@@ -129,14 +128,14 @@ Outside summer, the ridge is cold and can hold snow and ice, so it's a harder tr
 You don't need much for one night, but a few things matter more on this hike than usual:
 
 - **Water.** There's no source on the hill, so carry everything for the climb, dinner and breakfast, and extra in hot weather. I took an 0.8 L Ecozen flask and a 58 Pattern bottle.
-- **A tent.** I used the Naturehike Cloud Up Pro (1.53 kg). Peg it out fully, as the ridge is exposed.
+- **A tent.** I used the Naturehike Cloud Up Pro (1.53 kg).
 - **Sleep kit, plus hand warmers.** I used a Simond 5°C sleeping bag and inflatable mat. It can be chilly on the ridge overnight, even in summer, so I put hand warmers in the bag.
-- **Stove, fuel and two lighters.** Any small stove and fuel source will do, plus a pot or mess tin. Pack two lighters, then check you've packed them.
-- **Food.** Wayfarer meals work hot or cold, which saved dinner when I forgot the lighters.
+- **A cooking system.** Any small stove or cooking setup will do.
+- **Food.** I like Wayfarer meals, as they can be eaten hot or cold.
 - **Warm and waterproof layers.** A fleece, a waterproof jacket and a warm hat, for the cold after dark and at sunrise.
 - **Tick protection.** Permethrin spray on your clothes, and a tick check before bed.
-- **Navigation.** The route on a GPS watch for the easy-to-miss turn after the reservoir, with OS Explorer OL12 and a compass as backup.
-- **A head torch** if you're finishing the climb near dusk.
+- **Navigation.** I use a Garmin Instinct E with the route loaded. A phone with OS Maps, AllTrails or Komoot works too, and carry a paper map (OS Explorer OL12) and compass as backup.
+- **A head torch** for getting around camp at night.
 
 My full kit list, with weights, is [on LighterPack](https://lighterpack.com/r/d4v8q5).
 
@@ -144,9 +143,9 @@ My full kit list, with weights, is [on LighterPack](https://lighterpack.com/r/d4
 
 ## How it went for me
 
-This was my first solo wild camp, on a bank holiday weekend in the middle of a heatwave. I started in the early evening, which was cutting it fine. I missed the turn after the reservoir until my watch buzzed at me, then rushed the hike up to beat the fading light, which in the heat made it much tougher than it needed to be. At the top I found I'd left both lighters in London. Dinner was cold chilli and a cold cup of black tea, which was surprisingly refreshing after the climb.
+This was my first solo wild camp, on a bank holiday weekend in the middle of a heatwave. I started in the early evening, which was cutting it fine. I missed the turn after the reservoir until my watch buzzed at me, then rushed the hike up to beat the fading light, which in the heat made it much tougher than it needed to be. At the top I found I'd left both lighters for my stove in London. Dinner was cold chilli and a cold cup of black tea, which was surprisingly refreshing after the climb.
 
-The wind rattled the tent all night and I got two and a half hours of sleep, but waking up to the sunrise made up for it. I found a couple of squashed ticks under the ground sheet while packing up, and was moving by seven and back at the car with time to spare for the rest of the weekend.
+The wind rattled the tent all night and I got two and a half hours of sleep, but waking up to the sunrise made up for it. I found a couple of squashed ticks under the ground sheet while packing up, which was a reminder to be careful and take preventative measures. I was moving by seven and back at the car with time to spare for the rest of the weekend.
 
 If you've been putting off going solo, this is a very good place to start.
 
