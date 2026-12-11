@@ -34,9 +34,9 @@ The Brecon Beacons is one of 15 national parks in the UK, and a popular destinat
 That makes it an ideal location for a one-night wild camp. You can drive from London, start hiking in the late afternoon, pitch on the ridge before sunset and be back at the car by breakfast. It's a perfect candidate for a first solo wild camp, and it's steep enough to feel like you've earned the view.
 
 {{< before >}}
-- **Wild camping isn't technically permitted in Wales without the landowner's permission.** The national park says most landowners don't give it, and there's none on National Park Authority land. In practice, it's widely tolerated if you pitch high, arrive late, leave early and leave no trace. Be respectful of the land and anyone else using it.
-- **Check the weather forecast.** The ridge is exposed and the wind picks up after sunset, so avoid nights with strong wind. Depending on the weather, pack sun protection too.
-- **Prepare properly.** There's no water on the hill, so carry everything you need, along with warm and waterproof layers for the night. See What to pack below.
+- **Wild camping isn't technically permitted in Wales without the landowner's permission.** In practice, it's widely tolerated if you pitch high, arrive late, leave early and leave no trace. Be respectful of the land and anyone else using it.
+- **Check the weather forecast.** You'll be camping on an exposed ridge near the summit, and the wind picks up after sunset, so avoid nights with strong wind. Depending on the weather, pack sun protection too.
+- **Prepare properly.** Pack everything you need, including all your water, as there's none on the hill. Bring warm and waterproof layers for the night too. See What to pack below.
 - **The drive to the car park ends on narrow single-track lanes.** They can need some tricky reversing and slow, cautious driving, especially in the early evening when day hikers are leaving.
 - **Ticks are common.** Stay out of long grass where you can, treat your clothes with permethrin, and check yourself before you sleep.
 {{< /before >}}
