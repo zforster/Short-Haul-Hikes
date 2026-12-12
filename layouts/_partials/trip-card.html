@@ -16,7 +16,6 @@
     {{ with .Params.card_summary }}<span class="card__summary">{{ . }}</span>{{ end }}
     <span class="card__facts">
       {{ with .Params.lengths }}<span>{{ index . 0 }}</span>{{ end }}
-      {{ with .Params.transport }}<span>{{ delimit . " and " }}</span>{{ end }}
       {{ with .Params.stays }}<span>{{ index . 0 }}</span>{{ end }}
     </span>
   </div>
