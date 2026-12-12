@@ -2,7 +2,7 @@
 title: "Fan Brycheiniog: a one-night wild camp and hike in the Brecon Beacons"
 linkTitle: "An overnight wild camp on Fan Brycheiniog"
 description: "A one-night wild camp in the Brecon Beacons: a steep hike from the Llyn y Fan Fach car park to the summit of Fan Brycheiniog, a ridgeline pitch and a big sunrise. A good first solo wild camp."
-card_summary: "A short, steep hike to a ridgeline wild camp and a big sunrise."   # one line shown on trip cards
+card_summary: "A short, steep hike to a ridgeline wild camp above the glacial lakes."   # one line shown on trip cards
 date: 2026-05-25       # hiked May 2026 (exact day not confirmed)
 draft: false
 lastmod: 2026-12-11
