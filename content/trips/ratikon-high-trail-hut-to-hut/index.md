@@ -19,12 +19,12 @@ lengths: ["2 nights"]
 transport: ["Plane", "Train"]
 plan:
   best_time: "Late June to September, when both huts are staffed and the passes are usually clear of snow."
-  getting_there: "Fly to Zurich, then the train to Bludenz, about two hours. From Bludenz, the 580 bus to the Lünerseebahn and the cable car up to the lake."
+  getting_there: "Fly to Zurich, then the direct train to Bludenz, about two and a half hours. From Bludenz, the 580 bus (about 20 minutes) to the Lünerseebahn and the cable car up to the lake."
   sleeping: "A hotel in Bludenz at each end, where you can leave anything you don't need on the trail. On the trail, the Lindauer Hütte and the Carschinahütte, both with dorms and half board."
-  food: "Dinner and breakfast at both huts. Day 2 passes the Tilisunahütte for lunch. Carry lunch and snacks for days 1 and 3."
+  food: "Dinner and breakfast at both huts. The Lindauer Hütte makes packed lunches if you order by 19:00 the night before. Day 2 passes the Tilisunahütte for lunch. Carry lunch and snacks for days 1 and 3."
   kit: "A hut sleeping bag liner, layers, sun protection, sturdy boots, and cash in euros and Swiss francs."
   maps: "The route is signed throughout. Load it on your phone or watch, and carry a paper map as a backup. Kompass 032 Brandnertal covers the whole loop."
-  cost: "Lünerseebahn return €26. A double room in Bludenz about €130–165 a night (2026)."
+  cost: "About £600 per person in 2026, sharing a room: flights about £215, the train from Zurich €111 return, two nights in Bludenz about £125, the huts about €60 and CHF 115, and the Lünerseebahn €26."
   tip: "Take lunch and snacks on day 1."
 ---
 
@@ -37,7 +37,7 @@ This loop starts and finishes at the Lünersee, a turquoise lake high above Bran
 - **Day 2 has an exposed ridge.** The Bilkengrat is narrow, with loose rock and a fixed metal cable to hold. It's not technical, but you need to be sure-footed and comfortable with height.
 - **Carry lunch and snacks.** There's nowhere to buy food between the Lünersee and the Lindauer Hütte on day 1, or between the Carschinahütte and the Lünersee on day 3.
 - **Start each day early.** Summer storms in the Rätikon tend to build in the afternoon, and the passes are no place to be in one. Check the forecast before you set off.
-- **Bring cash and a hut sleeping bag liner.** The Carschinahütte is cash only, and a liner is required in both huts.
+- **Bring cash and a hut sleeping bag liner.** The Carschinahütte is cash only, the Lindauer Hütte only takes cards for €30 or more, and a liner is required in both huts.
 {{< /before >}}
 
 ## How long do you need?
@@ -45,7 +45,7 @@ This loop starts and finishes at the Lünersee, a turquoise lake high above Bran
 Four nights: two in huts on the trail, with a night in Bludenz at each end. Wrapped around a weekend, that's about three days of annual leave.
 
 <ul class="timing">
-<li><strong>Day 0:</strong> fly to Zurich and take the train to Bludenz. Stay the night there.</li>
+<li><strong>Day 0:</strong> fly to Zurich and take the direct train to Bludenz. Stay the night there.</li>
 <li><strong>Day 1:</strong> bus and cable car up to the Lünersee, then hike to the Lindauer Hütte.</li>
 <li><strong>Day 2:</strong> over the Bilkengrat into Switzerland and on to the Carschinahütte.</li>
 <li><strong>Day 3:</strong> the Prättigauer Höhenweg back to the Lünersee, then down to Bludenz for the night.</li>
@@ -54,9 +54,9 @@ Four nights: two in huts on the trail, with a night in Bludenz at each end. Wrap
 
 ## Getting there
 
-Fly to Zurich, then take the train to Bludenz, the gateway town for the Brandnertal and the Montafon. It takes about two hours with one or two changes. There isn't much to do in Bludenz itself, but it's a convenient place to sleep before and after the trail. There's no luggage transfer between the huts, so book the same hotel at both ends and leave anything you don't need with them.
+Fly to Zurich, then take the train to Bludenz, the gateway town for the Brandnertal and the Montafon. The train runs direct and takes about two and a half hours. A standard ticket was €55.30 each way in 2026. There isn't much to do in Bludenz itself, but it's a convenient place to sleep before and after the trail. There's no luggage transfer between the huts, so book the same hotel at both ends and leave anything you don't need with them.
 
-From Bludenz, the 580 bus runs up the Brandnertal to the Lünerseebahn valley station. The cable car then takes six minutes to reach the lake and the Douglasshütte, where the hike starts. A return ticket costs €26 in 2026. The bus only runs while the cable car is operating, so if you miss it you'll need a taxi.
+From Bludenz, the 580 bus runs up the Brandnertal to the Lünerseebahn valley station, about 20 minutes away. Check where the stop is before you arrive, as it isn't obvious. The cable car then takes six minutes to reach the lake and the Douglasshütte, where the hike starts. A return ticket costs €26 in 2026. The bus only runs while the cable car is operating, so if you miss it you'll need a taxi.
 
 {{< photo src="lunersee_arrival.jpg" alt="The turquoise Lünersee just above the cable car station" caption="The Lünersee, a few minutes from the top of the cable car." >}}
 
@@ -112,7 +112,7 @@ The last day follows the Prättigauer Höhenweg west along the Swiss side of the
 
 ## The huts
 
-**Lindauer Hütte (1,744 m).** The bigger of the two, run by the German Alpine Club, with more modern facilities, including paid hot showers. It sits at the head of the Gauertal, right beneath the Drei Türme, and has been taking in hikers since 1899. It even has its own alpine botanical garden, worth a wander before dinner.
+**Lindauer Hütte (1,744 m).** The bigger of the two, run by the German Alpine Club, with more modern facilities, including hot showers: a €2 coin buys about two minutes. It sits at the head of the Gauertal, right beneath the Drei Türme, and has been taking in hikers since 1899. It even has its own alpine botanical garden, worth a wander before dinner.
 
 {{< photo src="lindauer_hutte.jpg" alt="The wooden Lindauer Hütte" caption="The Lindauer Hütte." >}}
 
@@ -120,7 +120,7 @@ The last day follows the Prättigauer Höhenweg west along the Swiss side of the
 
 {{< photo src="carschina_terrace.jpg" alt="Sitting on the Carschinahütte terrace by the Swiss flag" caption="The terrace at the Carschinahütte." >}}
 
-Both huts serve half board: dinner and breakfast. The Lindauer Hütte takes cards and cash, but the Carschinahütte is cash only. Hut WiFi is patchy, and phone signal comes and goes, mostly on the passes and peaks.
+Both huts serve half board: dinner and breakfast. At the Lindauer Hütte, dinner is 17:30 to 19:00 and breakfast 07:00 to 08:00, and a bed with half board cost about €60 in 2026 (€15 for the bed, €44.50 for the meals). Pay in cash, as cards need a €30 minimum. The Carschinahütte cost CHF 115 for a bed and half board, cash only. Hut WiFi is patchy, and phone signal comes and goes, mostly on the passes and peaks.
 
 ## Booking the huts
 
@@ -144,11 +144,11 @@ You don't need much: the huts provide beds, blankets, dinner and breakfast.
 
 ## How it went for me
 
-This is one of my favourite trips I've done, mostly because it's so simple. You pack a backpack, hike all day in big open country with a good friend, and stay in a hut at night. There's nothing else to think about. We stayed at the Alpstadt Lifestyle Hotel in Bludenz both nights and left our spare bags there, which kept our packs light. I followed the route on my Garmin, with a paper map as a backup.
+This is one of my favourite trips I've done, mostly because it's so simple. You pack a backpack, hike all day in big open country with a good friend, and stay in a hut at night. There's nothing else to think about. It didn't start smoothly: our train to Bludenz was stuck for over two hours on the way in. We stayed at the Alpstadt Lifestyle Hotel in Bludenz both nights and left our spare bags there, which kept our packs light. I followed the route on my Garmin, with a paper map as a backup.
 
 {{< photo src="train.jpg" alt="Two friends on the train" caption="On the train to Bludenz." >}}
 
-Our one big mistake was on day 1. We ate at the Douglasshütte by the Lünersee before we set off and didn't take any food or snacks for the trail, so we were really flagging by the time we reached the Lindauer Hütte. It was very warm, and the paths were almost entirely clear of snow and ice by the end of June.
+Our one big mistake was on day 1. We ate at the Douglasshütte by the Lünersee before we set off and had them make us some sandwiches, which turned out smaller than we expected. We'd assumed there would be huts along the way, so we took nothing else and were really flagging by the time we reached the Lindauer Hütte. That evening a thunderstorm built over the valley, which was a good reminder of why you start early. It was very warm, and the paths were almost entirely clear of snow and ice by the end of June.
 
 On day 2, fog rolled over the Bilkengrat as we crossed, which hid most of the drop. With the fixed cable to hold, it was far less nerve-wracking than I'd expected. That night at the Carschinahütte we shared a dorm with a mum and her two daughters, after a dinner of pasta with bacon and a few beers.
 
