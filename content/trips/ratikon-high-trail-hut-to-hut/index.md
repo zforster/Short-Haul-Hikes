@@ -87,7 +87,7 @@ This is the biggest day and the best one. From the hut, the path climbs east ont
 
 {{< photo src="gauertal_forest.jpg" alt="Looking out over the Gauertal through the trees" caption="The forest above the Gauertal, early on day 2." >}}
 
-{{< photo src="bilkengrat_fog.jpg" alt="A hiker with arms outstretched on the Bilkengrat in thick fog" caption="On the Bilkengrat, with the fog hiding the drop." wide="true" >}}
+{{< photo src="bilkengrat_fog.jpg" alt="A hiker standing on the Bilkengrat in thick fog" caption="On the Bilkengrat, with the fog hiding the drop." wide="true" >}}
 
 {{< photo src="bilkengrat_ridge.jpg" alt="Two hikers on the rocky Bilkengrat ridge in the fog" caption="The ridge towards the Schwarze Scharte." >}}
 
