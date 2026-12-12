@@ -2,7 +2,7 @@
 title: "Fan Brycheiniog: a one-night wild camp and hike in the Brecon Beacons"
 linkTitle: "An overnight wild camp on Fan Brycheiniog"
 description: "A one-night wild camp in the Brecon Beacons: a steep hike from the Llyn y Fan Fach car park to the summit of Fan Brycheiniog, a ridgeline pitch and a big sunrise. A good first solo wild camp."
-card_summary: "A short, steep hike to a ridgeline wild camp, overlooking the Glasfydd Forest."   # one line shown on trip cards
+card_summary: "A short, steep hike to a ridgeline wild camp, overlooking the Glasfynydd Forest."   # one line shown on trip cards
 date: 2026-05-25       # hiked May 2026 (exact day not confirmed)
 draft: false
 lastmod: 2026-12-11
@@ -87,9 +87,9 @@ It's harder than it looks. 2.5 miles sounds short, but the 10 to 15 degree incli
 
 ## Where to wild camp
 
-A great spot is **Twr y Fan Foel**, just left of the summit, on the ridgeline overlooking Glasfydd Forest. After the bare moorland, the trees below make a welcome contrast.
+A great spot is **Twr y Fan Foel**, just left of the summit, on the ridgeline overlooking Glasfynydd Forest. After the bare moorland, the trees below make a welcome contrast.
 
-{{< photo src="view.jpg" alt="A tent pitched high on the ridgeline overlooking Glasfydd Forest" caption="The pitch at Twr y Fan Foel, overlooking Glasfydd Forest." wide="true" >}}
+{{< photo src="view.jpg" alt="A tent pitched high on the ridgeline overlooking Glasfynydd Forest" caption="The pitch at Twr y Fan Foel, overlooking Glasfynydd Forest." wide="true" >}}
 
 The ridge is exposed, so peg everything out properly. On a windy night, expect the tent to rattle and not much sleep.
 
