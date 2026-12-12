@@ -21,7 +21,10 @@
 <link rel="preload" href="{{ "fonts/source-serif-4-latin-opsz-normal.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
 {{ $css := resources.Get "css/main.css" | minify | fingerprint }}
 <link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
-<link rel="icon" href="{{ "favicon.svg" | relURL }}" type="image/svg+xml">
+<link rel="icon" href="{{ "favicon.ico" | relURL }}" sizes="48x48">
+<link rel="icon" href="{{ "icon-full.svg" | relURL }}" type="image/svg+xml">
+<link rel="icon" href="{{ "favicon-192.png" | relURL }}" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="{{ "apple-touch-icon.png" | relURL }}">
 {{ partial "schema.html" . }}
 {{ partial "analytics.html" . }}
 {{ range .AlternativeOutputFormats -}}
