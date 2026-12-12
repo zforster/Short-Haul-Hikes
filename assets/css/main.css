@@ -145,7 +145,7 @@ p { margin: 0 0 1em; }
   position: absolute; inset: 0;
   background: url("../img/contours-light.svg") center / cover no-repeat;
   opacity: 0.4;
-  /* Softer behind the text, full strength around the map */
+  /* Softer behind the text; on wide screens, quietest behind the map (see below) */
   -webkit-mask-image: linear-gradient(to bottom, rgba(0,0,0,.45) 0, rgba(0,0,0,.45) 38%, #000 52%);
           mask-image: linear-gradient(to bottom, rgba(0,0,0,.45) 0, rgba(0,0,0,.45) 38%, #000 52%);
 }
@@ -170,8 +170,9 @@ p { margin: 0 0 1em; }
 .hero__intro a { color: #16202A; }
 @media (min-width: 960px) {
   .hero__contours {
-    -webkit-mask-image: linear-gradient(to right, rgba(0,0,0,.45) 0, rgba(0,0,0,.45) 40%, #000 55%);
-            mask-image: linear-gradient(to right, rgba(0,0,0,.45) 0, rgba(0,0,0,.45) 40%, #000 55%);
+    /* Quietest behind the map so its rings read clearly; fuller at the far right edge for texture */
+    -webkit-mask-image: linear-gradient(to right, rgba(0,0,0,.45) 0, rgba(0,0,0,.45) 38%, rgba(0,0,0,.2) 50%, rgba(0,0,0,.2) 84%, rgba(0,0,0,.7) 100%);
+            mask-image: linear-gradient(to right, rgba(0,0,0,.45) 0, rgba(0,0,0,.45) 38%, rgba(0,0,0,.2) 50%, rgba(0,0,0,.2) 84%, rgba(0,0,0,.7) 100%);
   }
   .hero__inner { grid-template-columns: minmax(0, 1fr) minmax(0, 700px); gap: 1.5rem; min-height: 700px; padding-block: clamp(4.5rem, 7vw, 6.5rem); }
 }
