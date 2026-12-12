@@ -10,7 +10,7 @@ nights: 2
 distance_km: 38        # from the GPX
 ascent_m: 2000         # from the GPX, approximate
 gpx: "route.gpx"
-cover_alt: "Kneeling on a rocky top near the Schafgafall summit, with the Rätikon behind"
+cover_alt: "Standing on the Schafgafall summit rocks, with the Lünersee below"
 countries: ["Austria", "Switzerland"]
 regions: ["Rätikon"]
 stays: ["Mountain huts"]
@@ -71,9 +71,9 @@ From Bludenz, the 580 bus runs up the Brandnertal to the Lünerseebahn valley st
 
 Start with a short detour up the Schafgafall (2,414 m), a twin-topped peak right above the cable car station. It takes about an hour to reach the southern summit, and it gives you the best view of the whole lake. Back down by the shore, follow the path past the Alpe Lünersee and climb to the Verajoch, the first pass of the day. The trail drops to the Schweizertor, a gap in the ridge that looks straight down into Switzerland, before climbing again to the Öfapass. The last stretch is a long descent to the Lindauer Hütte, with the Drei Türme getting bigger the whole way.
 
-{{< photo src="schafgafall_lake.jpg" alt="Standing on the Schafgafall summit rocks with the Lünersee below" caption="The Lünersee from the top of the Schafgafall (2,414 m)." wide="true" >}}
+{{< photo src="schafgafall_lake.jpg" alt="Kneeling on a rocky top on the Schafgafall, with the Rätikon behind" caption="The top of the Schafgafall (2,414 m), looking out over the Rätikon." wide="true" >}}
 
-{{< photo src="schafgafall_cross.jpg" alt="Standing by the summit cross on the Schafgafall" caption="The summit cross on the Schafgafall." >}}
+{{< photo src="schafgafall_cross.jpg" alt="The summit cross on the Schafgafall" caption="The summit cross on the Schafgafall." >}}
 
 {{< photo src="schweizertor.jpg" alt="Limestone walls either side of the trail on day 1" caption="Limestone walls on the way to the Öfapass." >}}
 
