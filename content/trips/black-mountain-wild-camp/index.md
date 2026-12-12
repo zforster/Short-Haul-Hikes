@@ -141,7 +141,7 @@ My full kit list, with weights, is [on LighterPack](https://lighterpack.com/r/d4
 
 {{< photo src="pitching.jpg" alt="Pitching a tent at Twr y Fan Foel" caption="The Naturehike Cloud Up Pro going up at Twr y Fan Foel." >}}
 
-## How it went for me
+## My reflection
 
 This was my first solo wild camp, on a bank holiday weekend in the middle of a heatwave. I started in the early evening, which was cutting it fine. I missed the turn after the reservoir until my watch buzzed at me, then rushed the hike up to beat the fading light, which in the heat made it much tougher than it needed to be. At the top I found I'd left both lighters for my stove in London. Dinner was cold chilli and a cold cup of black tea, which was surprisingly refreshing after the climb.
 
