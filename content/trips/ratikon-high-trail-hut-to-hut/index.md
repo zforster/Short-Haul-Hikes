@@ -1,7 +1,7 @@
 ---
 title: "Rätikon High Trail: a three-day hut-to-hut hike from Lake Lünersee"
 linkTitle: "Hut to hut on the Rätikon High Trail"
-description: "A three-day loop from the Lünersee lake through Austria and Switzerland, with nights at the Lindauer Hütte and Carschinahütte alpine huts. A great first hut-to-hut trip."
+description: "Looking for your first true alpine hut-to-hut experience? This three-day loop from Lake Lünersee through Austria and Switzerland, with nights in two mountain huts, could be it."
 card_summary: "A three-day hike looping from the turquoise Lünersee lake, sleeping in mountain huts along the way."   # one line shown on trip cards
 date: 2026-06-28       # trail started 28 June 2026 (trip 27 June to 1 July)
 lastmod: 2026-12-12
@@ -22,34 +22,34 @@ transport: ["Plane", "Train"]
 plan:
   best_time: "Late June to September, when both huts are staffed and the high paths are usually clear of snow."
   getting_there: "Fly to Zurich, then take the direct train to Bludenz, which takes about two and a half hours. From Bludenz station, take the 580 bus to the Lünerseebahn, then the cable car up to the lake."
-  sleeping: "The Alpstadt Lifestyle Hotel in Bludenz at each end. On the trail, two mountain huts: the Lindauer Hütte and the Carschinahütte, both offering dorm beds, dinner and breakfast."
+  sleeping: "The Alpstadt Lifestyle Hotel in Bludenz at each end. On the trail, accommodation is provided at two mountain huts: the Lindauer Hütte and the Carschinahütte, both offering dorm beds, dinner and breakfast."
   food: "Both huts serve dinner and breakfast, and will make you a packed lunch for the next day if you ask the evening before. On day 1, ask the Douglasshütte at the top of the cable car to prepare you sandwiches for lunch before you set off."
-  kit: "A hut sleeping bag liner, layers, sun protection, boots or trail trainers, water bottles and cash in euros."
+  kit: "A hut sleeping bag liner, warm and wet-weather kit, and plenty of sun protection, as the route is very exposed and I got sunburnt on the first day. You'll also need boots or trail trainers, water bottles and cash in euros."
   maps: "The route is well signed, but load the GPX on your phone or watch and carry a paper map as a backup. The Kompass 032 Montafon, Brandnertal hiking map (1:25,000) covers the whole loop."
   tip: "Take lunch and snacks for day 1."
 ---
 
-The Rätikon is a range of limestone mountains straddling the border between Austria and Switzerland, with the Austrian valleys of Vorarlberg on one side and Switzerland's Prättigau valley on the other. Over the course of three days, this hike takes you through a dramatic landscape composed of steep grey limestone peaks, lakes and open alpine pastures, crossing the border from Austria into Switzerland and back again. Along the way you stay in mountain huts, which offer food and accommodation on both sides of the border.
+The Rätikon is a range of limestone mountains straddling the border between Austria and Switzerland, with the Austrian valleys of Vorarlberg on one side and Switzerland's Prättigau valley on the other. Over the course of three days, this hike takes you across the border from Austria into Switzerland and back again, through a dramatic and varied landscape of lakes, imposing limestone peaks and open alpine pastures. Along the way you stay in mountain huts on both sides of the border, which offer food and accommodation.
 
-The loop starts and finishes at Lake Lünersee, a turquoise lake above the village of Brand that you reach by cable car. No further transport is needed after the cable car: the whole route can be completed on foot along clear, well-marked paths. If you've never done an Alpine hut-to-hut trip, this is a great option.
+The loop starts and finishes at Lake Lünersee, a turquoise lake above the village of Brand that you reach by cable car. Once you've arrived at Lake Lünersee, no further transport is needed on the route: the whole trail can be completed on foot along clear, well-marked paths. If you've never done an Alpine hut-to-hut trip, this is a great option.
 
 {{< before >}}
-- **Book the huts early.** You'll stay in two mountain huts, the Lindauer Hütte and the Carschinahütte. Both have a limited number of beds and summer is the busy hiking season, so weekends can be fully booked months in advance. The Lindauer Hütte is booked through the Alpine clubs' online system, and the Carschinahütte only through its own website. You'll find the links in the [Booking the huts](#booking-the-huts) section below.
-- **Day 2 has an exposed ridge.** On the Bilkengrat, a section of about 100 m near the top is exposed, with loose rock and a fixed rope to hold. It's not technical, but you need to be sure-footed and comfortable with heights.
-- **Plan your lunches.** There are very few places to buy food along the trail. Each evening, ask the hut you're staying at to make you a packed lunch for the next day; it's a sandwich, a small grain bar and an apple. For day 1, ask the staff at the Douglasshütte, the mountain hut and restaurant at the top of the cable car, to prepare you some sandwiches for lunch before you set off. Sandwiches aren't on the menu, but the staff will make them if you ask. The ones we got were quite small, so ask for two each. The only other place to buy food before the Lindauer Hütte is a small kiosk at the Alpe Lünersee.
-- **Start each day early.** Thunderstorms in the Alps often build later in the day, and the trail is no place to be in one. Check the forecast and aim to reach each hut by the afternoon.
+- **Book the huts early.** You'll stay in two mountain huts, the Lindauer Hütte and the Carschinahütte. Both have a limited number of beds and summer is the busy hiking season, so weekends can be fully booked months in advance. You'll find how to book each one in the [Booking the huts](#booking-the-huts) section below.
+- **Day 2 has an exposed ridge.** On the Bilkengrat, a narrow rocky ridge on the route, a section of about 100 m near the top is exposed, with loose rock and a fixed rope to hold. It's not technical, but you need to be sure-footed and comfortable with heights.
+- **Plan your lunches.** There are very few places to buy food along the trail. Each evening, ask the hut you're staying at to make you a packed lunch for the next day; it's a sandwich, a small grain bar and an apple. For day 1, ask the staff at the Douglasshütte, the mountain hut and restaurant at the top of the cable car, to prepare you some sandwiches for lunch before you set off. Sandwiches aren't officially on the menu, but the staff will make them if you ask. The ones we got were quite small, so ask for two each. The only other place to buy food before the Lindauer Hütte is a small kiosk at the Alpe Lünersee.
+- **Start each day early.** Thunderstorms in the Alps often build later in the day, and the trail is no place to be in one. Check the forecast and aim to reach each hut by late afternoon.
 - **Bring cash and a hut sleeping bag liner.** The Carschinahütte is cash only but takes euros, and the Lindauer Hütte only takes cards for payments of €30 or more. Both huts require a sleeping bag liner, as the blankets are shared between guests.
 {{< /before >}}
 
 ## How long do you need?
 
-You need four nights in total: two in huts on the trail, and one in a hotel in Bludenz at each end. If you start on a weekend, the whole trip takes just three days of annual leave.
+You need four nights in total: two in huts on the trail, and one in a hotel in Bludenz at the start and end of the trip. If you start on a weekend, the whole trip takes just three days of annual leave.
 
-You could skip the last night and head straight to the airport after the final day of hiking, but with a two-and-a-half-hour train back to Zurich on top of a full day on the trail, that's a lot for one day. A night in Bludenz to rest and recover before flying home the next morning is worth it.
+You could skip the last night and head straight to the airport after the final day of hiking, but with a train journey of two and a half hours back to Zurich on top of a full day on the trail, that's a lot for one day. A night in Bludenz to rest and recover before flying home the next morning is worth it.
 
 <ul class="timing">
 <li><strong>Arrive:</strong> fly to Zurich and take the direct train to Bludenz, a small town at the foot of the mountains. Spend the night there.</li>
-<li><strong>Hike day 1:</strong> take the 580 bus and the cable car up to Lake Lünersee, then hike around the lake and over the mountains to the Lindauer Hütte, beneath towering limestone peaks.</li>
+<li><strong>Hike day 1:</strong> take the 580 bus, followed by the cable car up to Lake Lünersee. If you're up for it, hike to the top of the Schafgafall first for a view over the whole lake, then hike around the lake and over the mountains to the Lindauer Hütte, beneath towering limestone peaks.</li>
 <li><strong>Hike day 2:</strong> hike through pine forest onto the Bilkengrat, a narrow rocky ridge, then cross into Switzerland past a small mountain lake to the Carschinahütte.</li>
 <li><strong>Hike day 3:</strong> follow a path along the foot of sheer limestone walls on the Swiss side, cross back into Austria with Lake Lünersee below you, and take the cable car and bus back to Bludenz for the night.</li>
 <li><strong>Return home:</strong> take the train back to Zurich and fly home.</li>
@@ -57,11 +57,11 @@ You could skip the last night and head straight to the airport after the final d
 
 ## Getting there
 
-Fly to Zurich, then take the train to Bludenz. We took ÖBB's Railjet Xpress, which runs direct via St. Gallen and St. Margrethen and takes about two and a half hours. Bludenz is a small, friendly town with an Austrian charm, a few bars and a brewery to visit, and it makes a good base before and after the hike.
+Fly to Zurich, then take the train to Bludenz. We took ÖBB's Railjet Xpress, a direct train that takes about two and a half hours. Bludenz is a small, friendly town with an Austrian charm, a few bars and a brewery to visit, and it makes a good base before and after the hike.
 
-We booked the same hotel at both ends: the Alpstadt Lifestyle Hotel, in the centre of Bludenz and within walking distance of the station. It was great. The staff were friendly and helpful, and let us leave a spare bag of travel clothes there while we hiked, so we didn't have to carry it on the trail. The rooms were big, modern and clean, with good showers, which were very welcome after the hike, especially as one of the huts has no showers at all. There's also a spacious bar and an outdoor area where you can have breakfast and a coffee in the morning with a view out to the mountains.
+We booked the same hotel at both ends: the Alpstadt Lifestyle Hotel, which is in the centre of Bludenz and within walking distance of the station. It was great. The staff were friendly and helpful, and let us leave a spare bag of travel clothes there while we hiked, to avoid having to carry additional weight on the trail. The rooms were big, modern and clean, with good showers, which were very welcome after the hike. There's also a spacious bar and an outdoor area where you can have breakfast and a coffee in the morning with a view out to the mountains.
 
-From Bludenz station, take the 580 bus up the Brandnertal valley to the valley station of the Lünerseebahn, the cable car up to Lake Lünersee. The cable car is paid (check the current fare on the Lünerseebahn website) and takes six minutes to reach the lake and the Douglasshütte, a mountain hut and restaurant at the top, where the hike starts. In summer, the cable car runs from 8am, and the last lift down leaves at 5pm.
+From Bludenz station, take the 580 bus up to the Brandnertal valley to the valley station of the Lünerseebahn, the cable car up to Lake Lünersee. The cable car is paid (check the current fare on the Lünerseebahn website) and takes six minutes to reach the lake and the Douglasshütte, a mountain hut and restaurant at the top, where the hike starts. In summer, the cable car runs from 8am, and the last lift down leaves at 5pm.
 
 If you'd rather hike up instead of taking the cable car, the Böser Tritt path goes from the valley station up to the lake in about an hour.
 
@@ -77,11 +77,11 @@ If you'd rather hike up instead of taking the cable car, the Böser Tritt path g
 
 **About 13 km and 800 m of ascent, including the Schafgafall.**
 
-At the start of the hike you have a choice. You can set off straight away towards the Lindauer Hütte, or, if you're feeling adventurous, you can first hike up the Schafgafall, the peak rising right above the lake, for the best view of the whole trip.
+At the start of the hike you have a choice. You can set off straight away towards the Lindauer Hütte, or, if you're feeling adventurous (like we were), you can first hike up the Schafgafall, the peak rising right above the lake, for the best view of the whole trip.
 
 #### The Schafgafall summit
 
-The Schafgafall (2,414 m) is a rocky, twin-topped peak above Lake Lünersee, and it provides one of the best viewpoints over the lake. The hike up to its southern summit is steep and fairly intense, taking a little over an hour, but it's worth every step: from the top you get a stunning panoramic view of the entire turquoise lake below, ringed by grey limestone peaks. By the summit cross there's a small notebook where hikers leave messages for each other. See if you can spot mine, signed Zak.
+The Schafgafall (2,414 m) is a rocky, twin-topped peak above Lake Lünersee, and it provides one of the best viewpoints over the lake. The hike up to its southern summit is steep and fairly intense, so allow at least an hour, but it's worth every step: from the top you get a stunning panoramic view of the entire turquoise lake below, ringed by grey limestone peaks. By the summit cross there's a small notebook where hikers leave messages for each other. See if you can spot mine, signed Zak, or my hiking friend's, signed Jack.
 
 {{< photo src="schafgafall_lake.jpg" alt="Kneeling on a rocky top on the Schafgafall, with the Rätikon behind" caption="The top of the Schafgafall (2,414 m), looking out over the Rätikon." wide="true" >}}
 
@@ -99,7 +99,7 @@ Once you're back down, follow the path around the lake past the Alpe Lünersee, 
 
 **About 10 km and 900 m of ascent.**
 
-From the Lindauer Hütte, the path heads up through pine forest above the Gauertal valley, then out onto the Bilkengrat, a narrow rocky ridge. On a clear day it looks across to the Sulzfluh and the Drusenfluh, two of the main limestone peaks of the Rätikon, with the Drei Türme ("three towers"), a group of three limestone towers, between them. The ridge leads up to the Schwarze Scharte ("black notch"), a dark rocky gap at about 2,300 m and the highest point of the trip. The last 100 m or so below it are exposed, with loose rock and a fixed rope to hold, so take your time. We crossed in thick fog, and the dark rock of the Schwarze Scharte looked imposing and threatening as it peeked out of the mist. It's a good place for a break: we stopped there and ate the packed lunch the Lindauer Hütte had made us.
+From the Lindauer Hütte, the path heads up through pine forest above the Gauertal valley, then out onto the Bilkengrat, a narrow rocky ridge. On a clear day it looks across to the Sulzfluh and the Drusenfluh, two of the main limestone peaks of the Rätikon, with the Drei Türme ("three towers"), a group of three limestone towers, between them. The ridge leads up to the Schwarze Scharte ("black notch"), a dark rocky gap at about 2,300 m and the highest point of the trip. The last 100 m or so below it are exposed, with loose rock and a fixed rope to hold, so take your time. We crossed in thick fog, and the dark, jagged pinnacles around the Schwarze Scharte kept looming out of the mist and disappearing again, which gave the whole ridge an eerie, otherworldly feel. It's a good place for a break: we stopped there and ate the packed lunch the Lindauer Hütte had made us.
 
 {{< photo src="forest_start.jpg" alt="Hiking away along a path through pine forest on the hillside above the Gauertal" caption="Setting off from the Lindauer Hütte into the forest on day 2." >}}
 
@@ -131,13 +131,13 @@ The scenery on this day was my favourite of the trip. The path, the Prättigauer
 
 ## The huts
 
-Both huts are modern and comfortable, with running water, proper toilets, good food and coffee. Both serve dinner and breakfast, and will make you a packed lunch for the next day (a sandwich, a small grain bar and an apple) if you ask. Only the Lindauer Hütte has showers. Don't count on WiFi, and phone signal is poor.
+Both huts are modern and comfortable, with running water, proper toilets, good food and coffee. Both serve dinner and breakfast, and will make you a packed lunch for the next day (a sandwich, a small grain bar and an apple) if you ask. Only the Lindauer Hütte has showers. Don't count on WiFi, and phone signal is poor, so you'll be taking a break from your screens whether you like it or not.
 
-**Lindauer Hütte (1,744 m).** The bigger of the two, owned by the Lindau section of the German Alpine Club (Lindau is a German town on nearby Lake Constance). It has hot showers: a token bought at the hut gives you about two minutes of hot water. It sits at the head of the Gauertal valley and has been taking in hikers since 1899. The dorms are bigger than at the Carschinahütte, and you can book a private room, though we didn't. Dinner is 17:30 to 19:00 and breakfast 07:00 to 08:00. You can order a packed lunch until 19:00 the evening before. Cards are only accepted for payments of €30 or more.
+**Lindauer Hütte (1,744 m).** The bigger of the two, owned by the Lindau section of the German Alpine Club (Lindau is a German town on nearby Lake Constance). It has hot showers: a token bought at the hut gives you about two minutes of hot water. It sits at the head of the Gauertal valley and has been taking in hikers since 1899. The dorms are bigger than at the Carschinahütte, and the hut also has smaller bedrooms you can book instead. Dinner is 17:30 to 19:00 and breakfast 07:00 to 08:00. You can order a packed lunch for the following day until 19:00 the evening before. Cards are only accepted for payments of €30 or more.
 
 {{< photo src="lindauer_hutte.jpg" alt="The wooden Lindauer Hütte" caption="The Lindauer Hütte." >}}
 
-**Carschinahütte (2,236 m).** Recently renovated in 2025, the Carschinahütte is smaller and more intimate, and it was my favourite of the two huts. I found the inside very clean, modern and nice to stay in. The staff are lovely, the food is hearty, and they stock bottles of wheat beer, which went down very well after the hike. There are no showers, but you can have a cold-tap wash in the bathrooms. The dorms are small, and you sleep in close quarters with other hikers. It's cash only, but despite being on the Swiss side it accepts euros.
+**Carschinahütte (2,236 m).** Recently renovated in 2025, the Carschinahütte is smaller and more intimate, and despite being more basic, it was my favourite of the two huts. I found the inside very clean, modern and nice to stay in. The staff are lovely, the food is hearty, and they stock bottles of wheat beer, which we found to go down very well after the hike. There are no showers, but you can have a cold-tap wash in the bathrooms. The dorms are small, and you sleep in close quarters with other hikers. It's cash only, but despite being on the Swiss side it accepts euros.
 
 {{< photo src="carschina_terrace.jpg" alt="Sitting on the Carschinahütte terrace by the Swiss flag" caption="The terrace at the Carschinahütte." >}}
 
@@ -149,15 +149,15 @@ Book the Lindauer Hütte through [hut-reservation.org](https://www.hut-reservati
 
 ## When to go
 
-Late June to September, when both huts are staffed and the high paths are usually clear of snow. The Lindauer Hütte opens from late May to early October, while the Carschinahütte is only partly staffed in June and October, so check before you book an early or late trip. Early in the season, snow can linger on the highest sections. When we went at the end of June, there was still some old snow in the gullies, but the paths were almost entirely clear.
+Late June to September, when both huts are staffed and the high paths are usually clear of snow. The Lindauer Hütte is open from late May to early October, and the Carschinahütte from early June to mid-October, so check the exact dates before you book an early or late trip. Early in the season, snow can linger on the highest sections. When we went at the end of June, we were surprised to see there was still some old snow in the gullies, but the paths were almost entirely clear.
 
 ## What to pack
 
-You don't need much, as the huts provide beds, blankets and food. The priority is to pack the right clothing for the changeable conditions you can expect in the Alps. This is a basic list of what I took:
+You don't need much, as the huts provide the basic amenities: beds, blankets and food. The priority is to pack the right clothing for the changeable conditions you can expect in the Alps. This is a basic list of what I took:
 
 - **A hut sleeping bag liner.** A thin cotton or silk sleeping bag, required in both huts because the blankets are shared. The Lindauer Hütte sells them if you forget.
 - **Water bottles.** Water is easy to find, with the huts and plenty of taps along the route to refill from. I recommend carrying at least two litres of water.
-- **Warm layers and waterproofs**, as the weather in the Alps can change fast. We had mostly sunny days, with rain and thunder in the evenings.
+- **Warm layers and waterproofs**, as the weather in the Alps can change fast. When I hiked, I experienced hot, sunny days, with rain and thunder in the evenings.
 - **Sun protection.** There's very little shade on the route. I like to hike in a sun hoodie, which keeps the sun off and gives UV protection.
 - **Boots or trail trainers** with good grip. The trail has lots of small pebbly sections where it's easy to slip. I wore boots and my friend wore trail trainers, and both were fine.
 - **Cash in euros.** Both huts take euros, so you don't need Swiss francs.
@@ -165,16 +165,16 @@ You don't need much, as the huts provide beds, blankets and food. The priority i
 
 ## My reflection
 
-The Rätikon High Trail was one of my favourite trips of 2026. There wasn't one standout moment: I just enjoyed the whole thing. You pack a backpack, hike all day through spectacular scenery with a good friend, and have your bed and food taken care of at a hut each night. Three days away from screens and noise felt like a reset. My body was tired and my feet hurt from the hiking, but my head felt completely fresh.
+The Rätikon High Trail was one of my favourite trips of 2026. There wasn't one standout moment: I just enjoyed the whole thing. You pack a backpack, hike all day through spectacular scenery with a good friend, and have your bed and food taken care of at a hut each night. Three days away from screens and noise felt like a reset. My body was tired and my feet hurt from the hiking, but my head felt completely fresh. Well, mostly, other than the effects of the wheat beer.
 
-Getting there from Zurich airport was incredibly easy, and everything was well connected. The only hiccup was a delay on the way out. We travelled on the day Switzerland set a new June temperature record of 38.8°C, in Basel, and our train got stuck for over two hours at Hard-Fussach station, just over the Austrian border. I think it was the heat on the tracks.
+Getting there from Zurich airport was incredibly easy, and everything was well connected. The only hiccup was a delay on the way out. We travelled on the day Switzerland set a new June temperature record of 38.8°C, in Basel. Due to the adverse and unusually hot conditions, our train was delayed, stuck on the tracks at Hard-Fussach station, just over the Austrian border, for over two hours.
 
 {{< photo src="train.jpg" alt="Two friends on the train" caption="On the train to Bludenz." >}}
 
-Our one big mistake came on day 1. After breakfast at the hotel, we had the Douglasshütte make us some sandwiches, but they turned out smaller than we expected. Bringing nothing else was a complete oversight, and by the time we reached the Lindauer Hütte we were depleted. The heat didn't help, and with so little shade I got sunburnt on the first day. Reaching the hut was a relief, and we were glad to stop for the day for rest, food and a beer. Just as we arrived, a storm came down hard, with thunder and heavy rain.
+Our one big mistake came on day 1. After breakfast at the hotel, we had the Douglasshütte make us some sandwiches, but they turned out smaller than we expected. We had no other food, which was a complete oversight given the length of the hike on day 1, and by the time we reached the Lindauer Hütte we were depleted. The heat didn't help, and with so little shade I got sunburnt on the first day. Towards the end of the day, a storm was chasing us down the valley: the sky darkened behind us, thunder roared and lightning flashed over the peaks. Reaching the hut was a relief, and we were glad to stop for the day for rest, food and a beer. We made it inside just before the storm broke, with thunder and heavy rain.
 
-On day 2, fog rolled over the Bilkengrat as we crossed and hid most of the drop. I hadn't known the ridge had an exposed section until we reached it, but with the fixed rope to hold it was fine and never felt dangerous. That night at the Carschinahütte we had a dinner of pasta with bacon and a few beers.
+On day 2, fog rolled over the Bilkengrat as we crossed and hid most of the drop. I hadn't known the ridge had an exposed section until we reached it, but with the fixed rope to hold it was fine and never felt dangerous. Once again, a storm chased us for much of the day, and we only just missed it. Up on the high ground, it felt like we were constantly at risk of being exposed to lightning. That night at the Carschinahütte we had a dinner of pasta with bacon and a few beers.
 
 {{< photo src="carschina_dinner.jpg" alt="Two friends at dinner in the Carschinahütte" caption="Dinner at the Carschinahütte." >}}
 
-The people were the other highlight. You end up talking to everyone at the huts, and along the way we got chatting to Vincent, an American hiker. We had an interesting exchange about his former role as a state prosecutor, and how he now spends his retirement hiking around Europe.
+Other than the views, the people were the other highlight. You end up talking to everyone at the huts, and we met some interesting characters along the way. A shoutout to Vincent, a pleasant retired American hiker exploring Europe on his own. We had an interesting exchange about his former role as a state prosecutor, and how he now spends his retirement hiking around Europe.
