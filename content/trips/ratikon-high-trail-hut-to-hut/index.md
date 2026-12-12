@@ -154,4 +154,4 @@ On day 2, fog rolled over the Bilkengrat as we crossed, which hid most of the dr
 
 {{< photo src="carschina_dinner.jpg" alt="Two friends at dinner in the Carschinahütte" caption="Dinner at the Carschinahütte." >}}
 
-The people were the other highlight. You end up talking to everyone at the huts, and we got chatting to an American hiker along the way.
+The people were the other highlight. You end up talking to everyone at the huts, and we got chatting to Vincent, an American hiker, along the way.
