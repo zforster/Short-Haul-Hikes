@@ -5,11 +5,13 @@
 {{ with $page.Resources.GetMatch "cover*" }}
   {{ $sm := .Resize "800x webp q78" }}
   {{ $md := .Resize "1400x webp q78" }}
-  {{ $lg := .Resize "2200x webp q76" }}
+  {{ $lg := .Resize "2200x webp q80" }}
+  {{ $hero := in $class "hero" }}
+  {{ $xl := "" }}{{ if and $hero (ge .Width 3200) }}{{ $xl = .Resize "3200x webp q80" }}{{ end }}
   <figure class="{{ $class }}">
     <img src="{{ $md.RelPermalink }}"
-         srcset="{{ $sm.RelPermalink }} 800w, {{ $md.RelPermalink }} 1400w, {{ $lg.RelPermalink }} 2200w"
-         sizes="(min-width: 1200px) 1200px, 100vw"
+         srcset="{{ $sm.RelPermalink }} 800w, {{ $md.RelPermalink }} 1400w, {{ $lg.RelPermalink }} 2200w{{ with $xl }}, {{ .RelPermalink }} 3200w{{ end }}"
+         sizes="{{ if $hero }}100vw{{ else }}(min-width: 1200px) 1200px, 100vw{{ end }}"
          width="{{ $md.Width }}" height="{{ $md.Height }}"
          alt="{{ $page.Params.cover_alt | default $page.Title }}" loading="eager" decoding="async"
          {{ with $page.Params.cover_position }}style="object-position: {{ . | safeCSS }}"{{ end }}>
