@@ -59,7 +59,7 @@ You could save a night by heading straight to the airport after the last day of 
 
 Fly to Zurich, then take the train to Bludenz. We took ÖBB's Railjet Xpress, which runs direct via St. Gallen and St. Margrethen and takes about two and a half hours. Bludenz is a small, friendly town with a few bars and a brewery to visit, and it makes a good base before and after the hike.
 
-As we'd be hiking for three days, we booked the same hotel at both ends, the Alpstadt Lifestyle Hotel, a six-minute walk from Bludenz station, and left a spare bag of clothes for travelling there, so we didn't have to carry it on the trail.
+As we'd be hiking for three days, we booked the same hotel at both ends: the Alpstadt Lifestyle Hotel, in the centre of Bludenz and within walking distance of the station. It was great. The staff were friendly and helpful, and let us leave a spare bag of travel clothes there while we hiked, so we didn't have to carry it on the trail. The rooms were big, modern and clean, with good showers, and there's a big bar and an outdoor area where you can have breakfast and a coffee in the morning with a view out to the mountains.
 
 From Bludenz station, bus 580 runs up the Brandnertal valley to the Lünerseebahn valley station. The cable car is paid (check the current fare on the Lünerseebahn website) and takes six minutes to reach the lake and the Douglasshütte, where the hike starts. In summer it runs from 8am, and the last lift down leaves at 5pm.
 
@@ -100,6 +100,8 @@ Back down by the water, follow the lakeside path past the Alpe Lünersee, a smal
 **About 10 km and 900 m of ascent.**
 
 From the Lindauer Hütte, the path climbs onto the Bilkengrat, a narrow ridge with views across to the Sulzfluh and the Drusenfluh, two of the main limestone peaks of the Rätikon, and between them the Drei Türme, a group of three limestone towers whose name means "three towers". The upper section climbs to the Schwarze Scharte ("black notch"), a dark rocky pass at about 2,300 m and the high point of the trip, is exposed, with loose rock and a fixed rope to hold for about 100 m. It's steady rather than scary, but take your time. We crossed it in thick fog, and the dark rock of the Schwarze Scharte looked brilliant coming in and out of the clag.
+
+{{< photo src="forest_start.jpg" alt="Hiking away along a path through pine forest on the hillside above the Gauertal" caption="Setting off from the Lindauer Hütte into the forest on day 2." >}}
 
 {{< photo src="gauertal_forest.jpg" alt="Looking out over the Gauertal through the trees" caption="The forest above the Gauertal, early on day 2." >}}
 
@@ -163,9 +165,9 @@ You don't need much, as the huts provide beds, blankets and food. The focus for 
 
 ## My reflection
 
-The Rätikon High Trail was one of my favourite trips of 2026, mostly because it's so simple. You pack a backpack, hike all day through spectacular scenery with a good friend, and have your bed and food taken care of at a hut each night. There's nothing else to think about.
+The Rätikon High Trail was one of my favourite trips of 2026. There wasn't one standout moment: I just enjoyed the whole thing. You pack a backpack, hike all day through spectacular scenery with a good friend, and have your bed and food taken care of at a hut each night. Three days away from screens and noise felt like a reset. My body was tired and my feet hurt from the hiking, but my head felt completely fresh.
 
-It didn't start smoothly. Europe was in the grip of one of the worst heatwaves in living memory, and the heat disrupted the trains: ours was stuck for over two hours at Hard-Fussach station, just over the Austrian border, on the way to Bludenz. We stayed at the Alpstadt Lifestyle Hotel there at both ends of the trip and left a bag of travel clothes with them, so our packs stayed light. I followed the route on my Garmin watch, with a paper map as a backup.
+It didn't start smoothly. We travelled out on the day Switzerland set a new June temperature record, with the heatwave buckling rail lines across Europe, and our train was stuck for over two hours at Hard-Fussach station, just over the Austrian border. I think it was the heat on the tracks. Leaving a bag of travel clothes at the hotel in Bludenz meant our packs stayed light. I followed the route on my Garmin watch, with a paper map as a backup.
 
 {{< photo src="train.jpg" alt="Two friends on the train" caption="On the train to Bludenz." >}}
 
