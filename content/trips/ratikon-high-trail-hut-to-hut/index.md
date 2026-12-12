@@ -178,6 +178,6 @@ On day 2, fog rolled over the Bilkengrat as we crossed and hid most of the drop.
 
 {{< photo src="carschina_dinner.jpg" alt="Two friends at dinner in the Carschinahütte" caption="Dinner at the Carschinahütte." >}}
 
-Besides the views, we met some interesting characters along the way. A shoutout to Vincent, a pleasant retired American hiker exploring Europe on his own, whom we met at the Lindauer Hütte and bumped into again at the end of the hike. We had an interesting exchange about his former role as a state prosecutor, how he now spends his retirement hiking around Europe, and life in Britain and America.
+Besides the views, we met some interesting characters along the way. A shoutout to Vincent, a pleasant retired American hiker exploring Europe on his own, whom we met at the Lindauer Hütte and bumped into again at the end of the hike. We had an interesting exchange about his former role as a state prosecutor, how he now spends his retirement hiking around Europe, and discussed the differences between life in Britain and America.
 
 We finished the trip with a few hours to kill in Zurich before our flight home, which gave us time to explore the city.
