@@ -177,4 +177,4 @@ On day 2, fog rolled over the Bilkengrat as we crossed and hid most of the drop.
 
 {{< photo src="carschina_dinner.jpg" alt="Two friends at dinner in the Carschinahütte" caption="Dinner at the Carschinahütte." >}}
 
-Other than the views, the people were the other highlight. You end up talking to everyone at the huts, and we met some interesting characters along the way. A shoutout to Vincent, a pleasant retired American hiker exploring Europe on his own. We had an interesting exchange about his former role as a state prosecutor, and how he now spends his retirement hiking around Europe.
+Besides the views, the people were the highlight. You end up talking to everyone at the huts, and we met some interesting characters along the way. A shoutout to Vincent, a pleasant retired American hiker exploring Europe on his own. We had an interesting exchange about his former role as a state prosecutor, and how he now spends his retirement hiking around Europe.
