@@ -94,19 +94,25 @@ Once you're back down, follow the path around the lake past the Alpe Lünersee, 
 
 {{< photo src="gauertal_descent.jpg" alt="Hiking down past old snow towards the Lindauer Hütte" caption="The long descent to the Lindauer Hütte, with old snow still in the gullies." >}}
 
+{{< photo src="drone_wall.jpg" alt="Two hikers standing on a rocky knoll below a huge limestone wall, with patches of snow and green valleys beyond" caption="The two of us below the limestone walls on day 1, seen from the drone." wide="true" >}}
+
+{{< photo src="drone_snow.jpg" alt="Green alpine valley with a large patch of old snow and jagged peaks in the distance" caption="Old snow still lying high on the route on day 1." >}}
+
 ### Day 2: Over the Bilkengrat to the Carschinahütte
 
 **About 10 km and 900 m of ascent.**
 
-From the Lindauer Hütte, the path heads up through pine forest above the Gauertal valley, then out onto the Bilkengrat, a narrow rocky ridge. On a clear day it looks across to the Sulzfluh and the Drusenfluh, two of the main limestone peaks of the Rätikon, with the Drei Türme ("three towers"), a group of three limestone towers, between them. The ridge leads up to the Schwarze Scharte ("black notch"), a dark rocky gap at about 2,300 m and the highest point of the trip. The last 100 m or so below it are exposed, with loose rock and a fixed rope to hold, so take your time. We crossed in thick fog, and the dark, jagged pinnacles around the Schwarze Scharte kept looming out of the mist, which gave the whole ridge an eerie, otherworldly feel. We stopped there for a lunch break and ate the packed lunch the Lindauer Hütte had made us.
+From the Lindauer Hütte, the path heads up through pine forest above the Gauertal valley, then out onto the Bilkengrat, a narrow rocky ridge. On a clear day it looks across to the Sulzfluh and the Drusenfluh, two of the main limestone peaks of the Rätikon, with the Drei Türme ("three towers"), a group of three limestone towers, between them.
 
 {{< photo src="forest_start.jpg" alt="Hiking away along a path through pine forest on the hillside above the Gauertal" caption="Setting off from the Lindauer Hütte into the forest on day 2." >}}
 
 {{< photo src="gauertal_forest.jpg" alt="Looking out over the Gauertal through the trees" caption="The forest above the Gauertal, early on day 2." >}}
 
-{{< photo src="bilkengrat_fog.jpg" alt="A hiker standing on the ridge near the Schwarze Scharte in thick fog" caption="Near the Schwarze Scharte, in thick fog." wide="true" >}}
+The ridge leads up to the Schwarze Scharte ("black notch"), a dark rocky gap at about 2,300 m and the highest point of the trip. The last 100 m or so below it are exposed, with loose rock and a fixed rope to hold, so take your time. We crossed in thick fog, and the dark, jagged pinnacles around the Schwarze Scharte kept looming out of the mist, which gave the whole ridge an eerie, otherworldly feel. We stopped there for a lunch break and ate the packed lunch the Lindauer Hütte had made us.
 
 {{< photo src="bilkengrat_ridge.jpg" alt="Two hikers on the rocky Bilkengrat ridge in the fog" caption="The ridge towards the Schwarze Scharte." >}}
+
+{{< photo src="bilkengrat_fog.jpg" alt="A hiker standing on the ridge near the Schwarze Scharte in thick fog" caption="Near the Schwarze Scharte, in thick fog." wide="true" >}}
 
 On the other side, drop down to the Tilisunahütte, another mountain hut, by the Tilisunasee, a small mountain lake. It's a good place to stop for a drink. From there, the trail crosses into Switzerland and runs below the Sulzfluh to the Carschinahütte, on a rocky knoll at 2,236 m.
 
@@ -114,7 +120,11 @@ On the other side, drop down to the Tilisunahütte, another mountain hut, by the
 
 {{< photo src="signposts.jpg" alt="Yellow Swiss trail signposts pointing to the Carschinahütte, with limestone cliffs behind" caption="Swiss signposts pointing the way to the Carschinahütte." >}}
 
-{{< photo src="sulzfluh.jpg" alt="A rocky path through alpine meadow below a limestone wall" caption="Below the Sulzfluh on the way to the Carschinahütte." >}}
+{{< photo src="sulzfluh_wall.jpg" alt="A hiker on a rocky path through alpine meadow below a huge grey limestone wall" caption="Below the Sulzfluh's limestone walls on the Swiss side." >}}
+
+{{< photo src="valley_view.jpg" alt="A wide green valley with a small lake far below, framed by grey mountainsides" caption="Looking back down the valley on the Swiss side of the range." wide="true" >}}
+
+{{< photo src="carschina_below.jpg" alt="The Carschinahütte on a rocky knoll above boulder-strewn meadow, under a blue sky" caption="The last climb up to the Carschinahütte, perched on its rocky knoll." >}}
 
 ### Day 3: The Prättigauer Höhenweg back to Lake Lünersee
 
@@ -170,14 +180,14 @@ The Rätikon High Trail was one of my favourite trips of 2026. There wasn't one 
 
 Getting there from Zurich airport was incredibly easy, and everything was well connected. The only hiccup was a delay on the way out. We travelled on the day Switzerland set a new June temperature record of 38.8°C. Due to the adverse and unusually hot conditions, our train was delayed, stuck on the tracks at Hard-Fussach station, just over the Austrian border, for over two hours.
 
-{{< photo src="train.jpg" alt="Two friends on the train" caption="On the train to Bludenz." >}}
-
 Our one big mistake came on day 1. After breakfast at the hotel, we arrived at Lake Lünersee to realise we hadn't packed any food for lunch. We had the Douglasshütte make us some sandwiches, but they turned out smaller than we expected. After about 13 km and 800 m of ascent, including the Schafgafall, we were depleted by the time we reached the Lindauer Hütte. The heat didn't help, and with so little shade I got sunburnt on the first day. Towards the end of the day, a storm was chasing us down the valley: the sky darkened behind us, thunder roared and lightning flashed over the peaks. Reaching the hut was a relief, and we were glad to stop for the day for rest, food, a beer and a good night's sleep. We made it inside just before the storm broke, and as we ate dinner the thunder was incredibly loud, a reminder of the power of nature.
 
 On day 2, fog rolled over the Bilkengrat as we crossed and hid most of the drop. There's a short exposed section with a fixed rope, but it really isn't that bad. Once again, a storm chased us in the afternoon, shortly before we reached the hut, and we only just missed it. Up on the high ground, it felt like we were constantly at risk of being exposed to lightning. That night at the Carschinahütte we had a dinner of pasta with bacon, or "mit Fleisch", as they said.
 
-{{< photo src="carschina_dinner.jpg" alt="Two friends at dinner in the Carschinahütte" caption="Dinner at the Carschinahütte." >}}
+{{< photo src="carschina_dinner.jpg" alt="Two friends sitting in the wooden dining room of the Carschinahütte" caption="A post-hike drink at the Carschinahütte." >}}
 
 Besides the views, we met some interesting characters along the way. A shoutout to Vincent, a pleasant retired American hiker exploring Europe on his own, whom we met at the Lindauer Hütte and bumped into again at the end of the hike. We had an interesting exchange about his former role as a state prosecutor, how he now spends his retirement hiking around Europe, and discussed the differences between life in Britain and America.
 
 We finished the trip with a few hours to kill in Zurich before our flight home, which gave us time to explore the city.
+
+{{< photo src="start_together.jpg" alt="Two hikers standing together at the top of the cable car, with mountains and the valley behind them" caption="The two of us at the start of the hike, before setting off around Lake Lünersee." wide="true" >}}
