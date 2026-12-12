@@ -165,7 +165,7 @@ You don't need much, as the huts provide beds, blankets and food. The focus for 
 
 The Rätikon High Trail was one of my favourite trips of 2026, mostly because it's so simple. You pack a backpack, hike all day through spectacular scenery with a good friend, and have your bed and food taken care of at a hut each night. There's nothing else to think about.
 
-It didn't start smoothly. Europe was in the grip of one of the worst heatwaves in living memory, and the heat disrupted the trains: ours was stuck for over two hours on the way to Bludenz. We stayed at the Alpstadt Lifestyle Hotel there at both ends of the trip and left a bag of travel clothes with them, so our packs stayed light. I followed the route on my Garmin watch, with a paper map as a backup.
+It didn't start smoothly. Europe was in the grip of one of the worst heatwaves in living memory, and the heat disrupted the trains: ours was stuck for over two hours at Hard-Fussach station, just over the Austrian border, on the way to Bludenz. We stayed at the Alpstadt Lifestyle Hotel there at both ends of the trip and left a bag of travel clothes with them, so our packs stayed light. I followed the route on my Garmin watch, with a paper map as a backup.
 
 {{< photo src="train.jpg" alt="Two friends on the train" caption="On the train to Bludenz." >}}
 
