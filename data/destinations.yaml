@@ -45,7 +45,7 @@
   flight: true
   angle: 32
   label: left
-  link: /regions/ratikon
+  link: /regions/rätikon
 
 - name: Tatra Mountains
   country: Poland
