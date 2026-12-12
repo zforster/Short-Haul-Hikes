@@ -43,7 +43,7 @@ The loop starts and finishes at Lake Lünersee, a turquoise lake above the villa
 
 ## How long do you need?
 
-You need four nights in total: two in huts on the trail, and one in a hotel in Bludenz at the start and end of the trip. If you start on a weekend, the whole trip takes just three days of annual leave.
+You need four nights in total: two in mountain huts on the trail, plus two in a hotel in Bludenz, one at the start of the trip and one at the end. If you start on a weekend, the whole trip takes just three days of annual leave.
 
 You could skip the last night and head straight to the airport after the final day of hiking, but with a train journey of two and a half hours back to Zurich on top of a full day on the trail, that's a lot for one day. A night in Bludenz to rest and recover before flying home the next morning is worth it.
 
