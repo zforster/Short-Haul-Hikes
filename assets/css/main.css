@@ -223,6 +223,7 @@ p { margin: 0 0 1em; }
 .card__body { display: grid; gap: .6rem; padding: 1.1rem 1.25rem 1.3rem; }
 .card__where { font-size: var(--fs-small); font-weight: 600; color: var(--brand-ink); }
 .card__title { font-size: 1.6rem; line-height: 1.02; font-weight: 850; font-stretch: 66%; }
+.card__summary { font-family: var(--serif, inherit); font-size: .98rem; line-height: 1.4; color: var(--ink-2); }
 .card__facts { display: flex; flex-wrap: wrap; gap: .4rem; }
 .card__facts span { font-size: .8125rem; font-weight: 600; background: var(--paper); border: 1px solid var(--rule); border-radius: 999px; padding: .2rem .6rem; }
 .lengths { padding-block: 2rem clamp(3rem, 7vw, 5rem); display: grid; gap: 1rem; }
