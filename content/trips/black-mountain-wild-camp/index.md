@@ -132,7 +132,7 @@ You don't need much for one night, but a few things matter more on this hike tha
 - **A tent.** I used the Naturehike Cloud Up Pro (1.53 kg).
 - **Sleep kit, plus hand warmers.** I used a Simond 5°C sleeping bag and inflatable mat. It can be chilly on the ridge overnight, even in summer, so I put hand warmers in the bag.
 - **A cooking system.** Any small stove or cooking setup will do.
-- **Food.** I like Wayfarer meals, as they can be eaten hot or cold.
+- **Food.** I like Wayfayrer meals, as they can be eaten hot or cold.
 - **Warm and waterproof layers.** A fleece, a waterproof jacket and a warm hat, for the cold after dark and at sunrise.
 - **Tick protection.** Permethrin spray on your clothes, and a tick check before bed.
 - **Navigation.** I use a Garmin Instinct E with the route loaded. A phone with OS Maps, AllTrails or Komoot works too, and carry a paper map (OS Explorer OL12) and compass as backup.

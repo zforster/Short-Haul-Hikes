@@ -93,7 +93,7 @@ This is the biggest day and the best one. From the hut, the path climbs east ont
 
 {{< photo src="bilkengrat_ridge.jpg" alt="Two hikers on the rocky Bilkengrat ridge in the fog" caption="The ridge towards the Schwarze Scharte." >}}
 
-On the other side, drop down to the Tilisunahütte by the Tilisunasee, a good lunch stop. From there, cross the Tilisunafürggele into Switzerland and traverse below the south face of the Sulzfluh to the Carschinahütte, perched on a boulder-covered knoll at 2,236 m.
+On the other side, drop down to the Tilisunahütte by the Tilisunasee, a good lunch stop. From there, cross the Tilisunafürggli into Switzerland and traverse below the south face of the Sulzfluh to the Carschinahütte, perched on a boulder-covered knoll at 2,236 m.
 
 {{< photo src="tilisuna.jpg" alt="The path down to the Tilisunahütte and its lake" caption="Dropping down to the Tilisunahütte and the Tilisunasee." >}}
 
