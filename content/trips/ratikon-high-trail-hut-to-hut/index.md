@@ -11,6 +11,7 @@ distance_km: 38        # from the GPX
 ascent_m: 2000         # from the GPX, approximate
 gpx: "route.gpx"
 cover_alt: "Standing on the Schafgafall summit rocks, with the Lünersee below"
+cover_position: "center 62%"   # keep the summit rocks and lake in the wide banner
 countries: ["Austria", "Switzerland"]
 regions: ["Rätikon"]
 stays: ["Mountain huts"]

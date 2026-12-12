@@ -11,7 +11,8 @@
          srcset="{{ $sm.RelPermalink }} 800w, {{ $md.RelPermalink }} 1400w, {{ $lg.RelPermalink }} 2200w"
          sizes="(min-width: 1200px) 1200px, 100vw"
          width="{{ $md.Width }}" height="{{ $md.Height }}"
-         alt="{{ $page.Params.cover_alt | default $page.Title }}" loading="eager" decoding="async">
+         alt="{{ $page.Params.cover_alt | default $page.Title }}" loading="eager" decoding="async"
+         {{ with $page.Params.cover_position }}style="object-position: {{ . | safeCSS }}"{{ end }}>
     {{ with $page.Params.cover_caption }}<figcaption>{{ . }}</figcaption>{{ end }}
   </figure>
 {{ else }}

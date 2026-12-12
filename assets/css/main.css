@@ -512,7 +512,7 @@ p { margin: 0 0 1em; }
 /* Full-width hero cover across the top of a trip */
 .trip-cover--hero { max-width: none; margin: 0; padding: 0; }
 .trip-cover--hero img {
-  width: 100%; height: clamp(15rem, 42vw, 32rem);
+  width: 100%; height: clamp(15rem, 42vw, max(32rem, 58vh));
   object-fit: cover; object-position: center 40%;
   border-radius: 0;
 }
