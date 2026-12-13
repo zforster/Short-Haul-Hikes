@@ -25,8 +25,8 @@ plan:
   getting_there: "Drive. It's about five hours from London. The last few miles are single-track lanes with limited visibility."
   sleeping: "Wild camp on the ridgeline at Twr y Fan Foel, just off the summit of Fan Brycheiniog. Not wild camping? [Campsite, pub and hotel options](#if-youd-rather-not-wild-camp) are provided."
   food: "Nothing on the hill. Carry all your water, and extra in hot weather."
-  kit: "A tent, all your water, a cooking system, warm and waterproof layers, and hand warmers for the night. Spray your clothes with permethrin before you go to deter ticks."
-  maps: "Load the GPX from this page onto your phone or watch, and carry the OS Explorer OL12 map and a compass as a backup."
+  kit: "A [tent](product:naturehike-cloud-up-pro), all your water, a cooking system, warm and waterproof layers, and [hand warmers](product:hand-warmers) for the night. Spray your clothes with [permethrin](product:purple-turtle-permethrin) before you go to deter ticks."
+  maps: "Load the GPX from this page onto your phone or [watch](product:garmin-instinct-e), and carry the [OS Explorer OL12 map](product:os-explorer-ol12) and a compass as a backup."
   cost: "Parking is free. Fuel is the main cost."
   tip: "Allow more time, so you're not rushing to beat the sunset."
 ---

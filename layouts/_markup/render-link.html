@@ -1,0 +1,5 @@
+{{- if hasPrefix .Destination "product:" -}}
+  {{- partial "product-link.html" (dict "key" (strings.TrimPrefix "product:" .Destination) "text" .Text "pos" .Page.File.Path) -}}
+{{- else -}}
+  <a href="{{ .Destination | safeURL }}"{{ with .Title }} title="{{ . }}"{{ end }}>{{ .Text }}</a>
+{{- end -}}
