@@ -14,7 +14,8 @@ groups:
       - product: simond-mt500-sleeping-bag
       - product: simond-mt500-mattress
       - product: quechua-pillow
-      - name: "Hand warmers for the sleeping bag"
+      - product: hand-warmers
+        why: "For the sleeping bag"
   - name: "Cooking and water"
     items:
       - name: "Hexi stove with solid fuel tablets"

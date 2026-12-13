@@ -133,7 +133,7 @@ You don't need much for one night, but a few things matter more on this hike tha
 
 - **Water.** There's no source on the hill, so carry everything for the climb, dinner and breakfast, and extra in hot weather. I took an 0.8 L Ecozen flask and a 58 Pattern bottle.
 - **A tent.** I used the {{< product "naturehike-cloud-up-pro" >}} (1.53 kg).
-- **Sleep kit, plus hand warmers.** I used a Simond 5°C sleeping bag and inflatable mat. It can be chilly on the ridge overnight, even in summer, so I put hand warmers in the bag to keep warm.
+- **Sleep kit, plus hand warmers.** I used a Simond 5°C sleeping bag and inflatable mat. It can be chilly on the ridge overnight, even in summer, so I put {{< product "hand-warmers" "hand warmers" >}} in the bag to keep warm.
 - **A cooking system.** Any small stove or cooking setup will do.
 - **Food.** I like {{< product "wayfayrer-meals" >}}, as they can be eaten hot or cold.
 - **Warm and waterproof layers.** A fleece, a waterproof jacket and a warm hat, for the cold after dark and at sunrise.
