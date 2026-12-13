@@ -1,6 +1,7 @@
 ---
 title: "{{ replace .File.ContentBaseName "-" " " | title }}"
 linkTitle: ""   # short title for the page heading and cards; title is the longer one Google and the browser tab show
+card_title: ""   # optional shorter title for trip cards, under ~30 characters
 description: ""
 date: {{ .Date }}
 draft: true
