@@ -105,7 +105,7 @@ From the Lindauer Hütte, the path heads up through pine forest above the Gauert
 
 {{< photo src="forest_start.jpg" alt="Hiking away along a path through pine forest on the hillside above the Gauertal" caption="Setting off from the Lindauer Hütte into the forest on day 2." >}}
 
-The ridge leads up to the Schwarze Scharte ("black notch"), a dark rocky gap at about 2,300 m, and the highest point on the main route. The last 100 m or so below it are exposed, with loose rock and a fixed rope to hold, so take your time. We crossed in thick fog, and the dark, jagged pinnacles around the Schwarze Scharte kept looming out of the mist, which gave the whole ridge an eerie, otherworldly feel. We stopped there for a lunch break and ate the packed lunch the Lindauer Hütte had made us.
+The ridge leads up to the Schwarze Scharte ("black notch"), a dark rocky gap at about 2,300 m. The last 100 m or so below it are exposed, with loose rock and a fixed rope to hold, so take your time. We crossed in thick fog, and the dark, jagged pinnacles around the Schwarze Scharte kept looming out of the mist, which gave the whole ridge an eerie, otherworldly feel. We stopped there for a lunch break and ate the packed lunch the Lindauer Hütte had made us.
 
 {{< photo src="bilkengrat_ridge.jpg" alt="Two hikers on the rocky Bilkengrat ridge in the fog" caption="The ridge towards the Schwarze Scharte." >}}
 
