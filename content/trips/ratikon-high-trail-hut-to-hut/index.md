@@ -77,7 +77,7 @@ If you'd rather hike up instead of taking the cable car, the Böser Tritt path g
 
 **About 13 km and 800 m of ascent, including the Schafgafall. Around 7 hours with breaks.**
 
-At the start of the hike you have a choice. You can set off straight away towards the Lindauer Hütte, or, if you're feeling adventurous (like we were), you can first hike up the Schafgafall, the peak rising right above the lake, for the best view of the whole trip.
+At the start of the hike you have a choice. You can set off straight away towards the Lindauer Hütte, or, if you're feeling adventurous (like we were), you can first hike up the Schafgafall, a 2,414 m peak rising right above the lake, for the best view of the whole trip.
 
 #### The Schafgafall summit
 
