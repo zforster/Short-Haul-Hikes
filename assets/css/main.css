@@ -486,6 +486,24 @@ p { margin: 0 0 1em; }
 .before ul { padding-left: 1.1rem; margin: 0 0 0.75rem; }
 .before li { margin-bottom: 0.6rem; }
 
+/* Contents list */
+.toc {
+  margin: 0 0 2rem;
+  padding: 1rem 1.4rem 0.75rem;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  background: #fff;
+  font-family: var(--sans);
+  font-size: 1rem; line-height: 1.45;
+}
+.prose .toc__title { font-weight: 700; margin: 0 0 0.5rem; }
+.toc nav > ul { list-style: none; padding: 0; margin: 0; }
+.toc li { margin: 0 0 0.35rem; }
+.toc ul ul { list-style: none; padding-left: 1rem; margin: 0.35rem 0 0; }
+.toc ul ul li { font-size: 0.9375rem; }
+.toc a { text-decoration: none; }
+.toc a:hover { text-decoration: underline; }
+
 /* Timing plan */
 .prose .timing { list-style: none; padding: 0; margin: 1.25rem 0; border-left: 2px solid var(--rule); }
 .prose .timing li { position: relative; padding: 0 0 0.9rem 1.4rem; margin: 0; }

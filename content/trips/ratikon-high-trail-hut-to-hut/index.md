@@ -1,11 +1,12 @@
 ---
 title: "Rätikon High Trail: a three-day hut-to-hut hike from Lake Lünersee"
-linkTitle: "Hut to hut on the Rätikon High Trail"
-description: "Looking for your first true alpine hut-to-hut experience? This three-day loop from Lake Lünersee through Austria and Switzerland, with nights in two mountain huts, could be it."
+linkTitle: "Rätikon High Trail: a three-day hut-to-hut hike"
+description: "Looking for your first alpine hut-to-hut hike? This three-day loop from Lake Lünersee crosses Austria and Switzerland, with nights in two mountain huts."
 card_summary: "A three-day hike looping from the turquoise Lünersee lake, sleeping in mountain huts along the way."   # one line shown on trip cards
 date: 2026-06-28       # trail started 28 June 2026 (trip 27 June to 1 July)
 lastmod: 2026-12-13
 draft: false
+toc: true
 start: "Lake Lünersee (top of the Lünerseebahn cable car)"
 finish: "Lake Lünersee (top of the Lünerseebahn cable car)"
 nights: 2
@@ -29,9 +30,9 @@ plan:
   tip: "Take lunch and snacks for day 1."
 ---
 
-The Rätikon is a range of limestone mountains straddling the border between Austria and Switzerland, with the Austrian valleys of Vorarlberg on one side and Switzerland's Prättigau valley on the other. Over the course of three days, this hike takes you across the border from Austria into Switzerland and back again, through a dramatic and varied landscape of lakes, imposing limestone peaks and open alpine pastures. Along the way you stay in mountain huts on both sides of the border, which offer food and accommodation.
+The Rätikon (sometimes spelled Raetikon) is a range of limestone mountains straddling the border between Austria and Switzerland, with the Austrian valleys of Vorarlberg on one side and Switzerland's Prättigau valley on the other. Over the course of three days, this hike takes you across the border from Austria into Switzerland and back again, through a dramatic and varied landscape of lakes, imposing limestone peaks and open alpine pastures. Along the way you stay in mountain huts on both sides of the border, which offer food and accommodation.
 
-The loop starts and finishes at Lake Lünersee, a turquoise lake above the village of Brand that you reach by cable car. Once you've arrived at Lake Lünersee, no further transport is needed on the route: the whole trail can be completed on foot along clear, well-marked paths. If you've never done an Alpine hut-to-hut trip, this is a great option.
+The loop starts and finishes at Lake Lünersee, a turquoise lake above the village of Brand that you reach by cable car. Once you've arrived at Lake Lünersee, no further transport is needed on the route: the whole trail can be completed on foot along clear, well-marked paths. If you've never done an Alpine hut-to-hut trip, this is a great option. You'll want to be comfortable hiking for six to eight hours a day, with some steep uphill and downhill sections, but you don't need any climbing experience.
 
 {{< before >}}
 - **Book the huts early.** You'll stay in two mountain huts, the Lindauer Hütte and the Carschinahütte. Both have a limited number of beds and summer is the busy hiking season, so weekends can be fully booked months in advance. You'll find how to book each one in the [Booking the huts](#booking-the-huts) section below.
@@ -40,7 +41,7 @@ The loop starts and finishes at Lake Lünersee, a turquoise lake above the villa
 - **Bring cash and a hut sleeping bag liner.** The Carschinahütte is cash only but takes euros, and the Lindauer Hütte only takes cards for payments of €30 or more. Both huts require a sleeping bag liner, as the blankets are shared between guests.
 {{< /before >}}
 
-## How long do you need?
+## How long does the Rätikon High Trail take?
 
 You need four nights in total: two in mountain huts on the trail, plus two in a hotel in Bludenz, one at the start of the trip and one at the end. If you start on a weekend, the whole trip takes just three days of annual leave.
 
@@ -66,7 +67,7 @@ If you'd rather hike up instead of taking the cable car, the Böser Tritt path g
 
 {{< photo src="lunersee_arrival.jpg" alt="The turquoise Lünersee just above the cable car station" caption="Lake Lünersee, a few minutes from the top of the cable car." >}}
 
-## The route
+## The Rätikon High Trail route
 
 **38 km and about 2,000 m of ascent over three days, starting and finishing at Lake Lünersee.**
 
@@ -74,7 +75,7 @@ If you'd rather hike up instead of taking the cable car, the Böser Tritt path g
 
 ### Day 1: Lake Lünersee to the Lindauer Hütte
 
-**About 13 km and 800 m of ascent, including the Schafgafall.**
+**About 13 km and 800 m of ascent, including the Schafgafall. Around 7 hours with breaks.**
 
 At the start of the hike you have a choice. You can set off straight away towards the Lindauer Hütte, or, if you're feeling adventurous (like we were), you can first hike up the Schafgafall, the peak rising right above the lake, for the best view of the whole trip.
 
@@ -100,9 +101,9 @@ Once you're back down, follow the path around the lake past the Alpe Lünersee, 
 
 ### Day 2: Over the Bilkengrat to the Carschinahütte
 
-**About 10 km and 900 m of ascent.**
+**About 10 km and 900 m of ascent. Around 8 hours with breaks.**
 
-From the Lindauer Hütte, the path heads up through pine forest above the Gauertal valley, then out onto the Bilkengrat, a narrow rocky ridge. On a clear day it looks across to the Sulzfluh and the Drusenfluh, two of the main limestone peaks of the Rätikon, with the Drei Türme ("three towers"), a group of three limestone towers, between them.
+From the Lindauer Hütte, the path heads up through pine forest above the Gauertal valley, then out onto the Bilkengrat, a narrow rocky ridge. On a clear day it looks across to the Sulzfluh and Drusenfluh, two huge limestone peaks.
 
 {{< photo src="forest_start.jpg" alt="Hiking away along a path through pine forest on the hillside above the Gauertal" caption="Setting off from the Lindauer Hütte into the forest on day 2." >}}
 
@@ -128,7 +129,7 @@ On the other side, drop down to the Tilisunahütte, another mountain hut, by the
 
 ### Day 3: The Prättigauer Höhenweg back to Lake Lünersee
 
-**About 14 km and 300 m of ascent. Mostly level, with one last uphill stretch.**
+**About 14 km and 300 m of ascent. Around 6 to 7 hours with breaks. Mostly level, with one last uphill stretch.**
 
 The scenery on this day was my favourite of the trip. The path, the Prättigauer Höhenweg, runs along the Swiss side of the range, right below sheer limestone walls that tower over you. It's a gentle, mostly level day through open alpine meadows, with cattle grazing on the slopes and the sound of their bells drifting across the hillside. Towards the end, the path heads uphill one last time to a gap in the ridge on the Austrian border, and suddenly the whole of Lake Lünersee is laid out below you. From there it's a short descent back to the lake and the cable car. The last cable car down leaves at 5pm, so keep an eye on the time.
 
@@ -140,7 +141,7 @@ The scenery on this day was my favourite of the trip. The path, the Prättigauer
 
 ## The huts
 
-Both huts are modern and comfortable, with running water, proper toilets, good food and coffee. Both serve dinner and breakfast (the dinners were good, but breakfast was very basic: bread, cheese and egg), and will make you a packed lunch for the next day (a sandwich, a small grain bar and an apple) if you ask. Only the Lindauer Hütte has showers. Don't count on WiFi, and phone signal is poor, so you'll be taking a break from your screens whether you like it or not.
+Both huts are modern and comfortable, with running water, proper toilets, good food and coffee. Both serve dinner and breakfast (the dinners were good, but breakfast was very basic: bread, cheese and egg), and will make you a packed lunch for the next day if you ask. Only the Lindauer Hütte has showers. Don't count on WiFi, and phone signal is poor, so you'll be taking a break from your screens whether you like it or not.
 
 **Lindauer Hütte (1,744 m).** The bigger of the two, owned by the Lindau section of the German Alpine Club. It has hot showers: a token bought at the hut gives you about two minutes of hot water. It sits at the head of the Gauertal valley and has been taking in hikers since 1899. The dorms are bigger than at the Carschinahütte, and the hut also has a few private twin rooms you can book if you'd prefer your own space. Our dorm had power sockets for charging. Dinner is 17:30 to 19:00 and breakfast 07:00 to 08:00. You can order a packed lunch for the following day until 19:00 the evening before. Cards are only accepted for payments of €30 or more.
 
@@ -160,7 +161,7 @@ Book the Lindauer Hütte through [hut-reservation.org](https://www.hut-reservati
 
 Late June to September, when both huts are staffed and the high paths are usually clear of snow. The Lindauer Hütte is open from late May to early October, and the Carschinahütte from early June to mid-October, so check the exact dates before you book an early or late trip. Early in the season, snow can linger on the highest sections. When we went at the end of June, we were surprised to see there was still some old snow in the gullies, but the paths were entirely clear.
 
-## What to pack
+## What to pack for the Rätikon High Trail
 
 You don't need much, as the huts provide the basic amenities: beds, blankets and food. The priority is to pack the right clothing for the changeable conditions you can expect in the Alps. This is a basic list of what I took:
 
@@ -170,7 +171,6 @@ You don't need much, as the huts provide the basic amenities: beds, blankets and
 - **Sun protection.** There's very little shade on the route. I like to hike in a sun hoodie, which keeps the sun off and gives UV protection.
 - **Boots or trail trainers** with good grip. The trail has lots of small pebbly sections where it's easy to slip. I wore boots and my friend wore trail trainers, and both were fine.
 - **A portable battery pack.** The Carschinahütte had no power sockets in our dorm.
-- **Cash in euros.** Both huts take euros, so you don't need Swiss francs.
 - **A comfortable backpack** that transfers the weight onto your hips. I went with a 30-litre pack.
 - **Navigation.** The route is well signed, but load the GPX on your phone or a GPS watch and carry a paper map as a backup. I used the Kompass 032 Montafon, Brandnertal, Gargellen, Bielerhöhe, Silvretta hiking map (1:25,000), which covers the whole loop.
 

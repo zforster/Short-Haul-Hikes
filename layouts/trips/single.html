@@ -23,6 +23,12 @@
 
   <div class="wrap trip-body">
     <div class="prose">
+      {{ if .Params.toc }}
+      <div class="toc">
+        <p class="toc__title">In this guide</p>
+        {{ .TableOfContents }}
+      </div>
+      {{ end }}
       {{ .Content }}
       {{ partial "author.html" . }}
     </div>
