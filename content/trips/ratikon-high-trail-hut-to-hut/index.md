@@ -4,8 +4,8 @@ linkTitle: "Hut to hut on the Rätikon High Trail"
 description: "Looking for your first true alpine hut-to-hut experience? This three-day loop from Lake Lünersee through Austria and Switzerland, with nights in two mountain huts, could be it."
 card_summary: "A three-day hike looping from the turquoise Lünersee lake, sleeping in mountain huts along the way."   # one line shown on trip cards
 date: 2026-06-28       # trail started 28 June 2026 (trip 27 June to 1 July)
-lastmod: 2026-12-12
-draft: true
+lastmod: 2026-12-13
+draft: false
 start: "Lake Lünersee (top of the Lünerseebahn cable car)"
 finish: "Lake Lünersee (top of the Lünerseebahn cable car)"
 nights: 2
