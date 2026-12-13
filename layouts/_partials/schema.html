@@ -5,7 +5,7 @@
 {{- else if and .IsPage (eq .Section "trips") }}
 {{- $org := dict "@type" "Organization" "name" site.Title "url" site.Home.Permalink }}
 {{- $a := dict "@context" "https://schema.org" "@type" "Article" "headline" .Title "description" .Description "url" .Permalink "datePublished" (.Date.Format "2006-01-02") "dateModified" (.Lastmod.Format "2006-01-02") "author" $org "publisher" $org "inLanguage" "en-GB" }}
-{{- with .Resources.GetMatch "cover*" }}{{ with .Fill "1200x630 Center webp" }}{{ $a = merge $a (dict "image" .Permalink) }}{{ end }}{{ end }}
+{{- with .Resources.GetMatch "cover*" }}{{ $c := . }}{{ $urls := slice }}{{ range slice "1200x675" "1200x900" "1200x1200" }}{{ $urls = $urls | append ($c.Fill (printf "%s Center jpg q85" .)).Permalink }}{{ end }}{{ $a = merge $a (dict "image" $urls) }}{{ end }}
 {{- with .GetTerms "regions" }}{{ $a = merge $a (dict "about" (dict "@type" "Place" "name" (index . 0).LinkTitle)) }}{{ end }}
 <script type="application/ld+json">{{ $a | jsonify | safeJS }}</script>
 {{- $crumbs := slice (dict "@type" "ListItem" "position" 1 "name" "Trips" "item" (site.GetPage "/trips").Permalink) (dict "@type" "ListItem" "position" 2 "name" .LinkTitle "item" .Permalink) }}
