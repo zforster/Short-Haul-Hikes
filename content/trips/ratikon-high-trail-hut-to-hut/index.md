@@ -94,9 +94,9 @@ Once you're back down, follow the path around the lake past the Alpe Lünersee, 
 
 {{< photo src="gauertal_descent.jpg" alt="Hiking down past old snow towards the Lindauer Hütte" caption="The long descent to the Lindauer Hütte, with old snow still in the gullies." >}}
 
-{{< photo src="drone_wall.jpg" alt="Two hikers standing on a rocky knoll below a huge limestone wall, with patches of snow and green valleys beyond" caption="The two of us below the limestone walls on day 1, seen from the drone." wide="true" >}}
+{{< photo src="drone_wall.jpg" alt="Two hikers standing on a rocky knoll below a huge limestone wall, with patches of snow and green valleys beyond" wide="true" >}}
 
-{{< photo src="drone_snow.jpg" alt="Green alpine valley with a large patch of old snow and jagged peaks in the distance" caption="Old snow still lying high on the route on day 1." >}}
+{{< photo src="drone_snow.jpg" alt="Green alpine valley with a large patch of old snow and jagged peaks in the distance" >}}
 
 ### Day 2: Over the Bilkengrat to the Carschinahütte
 
