@@ -38,7 +38,7 @@ That makes it an ideal location for a one-night wild camp. You can drive from Lo
 {{< before >}}
 - **Wild camping isn't technically permitted in Wales without the landowner's permission.** In practice, it's widely tolerated if you pitch high, arrive late, leave early and leave no trace. Be respectful of the land and anyone else using it.
 - **Check the weather forecast.** You'll be camping on an exposed ridge near the summit, so check the forecast to reduce the risk of being caught in bad weather. Depending on the weather, pack sun protection too.
-- **Prepare properly.** Pack everything you need, including all your water. Beyond the reservoir near the start, there's nowhere reliable to fill up on the route. Bring warm and waterproof layers for the night too. See [What to pack](#what-to-pack-for-a-wild-camp) below.
+- **Prepare properly.** Pack everything you need, including all your water. Beyond the reservoir near the start, there's nowhere reliable to fill up on the route. Bring warm layers for the cold night on the ridge, and a waterproof jacket in case the weather turns. See [What to pack](#what-to-pack-for-a-wild-camp) below.
 - **The drive to the car park ends on narrow single-track lanes.** You may need to reverse to let oncoming cars pass, so drive slowly and carefully, especially in the early evening when day hikers are leaving.
 - **Ticks are common.** Stay out of long grass where you can, treat your clothes with permethrin, and check yourself before you sleep.
 {{< /before >}}
@@ -136,7 +136,7 @@ You don't need much for one night, but a few things matter more on this hike tha
 - **Sleep kit, plus hand warmers.** I used a Simond 5°C sleeping bag and inflatable mat. It can be chilly on the ridge overnight, even in summer, so I put {{< product "hand-warmers" "hand warmers" >}} in the bag to keep warm.
 - **A cooking system.** Any small stove or cooking setup will do.
 - **Food.** I like {{< product "wayfayrer-meals" >}}, as they can be eaten hot or cold.
-- **Warm and waterproof layers.** A fleece, a waterproof jacket and a warm hat, for the cold after dark and at sunrise.
+- **Warm and waterproof layers.** A fleece and a warm hat for the cold after dark and at sunrise, and a waterproof jacket in case of rain.
 - **Tick protection.** {{< product "purple-turtle-permethrin" "Permethrin spray" >}} on your clothes, a tick check before bed, and a {{< product "tickcheck-kit" "tick remover kit" >}} to take off any you find.
 - **Navigation.** I used a {{< product "garmin-instinct-e" >}} watch with the GPX from this page loaded. A phone with a mapping app works too, and carry a paper map ({{< product "os-explorer-ol12" >}}) and compass as backup.
 - **A head torch** for getting around camp at night.
