@@ -557,7 +557,7 @@ p { margin: 0 0 1em; }
 .trip-cover--hero.trip-cover--contours { height: clamp(8rem, 18vw, 12rem); border-radius: 0; }
 
 /* Affiliate disclosure and kit lists */
-.disclosure { font-family: var(--sans); font-size: .9375rem; color: var(--ink-2); border-left: 3px solid var(--rule); padding: .25rem 0 .25rem .9rem; margin: 0 0 1.75rem; }
+.disclosure { font-family: var(--sans); font-size: .9375rem; color: var(--ink-2); border-left: 3px solid var(--rule); padding: .25rem 0 .25rem .9rem; margin: 0 0 1.25rem; }
 .kit-list { list-style: none; padding-left: 0; }
 .prose .kit-list li { margin: 0 0 .9rem; }
 .kit-list__why { display: block; }
