@@ -174,6 +174,24 @@ You don't need much, as the huts provide the basic amenities: beds, blankets and
 - **A comfortable backpack** that transfers the weight onto your hips. I went with a 30-litre pack.
 - **Navigation.** The route is well signed, but load the GPX on your phone or a GPS watch and carry a paper map as a backup. I used the Kompass 032 Montafon, Brandnertal, Gargellen, Bielerhöhe, Silvretta hiking map (1:25,000), which covers the whole loop.
 
+## Frequently asked questions
+
+### Is the Rätikon High Trail hard?
+
+It's a moderate hike. You'll be on your feet for six to eight hours a day, with some steep sections and one short exposed stretch with a fixed rope, but you don't need any climbing experience.
+
+### Do you need to book the huts?
+
+Yes. Summer weekends fill up months ahead. Book the Lindauer Hütte through hut-reservation.org and the Carschinahütte on its own website.
+
+### Is there phone signal or WiFi?
+
+Signal is poor on most of the route, and you can't count on WiFi at the huts.
+
+### When can you hike it?
+
+From late June to September, when both huts are open and the paths are usually clear of snow.
+
 ## My reflection
 
 The Rätikon High Trail was one of my favourite trips of 2026. There wasn't one standout moment. I just enjoyed how simple it was: everything you need fits in a backpack, you hike all day through spectacular scenery, and your bed and food are taken care of at a hut each night. Three days away from screens and noise felt like a reset. My body was tired and my feet hurt from the hiking, but my head felt completely fresh. Well, mostly, other than the effects of the wheat beer.

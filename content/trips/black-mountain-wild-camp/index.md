@@ -1,11 +1,12 @@
 ---
 title: "Fan Brycheiniog: a one-night wild camp and hike in the Brecon Beacons"
-linkTitle: "An overnight wild camp on Fan Brycheiniog"
-description: "A one-night wild camp in the Brecon Beacons: a steep hike from the Llyn y Fan Fach car park to the summit of Fan Brycheiniog, a ridgeline pitch and a big sunrise. A good first solo wild camp."
+linkTitle: "Wild camping on Fan Brycheiniog in the Brecon Beacons"
+description: "A one-night wild camp in the Brecon Beacons: a steep hike from Llyn y Fan Fach to Fan Brycheiniog, a ridgeline pitch and a big sunrise."
 card_summary: "Hike up to a ridgeline wild camp in the Brecon Beacons and wake to a dramatic sunrise."   # one line shown on trip cards
 date: 2026-05-25       # hiked May 2026 (exact day not confirmed)
 draft: false
-lastmod: 2026-12-11
+toc: true
+lastmod: 2026-12-13
 start: "Llyn y Fan Fach car park"
 finish: "Llyn y Fan Fach car park"
 nights: 1
@@ -29,14 +30,14 @@ plan:
   tip: "Allow more time, so you're not rushing to beat the sunset."
 ---
 
-The Brecon Beacons is one of 15 national parks in the UK, and a popular destination for hikers and wild campers. Nestled within its quieter western end sits the Black Mountain (not to be confused with the Black Mountains in the east). It's a range of escarpments and lakes carved by glaciers during the last ice age, and it sees far fewer people than the most popular peak in the area, Pen y Fan. You'll still meet people on the hike, but it has a more remote feel. Its highest point, Fan Brycheiniog (802m), is only 2.5 miles from a free car park at Llyn y Fan Fach, which allows overnight parking.
+The Brecon Beacons (Bannau Brycheiniog in Welsh) is one of 15 national parks in the UK, and a popular destination for hikers and wild campers. Nestled within its quieter western end sits the Black Mountain (not to be confused with the Black Mountains in the east). It's a range of escarpments and lakes carved by glaciers during the last ice age, and it sees far fewer people than the most popular peak in the area, Pen y Fan. You'll still meet people on the hike, but it has a more remote feel. Its highest point, Fan Brycheiniog (802m), is only 2.5 miles from a free car park at Llyn y Fan Fach, which allows overnight parking.
 
 That makes it an ideal location for a one-night wild camp. You can drive from London, start hiking in the late afternoon, pitch on the ridge before sunset and be back at the car by breakfast. It's a perfect candidate for a first solo wild camp, and it's steep enough to feel like you've earned the view.
 
 {{< before >}}
 - **Wild camping isn't technically permitted in Wales without the landowner's permission.** In practice, it's widely tolerated if you pitch high, arrive late, leave early and leave no trace. Be respectful of the land and anyone else using it.
 - **Check the weather forecast.** You'll be camping on an exposed ridge near the summit, so check the forecast to make sure your trip is free from bad weather. Depending on the weather, pack sun protection too.
-- **Prepare properly.** Pack everything you need, including all your water. Beyond the reservoir near the start, there's nowhere reliable to fill up on the route. Bring warm and waterproof layers for the night too. See [What to pack](#what-to-pack) below.
+- **Prepare properly.** Pack everything you need, including all your water. Beyond the reservoir near the start, there's nowhere reliable to fill up on the route. Bring warm and waterproof layers for the night too. See [What to pack](#what-to-pack-for-a-wild-camp) below.
 - **The drive to the car park ends on narrow single-track lanes.** You may need to reverse to let oncoming cars pass, so drive slowly and carefully, especially in the early evening when day hikers are leaving.
 - **Ticks are common.** Stay out of long grass where you can, treat your clothes with permethrin, and check yourself before you sleep.
 {{< /before >}}
@@ -63,7 +64,7 @@ Park at **Llyn y Fan Fach car park (SA19 9UN)**. It's a small, free gravel car p
 
 The last few miles are narrow single-track lanes with limited visibility and only just enough room for one car. Take it slowly. There should be enough space to park. Even on a bank holiday weekend in a heatwave, there was plenty of room when I went.
 
-## The route up
+## The route up from Llyn y Fan Fach
 
 **Car park to Fan Brycheiniog: 2.5 miles (4 km), about 1,700 ft (520m) of ascent, around 2 hours.**
 
@@ -85,7 +86,7 @@ The last few miles are narrow single-track lanes with limited visibility and onl
 
 It's harder than it looks. 2.5 miles sounds short, but the 10 to 15 degree incline is tiring with a full wild camping pack, and it's open moorland, so expect no cover from the elements.
 
-## Where to wild camp
+## Where to wild camp on Fan Brycheiniog
 
 A great spot is **Twr y Fan Foel**, just left of the summit, on the ridgeline overlooking Glasfynydd Forest. After the bare moorland, the trees below make a welcome contrast.
 
@@ -123,7 +124,7 @@ May to September is best. It gives you the best chance of good weather, long eve
 
 Outside summer, the ridge is cold and can hold snow and ice, so it's a harder trip and you may need technical gear such as microspikes.
 
-## What to pack
+## What to pack for a wild camp
 
 You don't need much for one night, but a few things matter more on this hike than usual:
 
@@ -140,6 +141,24 @@ You don't need much for one night, but a few things matter more on this hike tha
 My full kit list, with weights, is [on LighterPack](https://lighterpack.com/r/d4v8q5).
 
 {{< photo src="pitching.jpg" alt="Pitching a tent at Twr y Fan Foel" caption="The Naturehike Cloud Up Pro going up at Twr y Fan Foel." >}}
+
+## Frequently asked questions
+
+### Is wild camping allowed in the Brecon Beacons?
+
+Not technically. Wild camping in Wales needs the landowner's permission. In practice, it's widely tolerated if you pitch high, arrive late, leave early and leave no trace.
+
+### Can you park overnight at Llyn y Fan Fach?
+
+Yes. The car park is free, and overnight parking is allowed.
+
+### How hard is the hike?
+
+It's short but steep. The hike to the summit of Fan Brycheiniog is 2.5 miles with about 520m of ascent, and takes around two hours. With a full wild camping pack on open moorland, it's tougher than the distance suggests.
+
+### Is there water on the route?
+
+No. Beyond the reservoir near the start, there's nowhere reliable to fill up, so carry all the water you need for the night and the morning.
 
 ## My reflection
 
