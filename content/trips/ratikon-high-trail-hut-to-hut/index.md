@@ -167,7 +167,7 @@ You don't need much, as the huts provide the basic amenities: beds, blankets and
 - **Flip-flops or light hut shoes.** The huts ask you to take your hiking boots off when you go inside, so bring something light to change into.
 - **A {{< product "juovi-20000" "portable battery pack" >}}.** The Carschinahütte had no power sockets in our dorm, but I did see some charging points in the main kitchen area.
 - **A comfortable backpack** that transfers the weight onto your hips. I went with the {{< product "osprey-sportlite-30" "Osprey Sportlite 30" >}}, a 30-litre pack.
-- **Navigation.** The route is well signed, but load the GPX on your phone or a GPS watch and carry a paper map as a backup. I used the {{< product "kompass-032" "Kompass 032 Montafon, Brandnertal, Gargellen, Bielerhöhe, Silvretta hiking map" >}} (1:25,000), which covers the whole loop.
+- **Navigation.** The route is well signed, but load the GPX on your phone or a GPS watch and carry a paper map as a backup. I used the {{< product "kompass-032" "Kompass 032" >}} (1:25,000), which covers the whole loop.
 
 ## Frequently asked questions
 
