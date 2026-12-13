@@ -7,6 +7,8 @@
   {{- $href := "" -}}{{- $sponsored := false -}}
   {{- if and .asin site.Params.amazonTag -}}
     {{- $href = printf "https://www.amazon.co.uk/dp/%s?tag=%s" .asin site.Params.amazonTag -}}{{- $sponsored = true -}}
+  {{- else if and .amazon_search site.Params.amazonTag -}}
+    {{- $href = printf "https://www.amazon.co.uk/s?k=%s&tag=%s" (urlquery .amazon_search) site.Params.amazonTag -}}{{- $sponsored = true -}}
   {{- else if .url -}}
     {{- $href = .url -}}{{- $sponsored = .affiliate -}}
   {{- end -}}

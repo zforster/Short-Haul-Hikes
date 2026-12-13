@@ -132,13 +132,13 @@ Outside summer, the ridge is cold and can hold snow and ice, so it's a harder tr
 You don't need much for one night, but a few things matter more on this hike than usual:
 
 - **Water.** There's no source on the hill, so carry everything for the climb, dinner and breakfast, and extra in hot weather. I took an 0.8 L Ecozen flask and a 58 Pattern bottle.
-- **A tent.** I used the Naturehike Cloud Up Pro (1.53 kg).
+- **A tent.** I used the {{< product "naturehike-cloud-up-pro" >}} (1.53 kg).
 - **Sleep kit, plus hand warmers.** I used a Simond 5°C sleeping bag and inflatable mat. It can be chilly on the ridge overnight, even in summer, so I put hand warmers in the bag to keep warm.
 - **A cooking system.** Any small stove or cooking setup will do.
-- **Food.** I like Wayfayrer meals, as they can be eaten hot or cold.
+- **Food.** I like {{< product "wayfayrer-meals" >}}, as they can be eaten hot or cold.
 - **Warm and waterproof layers.** A fleece, a waterproof jacket and a warm hat, for the cold after dark and at sunrise.
 - **Tick protection.** Permethrin spray on your clothes, and a tick check before bed.
-- **Navigation.** I used a Garmin Instinct E with the GPX from this page loaded. A phone with a mapping app works too, and carry a paper map (OS Explorer OL12) and compass as backup.
+- **Navigation.** I used a {{< product "garmin-instinct-e" >}} with the GPX from this page loaded. A phone with a mapping app works too, and carry a paper map ({{< product "os-explorer-ol12" >}}) and compass as backup.
 - **A head torch** for getting around camp at night.
 
 {{< photo src="pitching.jpg" alt="Pitching a tent at Twr y Fan Foel" caption="The Naturehike Cloud Up Pro going up at Twr y Fan Foel." >}}
