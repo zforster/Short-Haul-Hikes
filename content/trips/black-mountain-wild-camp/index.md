@@ -140,7 +140,7 @@ You don't need much for one night, but a few things matter more on this hike tha
 - **Tick protection.** {{< product "purple-turtle-permethrin" "Permethrin spray" >}} on your clothes, a tick check before bed, and a {{< product "tickcheck-kit" "tick remover kit" >}} to take off any you find.
 - **Navigation.** I used a {{< product "garmin-instinct-e" >}} with the GPX from this page loaded. A phone with a mapping app works too, and carry a paper map ({{< product "os-explorer-ol12" >}}) and compass as backup.
 - **A head torch** for getting around camp at night.
-- **A {{< product "juovi-20000" "portable battery pack" >}}.** I took one to keep my phone and watch charged overnight.
+- **A {{< product "juovi-20000" "portable battery pack" >}}.** I took one to keep my phone charged overnight.
 
 {{< photo src="pitching.jpg" alt="Pitching a tent at Twr y Fan Foel" caption="The Naturehike Cloud Up Pro going up at Twr y Fan Foel." >}}
 
