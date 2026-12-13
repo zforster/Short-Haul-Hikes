@@ -85,8 +85,6 @@ The Schafgafall (2,414 m) is a rocky, twin-topped peak above Lake Lünersee, and
 
 {{< photo src="schafgafall_lake.jpg" alt="Kneeling on a rocky top on the Schafgafall, with the Rätikon behind" caption="The top of the Schafgafall (2,414 m), looking out over the Rätikon." wide="true" >}}
 
-{{< photo src="schafgafall_cross.jpg" alt="The summit cross on the Schafgafall" caption="The summit cross on the Schafgafall." >}}
-
 #### On to the Lindauer Hütte
 
 Once you're back down, follow the path around the lake past the Alpe Lünersee, a small alpine dairy farm that sells snacks and drinks in summer. The trail then leaves the water behind and heads up into open, rocky ground towards the Swiss border, with limestone peaks on every side. At the Schweizertor ("Swiss gate"), a natural gap in the cliffs, you can look straight through into Switzerland. From there it's one more stretch uphill, then a long, steady descent into the green Gauertal valley and the Lindauer Hütte.
@@ -97,8 +95,6 @@ Once you're back down, follow the path around the lake past the Alpe Lünersee, 
 
 {{< photo src="drone_wall.jpg" alt="Two hikers standing on a rocky knoll below a huge limestone wall, with patches of snow and green valleys beyond" wide="true" >}}
 
-{{< photo src="drone_snow.jpg" alt="Green alpine valley with a large patch of old snow and jagged peaks in the distance" >}}
-
 ### Day 2: Over the Bilkengrat to the Carschinahütte
 
 **About 10 km and 900 m of ascent. Around 8 hours with breaks.**
@@ -106,8 +102,6 @@ Once you're back down, follow the path around the lake past the Alpe Lünersee, 
 From the Lindauer Hütte, the path heads up through pine forest above the Gauertal valley, then out onto the Bilkengrat, a narrow rocky ridge. On a clear day it looks across to the Sulzfluh and Drusenfluh, two huge limestone peaks.
 
 {{< photo src="forest_start.jpg" alt="Hiking away along a path through pine forest on the hillside above the Gauertal" caption="Setting off from the Lindauer Hütte into the forest on day 2." >}}
-
-{{< photo src="gauertal_forest.jpg" alt="Looking out over the Gauertal through the trees" caption="The forest above the Gauertal, early on day 2." >}}
 
 The ridge leads up to the Schwarze Scharte ("black notch"), a dark rocky gap at about 2,300 m and the highest point of the trip. The last 100 m or so below it are exposed, with loose rock and a fixed rope to hold, so take your time. We crossed in thick fog, and the dark, jagged pinnacles around the Schwarze Scharte kept looming out of the mist, which gave the whole ridge an eerie, otherworldly feel. We stopped there for a lunch break and ate the packed lunch the Lindauer Hütte had made us.
 
@@ -122,8 +116,6 @@ On the other side, drop down to the Tilisunahütte, another mountain hut, by the
 {{< photo src="signposts.jpg" alt="Yellow Swiss trail signposts pointing to the Carschinahütte, with limestone cliffs behind" caption="Swiss signposts pointing the way to the Carschinahütte." >}}
 
 {{< photo src="sulzfluh_wall.jpg" alt="A hiker on a rocky path through alpine meadow below a huge grey limestone wall" caption="Below the Sulzfluh's limestone walls on the Swiss side." >}}
-
-{{< photo src="valley_view.jpg" alt="A wide green valley with a small lake far below, framed by grey mountainsides" caption="Looking back down the valley on the Swiss side of the range." wide="true" >}}
 
 {{< photo src="carschina_below.jpg" alt="The Carschinahütte on a rocky knoll above boulder-strewn meadow, under a blue sky" caption="The last climb up to the Carschinahütte, perched on its rocky knoll." >}}
 
