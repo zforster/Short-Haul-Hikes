@@ -1,0 +1,23 @@
+{{ define "main" }}
+<article class="wrap page-body kit">
+  <header class="page-head">
+    <h1>{{ .Title }}</h1>
+    {{ with .Description }}<p class="trip-head__dek">{{ . }}</p>{{ end }}
+  </header>
+  <div class="prose">
+    {{ partial "disclosure.html" . }}
+    {{ .Content }}
+    {{ range .Params.groups }}
+      <h2>{{ .name }}</h2>
+      <ul class="kit-list">
+        {{ range .items }}
+          <li>
+            <strong>{{ if .product }}{{ $.RenderString (printf "{{< product %q >}}" .product) }}{{ else }}{{ .name }}{{ end }}</strong>
+            {{ with .why }}<span class="kit-list__why">{{ $.RenderString . }}</span>{{ end }}
+          </li>
+        {{ end }}
+      </ul>
+    {{ end }}
+  </div>
+</article>
+{{ end }}

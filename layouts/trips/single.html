@@ -23,6 +23,7 @@
 
   <div class="wrap trip-body">
     <div class="prose">
+      {{ if .HasShortcode "product" }}{{ partial "disclosure.html" . }}{{ end }}
       {{ if .Params.toc }}
       <div class="toc">
         <p class="toc__title">In this guide</p>

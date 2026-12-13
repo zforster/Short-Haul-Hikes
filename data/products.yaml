@@ -1,0 +1,28 @@
+# Every product the site names, in one place.
+# Guides and kit lists use {{< product "key" >}}, so a link or retailer changes here only.
+# url: leave empty until there's a link (the name then shows as plain text).
+# affiliate: true once the url is an affiliate link (adds rel="sponsored").
+
+naturehike-cloud-up-pro: { name: "Naturehike Cloud Up Pro", url: "", affiliate: false }
+osprey-kestrel-48: { name: "Osprey Kestrel 48", url: "", affiliate: false }
+trekrite-rucksack-liner: { name: "Trekrite waterproof rucksack liner", url: "", affiliate: false }
+simond-mt500-sleeping-bag: { name: "Simond MT500 5°C trekking sleeping bag", url: "", affiliate: false }
+simond-mt500-mattress: { name: "Simond MT500 inflatable trekking mattress", url: "", affiliate: false }
+quechua-pillow: { name: "Quechua inflatable camping pillow", url: "", affiliate: false }
+ecozen-flask: { name: "0.8 L Ecozen flask", url: "", affiliate: false }
+lifestraw-peak-squeeze: { name: "LifeStraw Peak Series collapsible squeeze bottle", url: "", affiliate: false }
+58-pattern-bottle: { name: "58 Pattern water bottle and cup set", url: "", affiliate: false }
+wayfayrer-meals: { name: "Wayfayrer meals", url: "", affiliate: false }
+juovi-20000: { name: "JUOVI 20000mAh portable charger", url: "", affiliate: false }
+garmin-instinct-e: { name: "Garmin Instinct E", url: "", affiliate: false }
+trekrite-explorer-compass: { name: "Trekrite Explorer compass", url: "", affiliate: false }
+os-explorer-ol12: { name: "OS Explorer OL12", url: "", affiliate: false }
+kompass-032: { name: "Kompass 032 Montafon hiking map", url: "", affiliate: false }
+rab-tecton-fleece: { name: "Rab Tecton 2.0 pull-on fleece", url: "", affiliate: false }
+rab-downpour-jacket: { name: "Rab Downpour jacket", url: "", affiliate: false }
+quechua-nh500-overtrousers: { name: "Quechua NH500 Imper waterproof overtrousers", url: "", affiliate: false }
+rab-torque-trousers: { name: "Rab Torque Mountain Pants", url: "", affiliate: false }
+scarpa-terra-gtx: { name: "Scarpa Terra GTX", url: "", affiliate: false }
+bridgedale-merino-socks: { name: "Bridgedale merino wool socks", url: "", affiliate: false }
+lifesystems-trek-first-aid: { name: "Lifesystems Trek first aid kit", url: "", affiliate: false }
+smidge: { name: "Smidge insect repellent", url: "", affiliate: false }
