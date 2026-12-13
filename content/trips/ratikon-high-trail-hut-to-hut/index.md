@@ -159,7 +159,7 @@ Late June to September, when both huts are staffed and the high paths are usuall
 
 You don't need much, as the huts provide the basic amenities: beds, blankets and food. The priority is to pack the right clothing for the changeable conditions you can expect in the Alps. This is a basic list of what I took:
 
-- **A hut sleeping bag liner.** A thin cotton or silk sleeping bag, required in both huts because the blankets are shared. The Lindauer Hütte sells them if you forget.
+- **A {{< product "naturehike-liner" "hut sleeping bag liner" >}}.** A thin cotton or silk sleeping bag, required in both huts because the blankets are shared. The Lindauer Hütte sells them if you forget.
 - **Water bottles.** Water is easy to find, with the huts and plenty of taps along the route to refill from. I recommend carrying at least two litres of water.
 - **Warm layers and waterproofs**, as the weather in the Alps can change fast. When I hiked, I experienced hot, sunny days, with rain and thunder in the evenings.
 - **Sun protection.** There's very little shade on the route. I like to hike in a {{< product "sun-hoodie" "sun hoodie" >}}, which keeps the sun off and gives UV protection.

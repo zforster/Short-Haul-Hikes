@@ -34,3 +34,4 @@ sunglasses: { name: "Sunglasses", url: "", affiliate: false, asin: "B09R8SGDK1" 
 hand-warmers: { name: "Hand warmers", url: "", affiliate: false, asin: "B0DPB9LBNZ" }
 purple-turtle-permethrin: { name: "Purple Turtle permethrin clothing spray", url: "", affiliate: false, asin: "B0DXL54FG4" }
 tickcheck-kit: { name: "TickCheck Premium Tick Remover Kit", url: "", affiliate: false, asin: "B075DKL3Z6" }
+naturehike-liner: { name: "Naturehike sleeping bag liner", url: "", affiliate: false, asin: "B0CRKNGVS9" }
