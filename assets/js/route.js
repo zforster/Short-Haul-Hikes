@@ -37,7 +37,7 @@ function drawMap(el, pts) {
   const map = L.map(el, { scrollWheelZoom: false, zoomControl: true, attributionControl: true });
   L.tileLayer("https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png", {
     maxZoom: 16,
-    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>, <a href="https://opentopomap.org">OpenTopoMap</a>',
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>, <a href="https://opentopomap.org">OpenTopoMap</a> (<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC-BY-SA</a>)',
   }).addTo(map);
   const line = pts.map((p) => p.ll);
   L.polyline(line, { color: "#fff", weight: 6, opacity: 0.9, lineJoin: "round" }).addTo(map);
