@@ -137,7 +137,7 @@ You don't need much for one night, but a few things matter more on this hike tha
 - **A cooking system.** Any small stove or cooking setup will do.
 - **Food.** I like {{< product "wayfayrer-meals" >}}, as they can be eaten hot or cold.
 - **Warm and waterproof layers.** A fleece, a waterproof jacket and a warm hat, for the cold after dark and at sunrise.
-- **Tick protection.** Permethrin spray on your clothes, and a tick check before bed.
+- **Tick protection.** {{< product "purple-turtle-permethrin" "Permethrin spray" >}} on your clothes, and a tick check before bed.
 - **Navigation.** I used a {{< product "garmin-instinct-e" >}} with the GPX from this page loaded. A phone with a mapping app works too, and carry a paper map ({{< product "os-explorer-ol12" >}}) and compass as backup.
 - **A head torch** for getting around camp at night.
 
