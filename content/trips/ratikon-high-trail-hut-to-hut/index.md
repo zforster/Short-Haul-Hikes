@@ -26,7 +26,7 @@ plan:
   sleeping: "The Alpstadt Lifestyle Hotel in Bludenz at each end. On the trail, accommodation is provided at two mountain huts: the Lindauer Hütte and the Carschinahütte, both offering dorm beds, dinner and breakfast."
   food: "Both huts serve dinner and breakfast, and will make you a packed lunch for the next day if you ask the evening before. On day 1, ask the Douglasshütte at the top of the cable car to prepare you sandwiches for lunch before you set off."
   kit: "A hut sleeping bag liner, warm and wet-weather kit, and plenty of sun protection, as the route is very exposed and I got sunburnt on the first day. You'll also need boots or trail trainers, water bottles and cash in euros."
-  maps: "The route is well signed, but load the GPX on your phone or watch and carry a paper map as a backup. The Kompass 032 Montafon, Brandnertal hiking map (1:25,000) covers the whole loop."
+  maps: "The route is well signed, but load the GPX on your phone or watch and carry a paper map as a backup. The Kompass 032 hiking map (1:25,000) covers the whole loop."
   tip: "Take lunch and snacks for day 1."
 ---
 
