@@ -30,7 +30,6 @@
       </div>
       {{ end }}
       {{ .Content }}
-      {{ partial "author.html" . }}
     </div>
 
     {{ with .Params.plan }}
@@ -65,6 +64,8 @@
       })();
     </script>
     {{ end }}
+
+    <div class="trip-author">{{ partial "author.html" . }}</div>
   </div>
 
   {{ partial "trip-nav.html" . }}
