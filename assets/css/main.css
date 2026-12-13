@@ -209,6 +209,8 @@ p { margin: 0 0 1em; }
 @media (max-width: 719px) {
   .dmap__chip, .dmap__name, .dmap__country, .dmap__how { display: none; }
   .dmap__pin { r: 13px; }
+  /* The rings sit left of centre to leave room for labels on the right; without labels, centre them and keep the outer ring on screen */
+  .dmap__all { transform-box: view-box; transform-origin: 324px 300px; transform: translate(26px, 0) scale(.93); }
 }
 
 /* Latest trips and trip cards */
