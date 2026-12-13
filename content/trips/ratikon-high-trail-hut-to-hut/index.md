@@ -164,6 +164,7 @@ You don't need much, as the huts provide the basic amenities: beds, blankets and
 - **Warm layers and waterproofs**, as the weather in the Alps can change fast. When I hiked, I experienced hot, sunny days, with rain and thunder in the evenings.
 - **Sun protection.** There's very little shade on the route. I like to hike in a sun hoodie, which keeps the sun off and gives UV protection.
 - **Boots or trail trainers** with good grip. The trail has lots of small pebbly sections where it's easy to slip. I wore boots and my friend wore trail trainers, and both were fine.
+- **Flip-flops or light hut shoes.** The huts ask you to take your hiking boots off when you go inside, so bring something light to change into.
 - **A portable battery pack.** The Carschinahütte had no power sockets in our dorm.
 - **A comfortable backpack** that transfers the weight onto your hips. I went with a 30-litre pack.
 - **Navigation.** The route is well signed, but load the GPX on your phone or a GPS watch and carry a paper map as a backup. I used the Kompass 032 Montafon, Brandnertal, Gargellen, Bielerhöhe, Silvretta hiking map (1:25,000), which covers the whole loop.
