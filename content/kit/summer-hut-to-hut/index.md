@@ -6,7 +6,7 @@ draft: true
 groups:
   - name: "Pack"
     items:
-      - name: "30-litre backpack (to confirm)"
+      - product: osprey-sportlite-30
   - name: "For the huts"
     items:
       - name: "Hut sleeping bag liner (to confirm)"
@@ -15,7 +15,8 @@ groups:
       - name: "Microfibre towel (to confirm)"
   - name: "Sun and weather"
     items:
-      - name: "Sun hoodie (to confirm)"
+      - product: sun-hoodie
+      - product: sunglasses
       - name: "Warm layer and waterproofs"
       - name: "Sun cream"
   - name: "Navigation"

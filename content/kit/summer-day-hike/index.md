@@ -6,7 +6,7 @@ draft: true
 groups:
   - name: "Pack"
     items:
-      - name: "Daypack (to confirm)"
+      - product: osprey-sportlite-30
   - name: "Clothing and footwear"
     items:
       - product: rab-downpour-jacket
@@ -16,7 +16,8 @@ groups:
       - product: scarpa-terra-gtx
       - product: bridgedale-merino-socks
       - name: "Warm hat"
-      - name: "Sun hoodie (to confirm)"
+      - product: sun-hoodie
+      - product: sunglasses
   - name: "Water and food"
     items:
       - product: ecozen-flask

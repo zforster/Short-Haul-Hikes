@@ -28,3 +28,6 @@ scarpa-terra-gtx: { name: "Scarpa Terra GTX", url: "", affiliate: false }
 bridgedale-merino-socks: { name: "Bridgedale merino wool socks", url: "", affiliate: false }
 lifesystems-trek-first-aid: { name: "Lifesystems Trek first aid kit", url: "", affiliate: false }
 smidge: { name: "Smidge insect repellent", url: "", affiliate: false }
+osprey-sportlite-30: { name: "Osprey Sportlite 30", url: "", affiliate: false, amazon_search: "Osprey Sportlite 30" }
+sun-hoodie: { name: "UPF 50+ sun hoodie", url: "", affiliate: false, asin: "B0DP4KRM4F" }
+sunglasses: { name: "Sunglasses", url: "", affiliate: false, asin: "B09R8SGDK1" }

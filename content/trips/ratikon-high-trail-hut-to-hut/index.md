@@ -162,7 +162,7 @@ You don't need much, as the huts provide the basic amenities: beds, blankets and
 - **A hut sleeping bag liner.** A thin cotton or silk sleeping bag, required in both huts because the blankets are shared. The Lindauer Hütte sells them if you forget.
 - **Water bottles.** Water is easy to find, with the huts and plenty of taps along the route to refill from. I recommend carrying at least two litres of water.
 - **Warm layers and waterproofs**, as the weather in the Alps can change fast. When I hiked, I experienced hot, sunny days, with rain and thunder in the evenings.
-- **Sun protection.** There's very little shade on the route. I like to hike in a sun hoodie, which keeps the sun off and gives UV protection.
+- **Sun protection.** There's very little shade on the route. I like to hike in a {{< product "sun-hoodie" "sun hoodie" >}}, which keeps the sun off and gives UV protection.
 - **Boots or trail trainers** with good grip. The trail has lots of small pebbly sections where it's easy to slip. I wore boots and my friend wore trail trainers, and both were fine.
 - **Flip-flops or light hut shoes.** The huts ask you to take your hiking boots off when you go inside, so bring something light to change into.
 - **A portable battery pack.** The Carschinahütte had no power sockets in our dorm, but I did see some charging points in the main kitchen area.
