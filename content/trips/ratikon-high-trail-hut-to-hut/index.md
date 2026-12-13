@@ -157,8 +157,6 @@ Late June to September, when both huts are staffed and the high paths are usuall
 
 ## What to pack for the Rätikon High Trail
 
-{{< disclosure >}}
-
 You don't need much, as the huts provide the basic amenities: beds, blankets and food. The priority is to pack the right clothing for the changeable conditions you can expect in the Alps. This is a basic list of what I took:
 
 - **A hut sleeping bag liner.** A thin cotton or silk sleeping bag, required in both huts because the blankets are shared. The Lindauer Hütte sells them if you forget.

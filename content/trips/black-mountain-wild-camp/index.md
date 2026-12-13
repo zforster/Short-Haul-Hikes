@@ -129,8 +129,6 @@ Outside summer, the ridge is cold and can hold snow and ice, so it's a harder tr
 
 ## What to pack for a wild camp
 
-{{< disclosure >}}
-
 You don't need much for one night, but a few things matter more on this hike than usual:
 
 - **Water.** There's no source on the hill, so carry everything for the climb, dinner and breakfast, and extra in hot weather. I took an 0.8 L Ecozen flask and a 58 Pattern bottle.
