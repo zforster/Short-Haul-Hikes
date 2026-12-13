@@ -395,6 +395,8 @@ p { margin: 0 0 1em; }
   .trip-author { grid-column: 1; }
 }
 .trip-author { max-width: var(--measure); }
+.trip-author .author { margin-top: 0; }
+.trip-body:has(.trip-author) { padding-bottom: clamp(1.5rem, 3vw, 2.5rem); }
 
 /* Long-form text */
 .prose { max-width: var(--measure); }
