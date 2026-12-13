@@ -390,7 +390,6 @@ p { margin: 0 0 1em; }
 }
 @media (min-width: 1000px) {
   .trip-body { grid-template-columns: minmax(0, var(--measure)) minmax(16rem, 1fr); align-items: start; }
-  .plan { position: sticky; top: 1.5rem; max-height: calc(100vh - 3rem); overflow-y: auto; overscroll-behavior: contain; }
 }
 
 /* Long-form text */
