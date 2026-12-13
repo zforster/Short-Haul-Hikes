@@ -2,6 +2,7 @@
 # Guides and kit lists use {{< product "key" >}}, so a link or retailer changes here only.
 # url: leave empty until there's a link (the name then shows as plain text).
 # affiliate: true once the url is an affiliate link (adds rel="sponsored").
+# asin: the Amazon UK product ID. Once params.amazonTag is set in hugo.toml, the name links to Amazon with the tag.
 
 naturehike-cloud-up-pro: { name: "Naturehike Cloud Up Pro", url: "", affiliate: false }
 osprey-kestrel-48: { name: "Osprey Kestrel 48", url: "", affiliate: false }
@@ -16,7 +17,7 @@ wayfayrer-meals: { name: "Wayfayrer meals", url: "", affiliate: false }
 juovi-20000: { name: "JUOVI 20000mAh portable charger", url: "", affiliate: false }
 garmin-instinct-e: { name: "Garmin Instinct E", url: "", affiliate: false }
 trekrite-explorer-compass: { name: "Trekrite Explorer compass", url: "", affiliate: false }
-os-explorer-ol12: { name: "OS Explorer OL12", url: "", affiliate: false }
+os-explorer-ol12: { name: "OS Explorer OL12", url: "", affiliate: false, asin: "031924251X" }
 kompass-032: { name: "Kompass 032 Montafon hiking map", url: "", affiliate: false }
 rab-tecton-fleece: { name: "Rab Tecton 2.0 pull-on fleece", url: "", affiliate: false }
 rab-downpour-jacket: { name: "Rab Downpour jacket", url: "", affiliate: false }

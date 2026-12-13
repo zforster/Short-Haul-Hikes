@@ -1,8 +1,16 @@
-{{- /* Names a product from data/products.yaml, linked when it has a url. Usage: {{< product "key" >}} or {{< product "key" "custom text" >}} */ -}}
+{{- /* Names a product from data/products.yaml, linked when it has a link.
+       Usage: {{< product "key" >}} or {{< product "key" "custom text" >}}
+       Link order: an Amazon ASIN (needs params.amazonTag in hugo.toml), else url. */ -}}
 {{- $key := .Get 0 -}}
 {{- with index hugo.Data.products $key -}}
   {{- $text := $.Get 1 | default .name -}}
-  {{- if .url -}}<a href="{{ .url }}" rel="{{ if .affiliate }}sponsored {{ end }}noopener">{{ $text }}</a>{{- else -}}{{ $text }}{{- end -}}
+  {{- $href := "" -}}{{- $sponsored := false -}}
+  {{- if and .asin site.Params.amazonTag -}}
+    {{- $href = printf "https://www.amazon.co.uk/dp/%s?tag=%s" .asin site.Params.amazonTag -}}{{- $sponsored = true -}}
+  {{- else if .url -}}
+    {{- $href = .url -}}{{- $sponsored = .affiliate -}}
+  {{- end -}}
+  {{- if $href -}}<a href="{{ $href }}" rel="{{ if $sponsored }}sponsored {{ end }}noopener">{{ $text }}</a>{{- else -}}{{ $text }}{{- end -}}
 {{- else -}}
   {{- errorf "product %q is not in data/products.yaml (%s)" $key $.Position -}}
 {{- end -}}
