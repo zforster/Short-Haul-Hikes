@@ -30,7 +30,7 @@ plan:
   tip: "Take lunch and snacks for day 1."
 ---
 
-The Rätikon (sometimes spelled Raetikon) is a range of limestone mountains straddling the border between Austria and Switzerland, with the Austrian valleys of Vorarlberg on one side and Switzerland's Prättigau valley on the other. Over the course of three days, this hike takes you across the border from Austria into Switzerland and back again, through a dramatic and varied landscape of lakes, imposing limestone peaks and open alpine pastures. Along the way you stay in mountain huts on both sides of the border, which offer food and accommodation.
+The Rätikon is a range of limestone mountains straddling the border between Austria and Switzerland, with the Austrian valleys of Vorarlberg on one side and Switzerland's Prättigau valley on the other. Over the course of three days, this hike takes you across the border from Austria into Switzerland and back again, through a dramatic and varied landscape of lakes, imposing limestone peaks and open alpine pastures. Along the way you stay in mountain huts on both sides of the border, which offer food and accommodation.
 
 The loop starts and finishes at Lake Lünersee, a turquoise lake above the village of Brand that you reach by cable car. Once you've arrived at Lake Lünersee, no further transport is needed on the route: the whole trail can be completed on foot along clear, well-marked paths. If you've never done an Alpine hut-to-hut trip, this is a great option. You'll want to be comfortable hiking for six to eight hours a day, with some steep uphill and downhill sections, but you don't need any climbing experience.
 
