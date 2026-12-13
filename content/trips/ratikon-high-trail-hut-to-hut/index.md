@@ -85,6 +85,8 @@ The Schafgafall (2,414 m) is a rocky, twin-topped peak above Lake Lünersee, and
 
 {{< photo src="schafgafall_lake.jpg" alt="Kneeling on a rocky top on the Schafgafall, with the Rätikon behind" caption="The top of the Schafgafall (2,414 m), looking out over the Rätikon." wide="true" >}}
 
+{{< photo src="schafgafall_cross.jpg" alt="The summit cross on the Schafgafall" caption="The summit cross on the Schafgafall." >}}
+
 #### On to the Lindauer Hütte
 
 Once you're back down, follow the path around the lake past the Alpe Lünersee, a small alpine dairy farm that sells snacks and drinks in summer. The trail then leaves the water behind and heads up into open, rocky ground towards the Swiss border, with limestone peaks on every side. At the Schweizertor ("Swiss gate"), a natural gap in the cliffs, you can look straight through into Switzerland. From there it's one more stretch uphill, then a long, steady descent into the green Gauertal valley and the Lindauer Hütte.
