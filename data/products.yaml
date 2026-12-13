@@ -19,7 +19,7 @@ juovi-20000: { name: "JUOVI 65W 20000mAh power bank", url: "", affiliate: false,
 garmin-instinct-e: { name: "Garmin Instinct E", url: "", affiliate: false, asin: "B0DSC2YZCR" }   # 40mm
 trekrite-explorer-compass: { name: "Trekrite Explorer compass", url: "", affiliate: false }
 os-explorer-ol12: { name: "OS Explorer OL12", url: "", affiliate: false, asin: "031924251X" }
-kompass-032: { name: "Kompass 032 Montafon hiking map", url: "", affiliate: false, amazon_search: "Kompass 032 Montafon Brandnertal" }
+kompass-032: { name: "Kompass 032 Montafon hiking map", url: "", affiliate: false, asin: "3991543168" }
 rab-tecton-fleece: { name: "Rab Tecton 2.0 pull-on fleece", url: "", affiliate: false }
 rab-downpour-jacket: { name: "Rab Downpour jacket", url: "", affiliate: false }
 quechua-nh500-overtrousers: { name: "Quechua NH500 Imper waterproof overtrousers", url: "", affiliate: false }
