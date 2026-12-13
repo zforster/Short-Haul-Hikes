@@ -28,10 +28,6 @@ titleCaseStyle = "none"
     pageRef = "/trips"
     weight = 10
   [[menus.main]]
-    name = "Kit"
-    pageRef = "/kit"
-    weight = 20
-  [[menus.main]]
     name = "Countries"
     pageRef = "/countries"
     weight = 30
