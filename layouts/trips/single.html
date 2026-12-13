@@ -51,6 +51,19 @@
       <a class="button plan__gpx" href="{{ .RelPermalink }}" download>Download the GPX</a>
       {{ end }}{{ end }}
     </aside>
+    <script>
+      (function () {
+        var plan = document.querySelector(".plan");
+        if (!plan) return;
+        function place() {
+          var gap = 24, top = Math.min(gap, window.innerHeight - plan.offsetHeight - gap);
+          plan.style.setProperty("--plan-top", top + "px");
+        }
+        place();
+        window.addEventListener("resize", place);
+        window.addEventListener("load", place);
+      })();
+    </script>
     {{ end }}
   </div>
 

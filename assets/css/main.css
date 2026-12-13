@@ -390,6 +390,8 @@ p { margin: 0 0 1em; }
 }
 @media (min-width: 1000px) {
   .trip-body { grid-template-columns: minmax(0, var(--measure)) minmax(16rem, 1fr); align-items: start; }
+  /* Sticks while you scroll. If it is taller than the screen, --plan-top goes negative, so it scrolls with the page until its bottom is in view, then sticks. */
+  .plan { position: sticky; top: var(--plan-top, 1.5rem); }
 }
 
 /* Long-form text */
