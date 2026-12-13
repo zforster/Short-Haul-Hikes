@@ -1,7 +1,7 @@
 ---
 title: "Fan Brycheiniog: a one-night wild camp and hike in the Brecon Beacons"
 linkTitle: "Wild camping on Fan Brycheiniog in the Brecon Beacons"
-description: "A one-night wild camp in the Brecon Beacons: a steep hike from Llyn y Fan Fach to Fan Brycheiniog, a ridgeline pitch and a big sunrise."
+description: "A one-night wild camp in the Brecon Beacons: a steep hike from Llyn y Fan Fach to Fan Brycheiniog, a ridgeline pitch and a dramatic sunrise."
 card_summary: "Hike up to a ridgeline wild camp in the Brecon Beacons and wake to a dramatic sunrise."   # one line shown on trip cards
 date: 2026-05-25       # hiked May 2026 (exact day not confirmed)
 draft: false
