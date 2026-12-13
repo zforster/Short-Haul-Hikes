@@ -1,6 +1,6 @@
 ---
-title: "Rätikon High Trail: a three-day hut-to-hut hike from Lake Lünersee"
-linkTitle: "Rätikon High Trail: a three-day hut-to-hut hike"
+title: "Rätikon High Trail: a three day hut to hut hike from Lake Lünersee"
+linkTitle: "Rätikon High Trail: a three day hut to hut hike"
 description: "Looking for your first alpine hut-to-hut hike? This three-day loop from Lake Lünersee crosses Austria and Switzerland, with nights in two mountain huts."
 card_summary: "A three-day hike looping from the turquoise Lünersee lake, sleeping in mountain huts along the way."   # one line shown on trip cards
 date: 2026-06-28       # trail started 28 June 2026 (trip 27 June to 1 July)
