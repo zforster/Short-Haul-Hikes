@@ -173,7 +173,7 @@ You don't need much, as the huts provide the basic amenities: beds, blankets and
 
 ### Is the Rätikon High Trail hard?
 
-It's a moderate hike. You'll be on your feet for six to eight hours a day, with some steep sections and one short exposed stretch with a fixed rope, but you don't need any climbing experience.
+It's a moderate hike, and you'll need a good level of fitness. You'll be on your feet for six to eight hours a day, with some steep sections and one short exposed stretch with a fixed rope, but you don't need any climbing experience.
 
 ### Do you need to book the huts?
 
