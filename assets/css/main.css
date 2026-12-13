@@ -230,6 +230,18 @@ p { margin: 0 0 1em; }
 .lengths { padding-block: 2rem clamp(3rem, 7vw, 5rem); display: grid; gap: 1rem; }
 .page-body .cards { margin-top: .5rem; }
 
+/* Line up each part of the cards in a row (photo, place, title, summary, tags), whatever the title length */
+@supports (grid-template-rows: subgrid) {
+  .card { display: grid; grid-row: span 5; grid-template-rows: subgrid; row-gap: 0; }
+  .card__img { grid-row: 1; }
+  .card__body { grid-row: 2 / span 4; display: grid; grid-template-rows: subgrid; row-gap: .6rem; }
+  .card__where { grid-row: 1; }
+  .card__title { grid-row: 2; }
+  .card__summary { grid-row: 3; }
+  .card__facts { grid-row: 4; align-self: end; margin-top: 0; }
+}
+
+
 .chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.5rem; font-family: var(--sans); }
 .chips a {
   display: inline-flex; align-items: center; gap: 0.5rem;

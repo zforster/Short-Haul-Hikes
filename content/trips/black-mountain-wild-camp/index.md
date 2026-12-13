@@ -25,7 +25,7 @@ plan:
   sleeping: "Wild camp on the ridgeline at Twr y Fan Foel, just off the summit of Fan Brycheiniog. Not wild camping? There are campsite, pub and hotel options below."
   food: "Nothing on the hill. Carry all your water, and extra in hot weather."
   kit: "A tent, all your water, a cooking system, hand warmers for the night, and permethrin for ticks."
-  maps: "[Komoot route](https://www.komoot.com/tour/3018561689?share_token=aHBE3WcFTrW7fdbqiL1prLSBxflpNiKaN723bVjHYea6ZnpLWb), OS Maps or OS Explorer OL12."
+  maps: "Load the GPX from this page onto your phone or watch, and carry the OS Explorer OL12 map and a compass as a backup."
   cost: "Parking is free. Fuel is the main cost."
   tip: "Allow more time, so you're not rushing to beat the sunset."
 ---
@@ -137,7 +137,7 @@ You don't need much for one night, but a few things matter more on this hike tha
 - **Food.** I like Wayfayrer meals, as they can be eaten hot or cold.
 - **Warm and waterproof layers.** A fleece, a waterproof jacket and a warm hat, for the cold after dark and at sunrise.
 - **Tick protection.** Permethrin spray on your clothes, and a tick check before bed.
-- **Navigation.** I use a Garmin Instinct E with the route loaded. A phone with OS Maps, AllTrails or Komoot works too, and carry a paper map (OS Explorer OL12) and compass as backup.
+- **Navigation.** I use a Garmin Instinct E with the GPX from this page loaded. A phone with a mapping app works too, and carry a paper map (OS Explorer OL12) and compass as backup.
 - **A head torch** for getting around camp at night.
 
 {{< photo src="pitching.jpg" alt="Pitching a tent at Twr y Fan Foel" caption="The Naturehike Cloud Up Pro going up at Twr y Fan Foel." >}}
