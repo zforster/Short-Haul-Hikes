@@ -193,7 +193,7 @@ You don't need much, as the huts provide the basic amenities: beds, blankets and
 
 ### Is the Rätikon High Trail hard?
 
-It's a challenging hike, and you'll need a high level of fitness. You'll be on your feet hiking for six to eight hours a day, encountering steep sections of trail and one short exposed stretch with a fixed rope, but you don't need any climbing experience. My {{< product "garmin-instinct-e" "hiking watch" >}} estimated I burned about 7,400 calories in total over the three days: around 2,700 on day 1, 2,850 on day 2 and 1,850 on day 3. Ensure you eat well at the huts to keep your energy levels up.
+It's a challenging hike, and you'll need a high level of fitness. You'll be on your feet hiking for six to eight hours a day, encountering steep sections of trail and one short exposed stretch with a fixed rope, but you don't need any climbing experience. My {{< product "garmin-instinct-e" "hiking watch" >}} estimated I burned about 7,400 calories in total over the three days: around 2,700 on day 1, 2,850 on day 2 and 1,850 on day 3. Ensure you eat well at the huts and on the trail to keep your energy levels up.
 
 ### Do you need to book the huts?
 
