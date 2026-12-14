@@ -43,8 +43,6 @@ That makes it an ideal location for a one-night wild camp. You can drive from Lo
 - **Ticks are common.** Stay out of long grass where you can, treat your clothes with permethrin, and check yourself before you sleep.
 {{< /before >}}
 
-{{< photo src="fan_foel.jpg" alt="Fan Foel at sunrise" caption="Fan Foel (781m) at sunrise, a subsidiary peak of Fan Brycheiniog." wide="true" >}}
-
 ## How long do you need?
 
 One night. Take the Friday or the Monday off and you'll have the rest of the weekend free. A typical summer timing:
@@ -63,7 +61,7 @@ Aim to start at least three hours before sunset. The hike is much tougher if you
 
 Park at **Llyn y Fan Fach car park (SA19 9UN)**. It's a small, free gravel car park, and overnight parking is allowed. From London it's about five hours' drive.
 
-The last few miles are narrow single-track lanes with limited visibility and only just enough room for one car. Take it slowly. There should be enough space to park. Even on a bank holiday weekend in a heatwave, there was plenty of room when I went.
+The last few miles are narrow single-track lanes with limited visibility and only just enough room for one car, so take it slowly. After the unnerving drive through the lanes, I felt I'd already completed the first challenge of the adventure. There should be enough space to park. Even on a bank holiday weekend in a heatwave, there was plenty of room when I went.
 
 ## The route up from Llyn y Fan Fach
 
@@ -77,9 +75,9 @@ The last few miles are narrow single-track lanes with limited visibility and onl
 
 **2. Leave the track for the grass path.** A short distance past the reservoir, a fainter grass path branches off the gravel track towards Fan Foel and Picws Du, the second and third highest peaks on the Black Mountain. This turn is easy to miss. Carry straight on and you'll be heading for the lake, Llyn y Fan Fach.
 
-**3. Up to the ridgeline (0.2 miles, about 160 ft).** The grass path leads to a narrow, steep path that winds sharply up between Picws Du and Fan Foel, topping out at about 2,160 ft (660m). It's short but steep. I found this section tough going, as I'd started late and was rushing against the sunset.
+**3. Up to the ridgeline (0.2 miles, about 160 ft).** The grass path leads to a narrow, steep path that winds sharply up between Picws Du and Fan Foel, topping out at about 2,160 ft (660m). It's short but steep. I found this section tough going, as I'd started late and was rushing against the sunset. Mid-way up, I stopped for a short water break and took a moment to admire the view of the valley below and of Fan Foel directly opposite.
 
-**4. Along to the summit (0.5 miles, about 400 ft).** At the top of the ridge, Fan Brycheiniog is half a mile east, up one more steep incline before the ground levels off. The summit is marked by a white trig point and a small stone shelter.
+**4. Along to the summit (0.5 miles, about 400 ft).** At the top of the ridge, Fan Brycheiniog is half a mile east, up one more steep incline before the ground levels off. The summit is marked by a white trig point emblazoned with the Welsh dragon, and a small stone shelter.
 
 {{< photo src="trig_point.jpg" alt="The trig point on Fan Brycheiniog" caption="The trig point on Fan Brycheiniog (802m), with the stone shelter to the right." >}}
 
@@ -89,19 +87,33 @@ It's harder than it looks. 2.5 miles sounds short, but the 10 to 15 degree incli
 
 ## Where to wild camp on Fan Brycheiniog
 
-A great spot is **Twr y Fan Foel**, just left of the summit, on the ridgeline overlooking Glasfynydd Forest. After the bare moorland, the trees below make a welcome contrast.
+I pitched at **Twr y Fan Foel**, just left of the summit, on the ridgeline overlooking Glasfynydd Forest. After the bare moorland, the trees below make a welcome contrast.
 
 {{< photo src="view.jpg" alt="A tent pitched high on the ridgeline overlooking Glasfynydd Forest" caption="The pitch at Twr y Fan Foel, overlooking Glasfynydd Forest." wide="true" >}}
 
-The ridge is exposed, so peg everything out properly. On a windy night, expect the tent to rattle and not much sleep.
-
 Another option is the far side of Fan Foel, looking out towards Picws Du and Llyn y Fan Fach. I didn't camp there, but it would make a more dramatic pitch, though it's closer to the main trail.
 
-{{< photo src="sunrise3.jpg" alt="Sunrise with fog in the valley" caption="Sunrise at Fan Foel, with overnight fog still clinging to the valley." wide="true" >}}
+The ridge is exposed, so peg everything out properly. On a windy night, expect the tent to rattle and not much sleep.
+
+{{< photo src="drone_008.jpg" alt="A tiny tent on the ridge next to an eroded red edge" caption="Pitched on the ridge for the night, with the moorland stretching away behind." >}}
+
+{{< photo src="drone_099.jpg" alt="A ridge in shadow with a layer of cloud filling the valleys beyond" caption="A layer of cloud filling the valleys at sunrise." wide="true" >}}
+
+{{< photo src="drone_070.jpg" alt="Sunlit cliffs with a wide valley beyond" caption="The cliff below the camp." >}}
+
+{{< photo src="drone_144.jpg" alt="A tent on a narrow ridge with a path running alongside" caption="The tent on the narrow ridge, with the path running alongside." >}}
 
 ## The route down
 
 There are two ways back. Both start by following the ridgeline round to the summit of Fan Foel (781m), for the best view of the trip, looking down on Picws Du and Llyn y Fan Fach.
+
+{{< photo src="pack_on_far.jpg" alt="A lone hiker with a backpack far off across open moorland" caption="Pack on and setting off across the open moorland." >}}
+
+{{< photo src="ridge_pool.jpg" alt="A small pool on the ridge with two sheep beside it and the escarpment behind" caption="A small pool on the ridge, where a pair of sheep had stopped for a drink." >}}
+
+{{< photo src="ridge_path.jpg" alt="A hiker walking towards the camera on a stony path, with cloud in the valleys behind" caption="Heading back along the stony ridge path, with cloud still lying in the valleys." >}}
+
+{{< photo src="fan_foel.jpg" alt="Fan Foel at sunrise" caption="Fan Foel (781m) at sunrise, a subsidiary peak of Fan Brycheiniog." wide="true" >}}
 
 **Quickest: back the way you came.** Retrace your steps down the steep path between the two peaks, across the grass and back onto the gravel track to the car park. This is the way I came down. My full route, with the walk on to the camp and round over Fan Foel in the morning, came to 8.7 km.
 
@@ -164,10 +176,16 @@ No. Beyond the reservoir near the start, there's nowhere reliable to fill up, so
 
 ## My reflection
 
-This was my first solo wild camp, on a bank holiday weekend in the middle of a heatwave. Traffic out of London made the drive longer than I expected, and I didn't arrive at the car park until after 6pm, which left me racing against the sunset to reach my pitch in time. I missed the turn after the reservoir until my watch buzzed at me, then rushed the rest of the way up. The combination of the heat, a relatively heavy wild camping pack and no time for breaks made this short hike much tougher than it needed to be. Once I'd set up my pitch, I was ready to heat up my Wayfayrer meal, but discovered that in my rush to leave I'd left both lighters for my stove back in London. Luckily, Wayfayrer meals can be eaten cold, so I settled for cold chilli and a cold cup of black tea, which was surprisingly refreshing after the climb.
+As a software engineer, most of my week is spent indoors, focusing on multiple screens for long hours each day. Recently, as a form of respite from this I started challenging myself to go on small adventures in the outdoors. I'd spent a lot of time watching wild camping mini-documentaries on YouTube and living vicariously through the content of others. After developing my wild-camping confidence via my first wild camp on Dartmoor with my brother the prior month, I was determined to use an upcoming bank holiday weekend for my very first solo wild camp. Truth be told, the prospect of spending a night alone on a peak for the first time was daunting. Still, it was an experience I was determined to have.
 
-The wind rattled the tent all night and I got two and a half hours of sleep, but waking up to the sunrise made up for it. While packing away, I found a couple of squashed ticks under the ground sheet, and even one crawling on my camera. My pitch wasn't in long grass, so it was a reminder to take precautions against ticks wherever you camp. I was moving by 7am and arrived back at the car with time to spare for the rest of the weekend.
+After six long hours in the car and an unnerving drive through the country lanes, I didn't reach the car park until after 6pm, with the sun already low in the sky. Having not yet mastered the art of navigation with my new {{< product "garmin-instinct-e" "Garmin hiking watch" >}}, I missed the turn after the reservoir and carried on along the gravel track, blissfully unaware I was heading in the wrong direction towards Llyn y Fan Fach, until a vibration on my wrist told me I was off course. Hiking in the middle of a heatwave, carrying extra water and gaining elevation at a quick pace without breaks to beat the dwindling light, I found the going surprisingly difficult. At the top, with a couple of other wild campers already nearby, I hurried to find a spot and get the tent up.
 
-If you've been putting off going solo, this is a very good place to start.
+Planning to enjoy some hot food and a cup of tea while taking in the views, I unpacked my stove only to discover that I'd left my lighters in London. Luckily for me, and unluckily for my taste buds, Wayfayrer chilli and rice can be eaten cold, so I settled for that and washed it down with a cold cup of black tea (milk also forgotten), which was surprisingly refreshing after the steep walk in the heat. Only then, with the tent pitched and nothing left to rush for, could I finally relax, just gazing off the edge of the cliff as the sun went down.
+
+As the sun set, the wind picked up considerably, and with no shelter on the ridgeline it rattled the sides of my tent all night. One of my favourite parts of camping is waking up naturally as the sunlight fills the inside of the tent. Despite my Garmin informing me I'd had just two and a half hours of sleep, I felt alert and awake; it always surprises me how refreshed I feel when I'm allowed to wake up gradually with the sun. I sent the drone up to capture the sunrise over the peaks, packed everything away, then put down my foam sit pad and looked out over the valley over a cold breakfast of chocolate oats and nuts. Rather disgustingly, while packing away my ground sheet I found a couple of squashed ticks underneath, and even one crawling on my camera, a reminder that you need to take precautions wherever you camp. By 7am I was on my way back down to the car.
+
+{{< photo src="breakfast.jpg" alt="Sitting on a sit mat eating breakfast on the ridge, with the valley below" caption="Having my self-prepared breakfast of oats and nuts on the ridge." >}}
+
+I've been on a few camping trips, but I'd never had the confidence to go alone. At some stage you just have to bite the bullet and try it for yourself, and I'm really glad I did. Even though it was only for a single night, it pushed me outside of my comfort zone and gave me a sense of accomplishment: I could do it on my own, and it wasn't that scary. And for a brief time at least, with nothing but the rucksack on my back, I was fully disconnected from the complexities of modern life. If you've been putting off going solo, this is a very good place to start.
 
 {{< photo src="tent.jpg" alt="Standing next to the tent after the first solo wild camp" caption="First solo wild camp done." >}}
