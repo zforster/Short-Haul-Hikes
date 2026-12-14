@@ -95,7 +95,7 @@ Once you're back down, follow the path around the lake past the Alpe Lünersee, 
 
 {{< photo src="gauertal_descent.jpg" alt="Hiking down past old snow towards the Lindauer Hütte" caption="The long descent into the Gauertal valley, towards the Lindauer Hütte." >}}
 
-{{< photo src="drone_day1_wall2.jpg" alt="Two hikers on a rocky knoll below a huge limestone wall streaked with snow" caption="The two of us below the cliffs on day 1." wide="true" >}}
+{{< photo src="drone_day1_wall2.jpg" alt="Two hikers on a rocky knoll below a huge limestone wall streaked with snow" caption="The two of us taking in the view on day 1, with patches of snow still lying below the cliffs." wide="true" >}}
 
 ### Day 2: Over the Bilkengrat to the Carschinahütte
 
@@ -137,9 +137,7 @@ The scenery on this day was my favourite of the trip. The path, the Prättigauer
 
 {{< photo src="drone_towers_6.jpg" alt="Jagged grey limestone towers with green ridges and mountains behind" caption="Looking past the rock to a pointed green peak." >}}
 
-{{< photo src="cavelljoch.jpg" alt="Looking down at the Lünersee near the Cavelljoch" caption="Lake Lünersee from the ridge on the Austrian border, nearly back where we started." wide="true" >}}
-
-{{< photo src="drone_lunersee.jpg" alt="The turquoise Lünersee from above, surrounded by green slopes and grey peaks" caption="Lake Lünersee from the ridge at the end of day 3." wide="true" >}}
+{{< photo src="drone_lunersee.jpg" alt="The turquoise Lünersee from above, surrounded by green slopes and grey peaks" caption="Lake Lünersee from the ridge on the Austrian border, nearly back where we started." wide="true" >}}
 
 ## The huts
 
@@ -181,7 +179,7 @@ You don't need much, as the huts provide the basic amenities: beds, blankets and
 
 ### Is the Rätikon High Trail hard?
 
-It's a moderate hike, and you'll need a good level of fitness. You'll be on your feet for six to eight hours a day, with some steep sections and one short exposed stretch with a fixed rope, but you don't need any climbing experience.
+It's a challenging hike, and you'll need a high level of fitness. You'll be on your feet for six to eight hours a day, with some steep sections and one short exposed stretch with a fixed rope, but you don't need any climbing experience.
 
 ### Do you need to book the huts?
 
