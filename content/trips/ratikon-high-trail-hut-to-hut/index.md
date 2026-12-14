@@ -51,7 +51,7 @@ You could skip the last night and head straight to the airport after the final d
 <li><strong>Arrive:</strong> fly to Zurich and take the direct train to Bludenz, a small town at the foot of the mountains. Spend the night there.</li>
 <li><strong>Hike day 1:</strong> take the 580 bus, followed by the cable car up to Lake Lünersee. If you're up for it, hike to the top of the Schafgafall first for a view over the whole lake, then hike around the lake and over the mountains to the Lindauer Hütte, beneath towering limestone peaks.</li>
 <li><strong>Hike day 2:</strong> hike through pine forest onto the Bilkengrat, a narrow rocky ridge, then cross into Switzerland past a small mountain lake to the Carschinahütte.</li>
-<li><strong>Hike day 3:</strong> follow a path along the foot of sheer limestone walls on the Swiss side, cross back into Austria with Lake Lünersee below you, and take the cable car and bus back to Bludenz for the night.</li>
+<li><strong>Hike day 3:</strong> follow a path along the foot of sheer cliffs on the Swiss side, cross back into Austria with Lake Lünersee below you, and take the cable car and bus back to Bludenz for the night.</li>
 <li><strong>Return home:</strong> take the train back to Zurich and fly home.</li>
 </ul>
 
@@ -85,17 +85,17 @@ The Schafgafall (2,414 m) is a rocky, twin-topped peak above Lake Lünersee, and
 
 {{< photo src="schafgafall_lake.jpg" alt="Kneeling on a rocky top on the Schafgafall, with the Rätikon behind" caption="The top of the Schafgafall (2,414 m), looking out over the Rätikon." wide="true" >}}
 
-{{< photo src="schafgafall_cross.jpg" alt="The summit cross on the Schafgafall" caption="The summit cross on the Schafgafall." >}}
+{{< photo src="schafgafall_cross.jpg" alt="The summit cross on the Schafgafall" caption="The summit cross on the Schafgafall (2,414 m)." >}}
 
 #### On to the Lindauer Hütte
 
 Once you're back down, follow the path around the lake past the Alpe Lünersee, a small alpine dairy farm that sells snacks and drinks in summer. The trail then leaves the water behind and heads up into open, rocky ground towards the Swiss border, with limestone peaks on every side. At the Schweizertor ("Swiss gate"), a natural gap in the cliffs, you can look straight through into Switzerland. From there it's one more stretch uphill, then a long, steady descent into the green Gauertal valley and the Lindauer Hütte.
 
-{{< photo src="schweizertor.jpg" alt="Limestone walls either side of the trail on day 1" caption="Limestone walls on the way to the Lindauer Hütte." >}}
+{{< photo src="schweizertor.jpg" alt="Limestone walls either side of the trail on day 1" caption="Rocky ground near the Swiss border, on the way to the Lindauer Hütte." >}}
 
-{{< photo src="gauertal_descent.jpg" alt="Hiking down past old snow towards the Lindauer Hütte" caption="The long descent to the Lindauer Hütte, with old snow still in the gullies." >}}
+{{< photo src="gauertal_descent.jpg" alt="Hiking down past old snow towards the Lindauer Hütte" caption="The long descent into the Gauertal valley, towards the Lindauer Hütte." >}}
 
-{{< photo src="drone_wall.jpg" alt="Two hikers standing on a rocky knoll below a huge limestone wall, with patches of snow and green valleys beyond" wide="true" >}}
+{{< photo src="drone_day1_wall2.jpg" alt="Two hikers on a rocky knoll below a huge limestone wall streaked with snow" caption="The two of us below the cliffs on day 1." wide="true" >}}
 
 ### Day 2: Over the Bilkengrat to the Carschinahütte
 
@@ -119,6 +119,8 @@ On the other side, drop down to the Tilisunahütte, another mountain hut, by the
 
 {{< photo src="sulzfluh_wall.jpg" alt="A hiker on a rocky path through alpine meadow below a huge grey limestone wall" caption="Below the Sulzfluh's limestone walls on the Swiss side." >}}
 
+{{< photo src="drone_day2_cave.jpg" alt="A large cave mouth in a grey limestone wall, with paths winding up to it" caption="A cave in the Sulzfluh on day 2." >}}
+
 {{< photo src="carschina_below.jpg" alt="The Carschinahütte on a rocky knoll above boulder-strewn meadow, under a blue sky" caption="The last climb up to the Carschinahütte, perched on its rocky knoll." >}}
 
 ### Day 3: The Prättigauer Höhenweg back to Lake Lünersee
@@ -131,7 +133,13 @@ The scenery on this day was my favourite of the trip. The path, the Prättigauer
 
 {{< photo src="drei_turme.jpg" alt="The limestone peaks of the Rätikon from the Swiss side" caption="The Rätikon's limestone peaks from the Swiss side." >}}
 
+{{< photo src="drone_towers_1.jpg" alt="Jagged grey limestone towers with green ridges and mountains behind" caption="Rock towers on the ridge above the Lünersee, near the end of day 3." >}}
+
+{{< photo src="drone_towers_6.jpg" alt="Jagged grey limestone towers with green ridges and mountains behind" caption="Looking past the rock to a pointed green peak." >}}
+
 {{< photo src="cavelljoch.jpg" alt="Looking down at the Lünersee near the Cavelljoch" caption="Lake Lünersee from the ridge on the Austrian border, nearly back where we started." wide="true" >}}
+
+{{< photo src="drone_lunersee.jpg" alt="The turquoise Lünersee from above, surrounded by green slopes and grey peaks" caption="Lake Lünersee from the ridge at the end of day 3." wide="true" >}}
 
 ## The huts
 
