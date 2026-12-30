@@ -1,8 +1,8 @@
 ---
-title: "Fan Brycheiniog: a one-night wild camp and hike in the Brecon Beacons"
-linkTitle: "Wild camping on Fan Brycheiniog in the Brecon Beacons"
+title: "Fan Brycheiniog: a one night wild camp and hike in the Brecon Beacons"
+linkTitle: "Hiking and wild camping on Fan Brycheiniog in the Brecon Beacons"
 card_title: "Wild camping on Fan Brycheiniog"   # shorter title for trip cards (keep under ~30 characters)
-description: "A one-night wild camp in the Brecon Beacons: a steep hike from Llyn y Fan Fach to Fan Brycheiniog, a ridgeline pitch and a dramatic sunrise."
+description: "A one night wild camp in the Brecon Beacons: a steep hike from the Llyn y Fan Fach car park to Fan Brycheiniog, a ridgeline pitch and a dramatic sunrise."
 card_summary: "Hike up to a ridgeline wild camp in the Brecon Beacons and wake to a dramatic sunrise."   # one line shown on trip cards
 date: 2026-05-23       # hiked 23 May 2026
 draft: false
@@ -22,7 +22,7 @@ lengths: ["1 night"]
 transport: ["Car"]
 plan:
   best_time: "May to September, for the best chance of good weather, long evenings and milder nights."
-  getting_there: "Drive. It's about five hours from London. The last few miles are single-track lanes with limited visibility."
+  getting_there: "Drive. It's about five hours from London. The last few miles are single track lanes with limited visibility."
   sleeping: "Wild camp on the ridgeline at Twr y Fan Foel, just off the summit of Fan Brycheiniog. Not wild camping? [Campsite, pub and hotel options](#if-youd-rather-not-wild-camp) are provided."
   food: "Nothing on the hill. Carry all your water, and extra in hot weather."
   kit: "A [tent](product:naturehike-cloud-up-pro), all your water, a cooking system, warm and waterproof layers, and [hand warmers](product:hand-warmers) for the night. Spray your clothes with [permethrin](product:purple-turtle-permethrin) before you go to deter ticks."
@@ -33,13 +33,13 @@ plan:
 
 The Brecon Beacons (Bannau Brycheiniog) is one of 15 national parks in the UK, and a popular destination for hikers and wild campers. Nestled within its quieter western end sits the Black Mountain (not to be confused with the Black Mountains in the east). It's a range of escarpments and lakes carved by glaciers during the last ice age, and it sees far fewer people than the most popular peak in the area, Pen y Fan. You'll still encounter people on the hike, but it has a more remote feel. Its highest point, Fan Brycheiniog (802m), is only 2.5 miles from a free car park at Llyn y Fan Fach, which allows overnight parking.
 
-That makes it an ideal location for a one-night wild camp. You can drive from London, start hiking in the late afternoon, pitch on the ridge before sunset and be back at the car by breakfast. It's a perfect candidate for a first solo wild camp, and it's steep enough to feel like you've earned the view.
+That makes it an ideal location for a one night wild camp. You can drive from London, start hiking in the late afternoon, pitch on the ridge before sunset and be back at the car by breakfast. It's a perfect candidate for a first solo wild camp, and it's steep enough to feel like you've earned the view.
 
 {{< before >}}
 - **Wild camping isn't technically permitted in Wales without the landowner's permission.** In practice, it's widely tolerated if you pitch high, arrive late, leave early and leave no trace. Be respectful of the land and anyone else using it.
 - **Check the weather forecast.** You'll be camping on an exposed ridge near the summit, so check the forecast to reduce the risk of being caught in bad weather. Depending on the weather, pack sun protection too.
 - **Prepare properly.** Pack everything you need, including all your water. Beyond the reservoir near the start, there's nowhere reliable to fill up on the route. Bring warm layers for the cold night on the ridge, and a waterproof jacket in case the weather turns. See [What to pack](#what-to-pack-for-a-wild-camp) below.
-- **The drive to the car park ends on narrow single-track lanes.** You may need to reverse to let oncoming cars pass, so drive slowly and carefully, especially in the early evening when day hikers are leaving.
+- **The drive to the car park ends on narrow single track lanes.** You may need to reverse to let oncoming cars pass, so drive slowly and carefully, especially in the early evening when day hikers are leaving.
 - **Ticks are common.** Stay out of long grass where you can, treat your clothes with permethrin, and check yourself before you sleep.
 {{< /before >}}
 
@@ -61,7 +61,7 @@ Aim to start at least three hours before sunset. The hike is much tougher if you
 
 Park at **Llyn y Fan Fach car park (SA19 9UN)**. It's a small, free gravel car park, and overnight parking is allowed. From London it's about five hours' drive.
 
-The last few miles are narrow single-track lanes with limited visibility and only just enough room for one car, so take it slowly. After the unnerving drive through the lanes, I felt I'd already completed the first challenge of the adventure. There should be enough space to park. Even on a bank holiday weekend in a heatwave, there was plenty of room when I went.
+The last few miles are narrow single track lanes with limited visibility and only just enough room for one car, so take it slowly. After the unnerving drive through the lanes, I felt I'd already completed the first challenge of the adventure. There should be enough space to park. Even on a bank holiday weekend in a heatwave, there was plenty of room when I went.
 
 ## The route up from Llyn y Fan Fach
 
@@ -75,7 +75,7 @@ The last few miles are narrow single-track lanes with limited visibility and onl
 
 **2. Leave the track for the grass path.** A short distance past the reservoir, a fainter grass path branches off the gravel track towards Fan Foel and Picws Du, the second and third highest peaks on the Black Mountain. This turn is easy to miss. Carry straight on and you'll be heading for the lake, Llyn y Fan Fach.
 
-**3. Up to the ridgeline (0.2 miles, about 160 ft).** The grass path leads to a narrow, steep path that winds sharply up between Picws Du and Fan Foel, topping out at about 2,160 ft (660m). It's short but steep. I found this section tough going, as I'd started late and was rushing against the sunset. Mid-way up, I stopped for a short water break and took a moment to admire the view of the valley below and of Fan Foel directly opposite.
+**3. Up to the ridgeline (0.2 miles, about 160 ft).** The grass path leads to a narrow, steep path that winds sharply up between Picws Du and Fan Foel, topping out at about 2,160 ft (660m). It's short but steep. I found this section tough going, as I'd started late and was rushing against the sunset. Halfway up, I stopped for a short water break and took a moment to admire the view of the valley below and of Fan Foel directly opposite.
 
 **4. Along to the summit (0.5 miles, about 400 ft).** At the top of the ridge, Fan Brycheiniog is half a mile east, up one more steep incline before the ground levels off. The summit is marked by a white trig point emblazoned with the Welsh dragon, and a small stone shelter.
 
@@ -127,8 +127,8 @@ There are two ways back. Both start by following the ridgeline round to the summ
 
 **I haven't stayed at any of these myself**, as I wild camped on the ridge. I've picked them from research to cover a range of options, and all are close enough to do Fan Brycheiniog as a day hike instead. Check reviews and opening times before you book.
 
-- **Campsite: The Wildman Woods, Llanddeusant.** A back-to-basics, almost-wild site on the River Sawdde, a few minutes' drive from the car park, with the Beacons Way passing by. Pitch in a field or in the woods, or book one of their bell tents if you'd rather have your accommodation taken care of.
-- **Pub with rooms: Y Castell, Llangadog.** An 18th-century coaching inn about 20 minutes' drive away, with six rooms and a restaurant. Book dinner ahead and check which days the kitchen is open.
+- **Campsite: The Wildman Woods, Llanddeusant.** A back to basics site that feels almost wild on the River Sawdde, a few minutes' drive from the car park, with the Beacons Way passing by. Pitch in a field or in the woods, or book one of their bell tents if you'd rather have your accommodation taken care of.
+- **Pub with rooms: Y Castell, Llangadog.** An 18th century coaching inn about 20 minutes' drive away, with six rooms and a restaurant. Book dinner ahead and check which days the kitchen is open.
 - **Town hotel: Llandovery.** If you want shops and a choice of places to eat, Llandovery is about half an hour's drive away. The Castle Hotel is a traditional coaching inn, and The New White Lion is the smarter boutique option.
 
 **Worth a detour: Hay-on-Wye.** It's over an hour's drive from the car park, but if you're in the Brecon Beacons, it's worth seeing for its unique character. Known as the "town of books", this small market town on the border with England has over twenty bookshops, many selling second-hand books, and hosts the Hay Festival each year.
@@ -176,7 +176,7 @@ No. Beyond the reservoir near the start, there's nowhere reliable to fill up, so
 
 ## My reflection
 
-As a software engineer, most of my week is spent indoors, focusing on multiple screens for long hours each day. Recently, as a form of respite from this I started challenging myself to go on small adventures in the outdoors. I'd spent a lot of time watching wild camping mini-documentaries on YouTube and living vicariously through the content of others. After developing my wild-camping confidence via my first wild camp on Dartmoor with my brother the prior month, I was determined to use an upcoming bank holiday weekend for my very first solo wild camp. Truth be told, the prospect of spending a night alone on a peak for the first time was daunting. Still, it was an experience I was determined to have.
+As a software engineer, most of my week is spent indoors, focusing on multiple screens for long hours each day. Recently, as a form of respite from this I started challenging myself to go on small adventures in the outdoors. I'd spent a lot of time watching short wild camping documentaries on YouTube and living vicariously through the content of others. After developing my wild camping confidence via my first wild camp on Dartmoor with my brother the prior month, I was determined to use an upcoming bank holiday weekend for my very first solo wild camp. Truth be told, the prospect of spending a night alone on a peak for the first time was daunting. Still, it was an experience I was determined to have.
 
 After six long hours in the car and an unnerving drive through the country lanes, I didn't reach the car park until after 6pm, with the sun already low in the sky. Having not yet mastered the art of navigation with my new {{< product "garmin-instinct-e" "Garmin hiking watch" >}}, I missed the turn after the reservoir and carried on along the gravel track, blissfully unaware I was heading in the wrong direction towards Llyn y Fan Fach, until a vibration on my wrist told me I was off course. Hiking in the middle of a heatwave, carrying extra water and gaining elevation at a quick pace without breaks to beat the dwindling light, I found the going surprisingly difficult. At the top, with a couple of other wild campers already nearby, I hurried to find a spot and get the tent up.
 
