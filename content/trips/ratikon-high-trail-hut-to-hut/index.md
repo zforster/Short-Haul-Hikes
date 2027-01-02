@@ -4,7 +4,7 @@ linkTitle: "Rätikon High Trail: a three day hut to hut hike"
 description: "Looking for your first alpine hut to hut hike? This three day loop from Lake Lünersee crosses Austria and Switzerland, with nights in two mountain huts."
 card_summary: "A three day hike looping from the turquoise Lünersee lake, sleeping in mountain huts along the way."   # one line shown on trip cards
 date: 2026-06-28       # trail started 28 June 2026 (trip 27 June to 1 July)
-lastmod: 2026-12-13
+lastmod: 2027-01-02
 draft: false
 toc: true
 start: "Lake Lünersee (top of the Lünerseebahn cable car)"
@@ -32,7 +32,7 @@ plan:
 
 The Rätikon is a range of limestone mountains straddling the border between Austria and Switzerland, with the Austrian valleys of Vorarlberg on one side and Switzerland's Prättigau valley on the other. Over the course of three days, this hike takes you across the border from Austria into Switzerland and back again, through a dramatic and varied landscape of lakes, imposing limestone peaks and open alpine pastures. Along the way you stay in mountain huts on both sides of the border, which offer food and accommodation.
 
-The loop starts and finishes at Lake Lünersee, a turquoise lake above the village of Brand that you reach by cable car. Once you've arrived at Lake Lünersee, no further transport is needed on the route: the whole trail can be completed on foot along clear, well marked paths. If you've never done an Alpine hut to hut trip, this is a great option. You'll want to be comfortable hiking for six to eight hours a day across some steep uphill and downhill sections, but you don't need any climbing experience.
+The loop starts and finishes at Lake Lünersee, a turquoise lake above the village of Brand that you reach by cable car. Once you've arrived at Lake Lünersee, no further transport is needed on the route: the whole trail can be completed on foot along clear, well marked paths. If you've never done an Alpine hut to hut trip, this is a great option, but you'll need a high level of fitness. You'll want to be comfortable hiking for six to eight hours a day across some steep uphill and downhill sections, but you don't need any climbing experience.
 
 {{< before >}}
 - **Book the huts early.** You'll stay in two mountain huts, the Lindauer Hütte and the Carschinahütte. Both have a limited number of beds and summer is the busy hiking season, so weekends can be fully booked months in advance. You'll find how to book each one in the [Booking the huts](#booking-the-huts) section below.
@@ -111,7 +111,7 @@ From the Lindauer Hütte, the path heads up through pine forest above the Gauert
 
 {{< photo src="forest_start.jpg" alt="Hiking away along a path through pine forest on the hillside above the Gauertal" caption="Setting off from the Lindauer Hütte into the forest on day 2." >}}
 
-The ridge leads up to the Schwarze Scharte ("black notch"), a dark rocky gap at about 2,300 m. The last 100 m or so below it are exposed, with loose rock and a fixed rope to hold, so take your time. We crossed in thick fog, and the dark, jagged pinnacles around the Schwarze Scharte kept looming out of the mist, which gave the whole ridge an eerie, otherworldly feel. We stopped there for a lunch break and ate the packed lunch the Lindauer Hütte had made us.
+The ridge leads up to the Schwarze Scharte ("black notch"), a dark rocky gap at about 2,300 m. The last 100 m or so below it are exposed, with loose rock and a fixed rope to hold, so take your time. As far as I know, there's no way round it on this route, so bear that in mind if you're uneasy with heights. We crossed in thick fog, and the dark, jagged pinnacles around the Schwarze Scharte kept looming out of the mist, which gave the whole ridge an eerie, otherworldly feel. We stopped there for a lunch break and ate the packed lunch the Lindauer Hütte had made us.
 
 {{< photo src="cam_fixed_rope.jpg" alt="A hiker on an exposed rocky ridge path with a fixed rope" caption="The fixed rope on the exposed section of the ridge." >}}
 
@@ -135,19 +135,25 @@ On the other side, drop down to the Tilisunahütte, another mountain hut, by the
 
 **About 14 km and 300 m of ascent. Around 6 hours with breaks. Mostly level, with one last uphill stretch.**
 
-The scenery on this day was my favourite of the trip. The path, the Prättigauer Höhenweg, runs along the Swiss side of the range, right below sheer limestone walls that tower over you. It's a gentle, mostly level day through open alpine meadows, with cattle grazing on the slopes and the sound of their bells drifting across the hillside. Towards the end, the path heads uphill one last time to a gap in the ridge on the Austrian border, and suddenly the whole of Lake Lünersee is laid out below you. From there it's a short descent back to the lake and the cable car. The last cable car down leaves at 5pm, so keep an eye on the time.
+The scenery on this day was my favourite of the trip. The path, the Prättigauer Höhenweg, runs along the Swiss side of the range, right below sheer limestone walls that tower over you.
 
 {{< photo src="hohenweg_morning.jpg" alt="Morning on the Prättigauer Höhenweg" caption="Morning on the Prättigauer Höhenweg." >}}
 
 {{< photo src="cam_day3_walls.jpg" alt="A hiker on a grassy path below a long wall of jagged grey peaks" caption="A wall of grey pinnacles rising above the Prättigauer Höhenweg." >}}
 
+It's a gentle, mostly level day through open alpine meadows, with cattle grazing on the slopes and the sound of their bells drifting across the hillside.
+
 {{< photo src="drei_turme.jpg" alt="The limestone peaks of the Rätikon from the Swiss side" caption="Open alpine meadows on the Prättigauer Höhenweg." >}}
+
+Towards the end, the path heads uphill one last time to a gap in the ridge on the Austrian border, and suddenly the whole of Lake Lünersee is laid out below you.
 
 {{< photo src="drone_towers_1.jpg" alt="Jagged grey limestone towers with green ridges and mountains behind" caption="Rock towers on the ridge above the Lünersee, near the end of day 3." >}}
 
 {{< photo src="drone_towers_6.jpg" alt="Jagged grey limestone towers with green ridges and mountains behind" caption="Looking past the rock to a pointed green peak." >}}
 
 {{< photo src="drone_lunersee.jpg" alt="The turquoise Lünersee from above, surrounded by green slopes and grey peaks" caption="Lake Lünersee from the ridge on the Austrian border, nearly back where we started." wide="true" >}}
+
+From there it's a short descent back to the lake and the cable car. The last cable car down leaves at 5pm, so keep an eye on the time.
 
 {{< photo src="cam_cows_1.jpg" alt="Cows by a water trough at a farm with a turquoise lake behind" caption="Cows at the Alpe Lünersee, back at the lake at the end of day 3." >}}
 
@@ -209,9 +215,9 @@ From late June to September, when both huts are open and the paths are usually c
 
 ## My reflection
 
-The Rätikon High Trail was one of my favourite trips of 2026. There wasn't one standout moment. I just enjoyed how simple it was: everything you need fits in a backpack, you hike all day through spectacular scenery, and your bed and food are taken care of at a hut each night. Three days away from screens and noise felt like a reset. My body was tired and my feet hurt from the hiking, but my head felt completely fresh. Well, mostly, other than the effects of the wheat beer.
+The Rätikon High Trail was one of my favourite trips of 2026. There wasn't one standout moment. I just enjoyed how simple it was: everything you need fits in a backpack, you hike all day through spectacular scenery, and your bed and food are taken care of at a hut each night.
 
-Getting to the start of the trail from Zurich airport was incredibly easy, and everything was well connected. The only hiccup was a delay on the way out. We travelled on the day Switzerland set a new June temperature record of 38.8°C. Due to the adverse and unusually hot conditions, our train was delayed, stuck on the tracks at Hard-Fussach station, just over the Austrian border, for over two hours. The heat also brought with it the constant threat of thunderstorms and lightning: on each day, the storms gradually built in the late afternoon and broke in the evening.
+Getting to the start of the trail from Zurich airport was incredibly easy, and everything was well connected. The only hiccup was a delay on the way out. We travelled during a heatwave that broke Switzerland's June temperature record. Due to the adverse and unusually hot conditions, our train was delayed, stuck on the tracks at Hard-Fussach station, just over the Austrian border, for over two hours. The heat also brought with it the constant threat of thunderstorms and lightning: on each day, the storms gradually built in the late afternoon and broke in the evening.
 
 Our one big mistake came on day 1. After breakfast at the hotel, we arrived at Lake Lünersee to realise we hadn't packed any food for lunch. We had the Douglasshütte make us some sandwiches, but they turned out smaller than we expected. After about 13 km and 800 m of ascent, including the Schafgafall, we were depleted by the time we reached the Lindauer Hütte. The heat didn't help, and with so little shade I got sunburnt on the first day. Towards the end of the day, a storm was chasing us down the valley: the sky darkened behind us, thunder roared and lightning flashed over the peaks. Reaching the hut was a relief, and we were glad to stop for the day for rest, food, a beer and a good night's sleep. We made it inside just before the storm broke, and as we ate dinner the thunder was startlingly loud.
 
@@ -222,5 +228,7 @@ On day 2, fog rolled over the Bilkengrat, the narrow rocky ridge on the way to t
 Besides the views, we met some memorable characters along the way, none more so than Vincent, a friendly retired American hiker exploring Europe on his own. We first met him at the Lindauer Hütte and bumped into him again at the end of the hike, and we talked about his former role as a state prosecutor, how he now spends his retirement hiking around Europe, and the differences between life in Britain and America.
 
 We finished the trip with a few hours to kill in Zurich before our flight home, which gave us time to explore the city.
+
+Three days away from screens and noise felt like a reset. My body was tired and my feet hurt from the hiking, but my head felt completely fresh. Well, mostly, other than the effects of the wheat beer.
 
 {{< photo src="start_together.jpg" alt="Two hikers standing together at the top of the cable car, with mountains and the valley behind them" caption="The two of us at the start of the hike, before setting off around Lake Lünersee." wide="true" >}}
