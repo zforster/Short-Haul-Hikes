@@ -566,3 +566,24 @@ p { margin: 0 0 1em; }
 .kit-list { list-style: none; padding-left: 0; }
 .prose .kit-list li { margin: 0 0 .9rem; }
 .kit-list__why { display: block; }
+
+/* Folding boxes on phones: "Plan it yourself" and the contents list */
+.fold__button { display: none; }
+@media (max-width: 999px) {
+  .trip-body > .plan { order: -1; }
+  .fold--ready > h2, .fold--ready > .toc__title { display: none; }
+  .fold--ready .fold__button {
+    display: flex; justify-content: space-between; align-items: center; gap: 1rem;
+    width: 100%; min-height: 2.75rem; padding: 0; border: 0; background: none; color: inherit;
+    font: inherit; font-family: var(--sans); font-weight: 700; font-size: 1.125rem; text-align: left; cursor: pointer;
+  }
+  .fold--ready .fold__button::after {
+    content: ""; flex: none; width: 0.6rem; height: 0.6rem; margin-right: 0.3rem;
+    border-right: 2px solid var(--brand); border-bottom: 2px solid var(--brand); transform: rotate(45deg) translate(-2px, -2px);
+  }
+  .fold--open .fold__button::after { transform: rotate(-135deg) translate(-2px, -2px); }
+  .fold--ready .fold__body { display: none; }
+  .fold--open .fold__body { display: block; margin-top: 0.75rem; }
+  .plan.fold--ready, .toc.fold--ready { padding-block: 0.6rem; }
+  .plan.fold--open, .toc.fold--open { padding-bottom: 1.25rem; }
+}

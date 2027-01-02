@@ -10,6 +10,8 @@ finish: ""
 nights: 2
 distance_km:
 ascent_m:
+hiking_time: ""    # "About 2 hours up", "6 to 8 hours a day"
+difficulty: ""     # "Easy", "Moderate" or "Challenging"
 gpx: "route.gpx"
 countries: []     # e.g. "England", "Wales", "Austria"
 regions: []

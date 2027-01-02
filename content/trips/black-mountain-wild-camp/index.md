@@ -13,6 +13,8 @@ finish: "Llyn y Fan Fach car park"
 nights: 1
 distance_km: 8.7      # from the GPX (Komoot route)
 ascent_m: 510          # whole route, from the GPX (Komoot route)
+hiking_time: "About 2 hours up"
+difficulty: "Challenging"
 gpx: "route.gpx"
 cover_alt: "Hiking across open moorland towards the Black Mountain escarpment"
 countries: ["Wales"]
@@ -129,13 +131,11 @@ There are two ways back. Both start by following the ridgeline round to the summ
 
 ## If you'd rather not wild camp
 
-**I haven't stayed at any of these myself**, as I wild camped on the ridge. I've picked them from research to cover a range of options, and all are close enough to do Fan Brycheiniog as a day hike instead. Check reviews and opening times before you book.
+**I haven't stayed at any of these myself**, as I wild camped on the ridge, so check reviews and opening times before you book. All are close enough to do Fan Brycheiniog as a day hike instead.
 
-- **Campsite: The Wildman Woods, Llanddeusant.** A back to basics site that feels almost wild on the River Sawdde, a few minutes' drive from the car park, with the Beacons Way passing by. Pitch in a field or in the woods, or book one of their bell tents if you'd rather have your accommodation taken care of.
-- **Pub with rooms: Y Castell, Llangadog.** An 18th century coaching inn about 20 minutes' drive away, with six rooms and a restaurant. Book dinner ahead and check which days the kitchen is open.
-- **Town hotel: Llandovery.** If you want shops and a choice of places to eat, Llandovery is about half an hour's drive away. The Castle Hotel is a traditional coaching inn, and The New White Lion is the smarter boutique option.
-
-**Worth a detour: Hay-on-Wye.** It's over an hour's drive from the car park, but if you're in the Brecon Beacons, it's worth seeing for its unique character. Known as the "town of books", this small market town on the border with England has over twenty bookshops, many selling second-hand books, and hosts the Hay Festival each year.
+- **Campsite:** The Wildman Woods in Llanddeusant, a few minutes' drive from the car park.
+- **Pub with rooms:** Y Castell in Llangadog, about 20 minutes' drive away.
+- **Town hotels:** The Castle Hotel and The New White Lion in Llandovery, about half an hour's drive away.
 
 ## When to go
 

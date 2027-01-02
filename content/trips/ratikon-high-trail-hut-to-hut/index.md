@@ -12,6 +12,8 @@ finish: "Lake Lünersee (top of the Lünerseebahn cable car)"
 nights: 2
 distance_km: 38        # from the GPX (37.8 km)
 ascent_m: 2000         # from the GPX (about 2,020 m)
+hiking_time: "6 to 8 hours a day"
+difficulty: "Challenging"
 gpx: "route.gpx"
 cover_alt: "Standing on the Schafgafall summit rocks, with Lake Lünersee below"
 cover_position: "center 62%"   # keep the summit rocks and lake in the wide banner

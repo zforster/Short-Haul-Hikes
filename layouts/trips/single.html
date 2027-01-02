@@ -11,7 +11,7 @@
     </p>
     <h1 class="trip-head__title">{{ .LinkTitle }}</h1>
     {{ with .Description }}<p class="trip-head__dek">{{ . }}</p>{{ end }}
-    <p class="trip-head__date">Hiked <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2006" }}</time>.{{ if gt .Lastmod .Date }} Updated <time datetime="{{ .Lastmod.Format "2006-01-02" }}">{{ .Lastmod.Format "2 January 2006" }}</time>.{{ end }}</p>
+    <p class="trip-head__date">By <a href="{{ (site.GetPage "/about").RelPermalink }}">Zak</a>. Hiked <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2006" }}</time>.{{ if gt .Lastmod .Date }} Updated <time datetime="{{ .Lastmod.Format "2006-01-02" }}">{{ .Lastmod.Format "2 January 2006" }}</time>.{{ end }}</p>
   </header>
 
   <div class="wrap">
@@ -25,17 +25,20 @@
     <div class="prose">
       
       {{ if .Params.toc }}
-      <div class="toc">
+      <div class="toc fold">
         <p class="toc__title">In this guide</p>
-        {{ .TableOfContents }}
+        <button class="fold__button" type="button" aria-expanded="false" aria-controls="toc-list">In this guide</button>
+        <div class="fold__body" id="toc-list">{{ .TableOfContents }}</div>
       </div>
       {{ end }}
       {{ .Content }}
     </div>
 
     {{ with .Params.plan }}
-    <aside class="plan" aria-labelledby="plan-title">
+    <aside class="plan fold" aria-labelledby="plan-title">
       <h2 id="plan-title">Plan it yourself</h2>
+      <button class="fold__button" type="button" aria-expanded="false" aria-controls="plan-body">Plan it yourself</button>
+      <div class="fold__body" id="plan-body">
       <dl>
         {{ with .best_time }}<dt>Best time to go</dt><dd>{{ $.RenderString . }}</dd>{{ end }}
         {{ with .getting_there }}<dt>Getting there</dt><dd>{{ $.RenderString . }}</dd>{{ end }}
@@ -50,6 +53,7 @@
       {{ with $.Params.gpx }}{{ with $.Resources.Get . }}
       <a class="button plan__gpx" href="{{ .RelPermalink }}" download>Download the GPX</a>
       {{ end }}{{ end }}
+      </div>
     </aside>
     <script>
       (function () {
@@ -71,4 +75,17 @@
 
   {{ partial "trip-nav.html" . }}
 </article>
+<script>
+  /* On phones, "Plan it yourself" and the contents list start folded. Without JavaScript they stay open. */
+  (function () {
+    document.querySelectorAll(".fold").forEach(function (fold) {
+      var button = fold.querySelector(".fold__button");
+      fold.classList.add("fold--ready");
+      button.addEventListener("click", function () {
+        var open = fold.classList.toggle("fold--open");
+        button.setAttribute("aria-expanded", open);
+      });
+    });
+  })();
+</script>
 {{ end }}
