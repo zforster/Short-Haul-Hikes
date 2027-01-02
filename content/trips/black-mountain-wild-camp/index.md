@@ -49,7 +49,7 @@ It's also a good candidate for a first solo wild camp, as you'll likely see othe
 
 ## How hard is it?
 
-It's a moderate hike that's short but steep, and harder than it looks. The hike to the summit of Fan Brycheiniog is 2.5 miles with about 510m of ascent, and takes around two hours. The distance sounds short, but the steeper sections are tiring with a full wild camping pack, and it's open moorland, so expect no cover from the elements. You'll need a good level of fitness and cardio.
+It's a moderate hike that's short but steep, and harder than the distance would suggest. The hike to the summit of Fan Brycheiniog is 2.5 miles with about 510m of ascent, and takes around two hours. The steeper sections are tiring with a full wild camping pack, and it's open moorland, so expect no cover from the elements. You'll need a good level of fitness and cardio.
 
 ## How long do you need?
 
