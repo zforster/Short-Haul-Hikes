@@ -37,7 +37,7 @@ The loop starts and finishes at Lake Lünersee, a turquoise lake above the villa
 {{< before >}}
 - **Book the huts early.** You'll stay in two mountain huts, the Lindauer Hütte and the Carschinahütte. Both have a limited number of beds and summer is the busy hiking season, so weekends can be fully booked months in advance. You'll find how to book each one in the [Booking the huts](#booking-the-huts) section below.
 - **Plan your lunches.** There are very few places to buy food on the trail. Each evening, ask your hut for a packed lunch for the next day. It will be a sandwich, a grain bar and an apple. On day 1, ask the Douglasshütte, the restaurant hut at the top of the cable car, to make you sandwiches before you set off. They aren't officially on the menu and they're quite small, so ask for two if you expect to get hungry.
-- **Start each day early.** Thunderstorms in the Alps often build later in the day, and the trail is no place to be in one. Check the forecast and aim to reach each hut by late afternoon.
+- **Start each day early.** Thunderstorms in the Alps often build later in the day, and the trail is no place to be in one. Check the forecast and aim to reach each hut by mid to late afternoon.
 - **Bring cash and a hut sleeping bag liner.** The Carschinahütte is cash only but takes euros, and the Lindauer Hütte only takes cards for payments of €30 or more. Both huts require a sleeping bag liner, as the blankets are shared between guests.
 {{< /before >}}
 
@@ -111,9 +111,9 @@ From the Lindauer Hütte, the path heads up through pine forest above the Gauert
 
 {{< photo src="forest_start.jpg" alt="Hiking away along a path through pine forest on the hillside above the Gauertal" caption="Setting off from the Lindauer Hütte into the forest on day 2." >}}
 
-The ridge leads up to the Schwarze Scharte ("black notch"), a dark rocky gap at about 2,300 m. The last 100 m or so below it are exposed, with loose rock and a fixed rope to hold, so take your time. As far as I know, there's no way round it on this route, so bear that in mind if you're uneasy with heights. We crossed in thick fog, and the dark, jagged pinnacles around the Schwarze Scharte kept looming out of the mist, which gave the whole ridge an eerie, otherworldly feel. We stopped there for a lunch break and ate the packed lunch the Lindauer Hütte had made us.
+The ridge leads up to the Schwarze Scharte ("black notch"), a dark rocky gap at about 2,300 m. The last 100 m or so below it are exposed, with loose rock and a steep drop to one side. It's a short section, though, and it isn't technical or especially narrow. There's a fixed metal wire to hold, so just go at your own pace. I never felt worried crossing it, but as far as I know there's no way round it on this route, so bear that in mind if you're uneasy with heights. We crossed in thick fog, and the dark, jagged pinnacles around the Schwarze Scharte kept looming out of the mist, which gave the whole ridge an eerie, otherworldly feel. We stopped there for a lunch break and ate the packed lunch the Lindauer Hütte had made us.
 
-{{< photo src="cam_fixed_rope.jpg" alt="A hiker on an exposed rocky ridge path with a fixed rope" caption="The fixed rope on the exposed section of the ridge." >}}
+{{< photo src="cam_fixed_rope.jpg" alt="A hiker on an exposed rocky ridge path with a fixed metal wire" caption="The fixed metal wire on the exposed section of the ridge." >}}
 
 {{< photo src="bilkengrat_ridge.jpg" alt="Two hikers on the rocky Bilkengrat ridge in the fog" caption="The ridge towards the Schwarze Scharte." >}}
 
@@ -199,7 +199,7 @@ You don't need much, as the huts provide the basic amenities: beds, blankets and
 
 ### Is the Rätikon High Trail hard?
 
-It's a challenging hike, and you'll need a high level of fitness. You'll be on your feet hiking for six to eight hours a day, encountering steep sections of trail and one short exposed stretch with a fixed rope, but you don't need any climbing experience. My {{< product "garmin-instinct-e" "hiking watch" >}} estimated I burned about 7,400 calories in total over the three days: around 2,700 on day 1, 2,850 on day 2 and 1,850 on day 3. Ensure you eat well at the huts and on the trail to keep your energy levels up.
+It's a challenging hike, and you'll need a high level of fitness. You'll be on your feet hiking for six to eight hours a day, encountering steep sections of trail and one short exposed stretch with a fixed metal wire to hold, but you don't need any climbing experience. My {{< product "garmin-instinct-e" "hiking watch" >}} estimated I burned about 7,400 calories in total over the three days: around 2,700 on day 1, 2,850 on day 2 and 1,850 on day 3. Ensure you eat well at the huts and on the trail to keep your energy levels up.
 
 ### Do you need to book the huts?
 
@@ -221,7 +221,7 @@ Getting to the start of the trail from Zurich airport was incredibly easy, and e
 
 Our one big mistake came on day 1. After breakfast at the hotel, we arrived at Lake Lünersee to realise we hadn't packed any food for lunch. We had the Douglasshütte make us some sandwiches, but they turned out smaller than we expected. After about 13 km and 800 m of ascent, including the Schafgafall, we were depleted by the time we reached the Lindauer Hütte. The heat didn't help, and with so little shade I got sunburnt on the first day. Towards the end of the day, a storm was chasing us down the valley: the sky darkened behind us, thunder roared and lightning flashed over the peaks. Reaching the hut was a relief, and we were glad to stop for the day for rest, food, a beer and a good night's sleep. We made it inside just before the storm broke, and as we ate dinner the thunder was startlingly loud.
 
-On day 2, fog rolled over the Bilkengrat, the narrow rocky ridge on the way to the Carschinahütte, as we crossed and hid most of the drop. There's a short exposed section with a fixed rope, but it really isn't that bad. Another storm built up in the afternoon, and again we only just beat it to the hut. That night at the Carschinahütte we had a dinner of pasta with bacon, or "mit Fleisch", as they said.
+On day 2, fog rolled over the Bilkengrat, the narrow rocky ridge on the way to the Carschinahütte, as we crossed and hid most of the drop. The short exposed section with the metal wire really wasn't that bad. Another storm built up in the afternoon, and again we only just beat it to the hut. That night at the Carschinahütte we had a dinner of pasta with bacon, or "mit Fleisch", as they said.
 
 {{< photo src="carschina_dinner.jpg" alt="Two friends sitting in the wooden dining room of the Carschinahütte" caption="A drink after the hike at the Carschinahütte." >}}
 
