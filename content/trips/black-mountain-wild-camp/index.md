@@ -67,7 +67,7 @@ The last few miles are narrow single track lanes with limited visibility and onl
 
 ## The route up from Llyn y Fan Fach
 
-**Car park to Fan Brycheiniog: 2.5 miles (4 km), about 1,700 ft (520m) of ascent, around 2 hours.**
+**Car park to Fan Brycheiniog: 2.5 miles (4 km), about 1,700 ft (510m) of ascent, around 2 hours.**
 
 {{< route >}}
 
@@ -79,7 +79,7 @@ The last few miles are narrow single track lanes with limited visibility and onl
 
 **3. Up to the ridgeline (0.2 miles, about 160 ft).** The grass path leads to a narrow, steep path that winds sharply up between Picws Du and Fan Foel, topping out at about 2,160 ft (660m). It's short but steep. I found this section tough going, as I'd started late and was rushing against the sunset. Halfway up, I stopped for a short water break and took a moment to admire the view of the valley below and of Fan Foel directly opposite.
 
-**4. Along to the summit (0.5 miles, about 400 ft).** At the top of the ridge, Fan Brycheiniog is half a mile east, up one more steep incline before the ground levels off. The summit is marked by a white trig point emblazoned with the Welsh dragon, and a small stone shelter.
+**4. Along to the summit (0.5 miles, about 450 ft).** At the top of the ridge, Fan Brycheiniog is half a mile east, up one more steep incline before the ground levels off. The summit is marked by a white trig point emblazoned with the Welsh dragon, and a small stone shelter.
 
 {{< photo src="trig_point.jpg" alt="The trig point on Fan Brycheiniog" caption="The trig point on Fan Brycheiniog (802m), with the stone shelter to the right." >}}
 
@@ -168,7 +168,7 @@ I did, without any issues, and the car park is free.
 
 ### How hard is the hike?
 
-It's short but steep. The hike to the summit of Fan Brycheiniog is 2.5 miles with about 520m of ascent, and takes around two hours. With a full wild camping pack on open moorland, it's tougher than the distance suggests, so you'll need a good level of fitness and cardio.
+It's short but steep. The hike to the summit of Fan Brycheiniog is 2.5 miles with about 510m of ascent, and takes around two hours. With a full wild camping pack on open moorland, it's tougher than the distance suggests, so you'll need a good level of fitness and cardio.
 
 ### Is there water on the route?
 
