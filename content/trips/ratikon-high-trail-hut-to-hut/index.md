@@ -41,6 +41,10 @@ The loop starts and finishes at Lake Lünersee, a turquoise lake above the villa
 - **Bring cash and a hut sleeping bag liner.** The Carschinahütte is cash only but takes euros, and the Lindauer Hütte only takes cards for payments of €30 or more. Both huts require a sleeping bag liner, as the blankets are shared between guests.
 {{< /before >}}
 
+## How hard is the Rätikon High Trail?
+
+It's a challenging hike, and you'll need a high level of fitness. You'll be on your feet hiking for six to eight hours a day, encountering steep sections of trail and one short exposed stretch with a fixed metal wire to hold, but you don't need any climbing experience. My {{< product "garmin-instinct-e" "hiking watch" >}} estimated I burned about 7,400 calories in total over the three days: around 2,700 on day 1, 2,850 on day 2 and 1,850 on day 3. Ensure you eat well at the huts and on the trail to keep your energy levels up.
+
 ## How long does the Rätikon High Trail take?
 
 You need four nights in total: two in mountain huts on the trail, plus two in a hotel in Bludenz, one at the start of the trip and one at the end. If you start on a weekend, the whole trip takes just three days of annual leave.
@@ -194,24 +198,6 @@ You don't need much, as the huts provide the basic amenities: beds, blankets and
 - **A {{< product "juovi-20000" "portable battery pack" >}}.** The Carschinahütte had no power sockets in our dorm, but I did see some charging points in the main kitchen area.
 - **A comfortable backpack** that transfers the weight onto your hips. I went with the {{< product "osprey-sportlite-30" "Osprey Sportlite 30" >}}, a 30 litre pack.
 - **Navigation.** The route is well signed, but load the GPX on your phone or a GPS watch and carry a paper map as a backup. I used a {{< product "garmin-instinct-e" >}} watch with the GPX from this page loaded, and carried the {{< product "kompass-032" "Kompass 032" >}} paper map (1:25,000), which covers the whole loop.
-
-## Frequently asked questions
-
-### Is the Rätikon High Trail hard?
-
-It's a challenging hike, and you'll need a high level of fitness. You'll be on your feet hiking for six to eight hours a day, encountering steep sections of trail and one short exposed stretch with a fixed metal wire to hold, but you don't need any climbing experience. My {{< product "garmin-instinct-e" "hiking watch" >}} estimated I burned about 7,400 calories in total over the three days: around 2,700 on day 1, 2,850 on day 2 and 1,850 on day 3. Ensure you eat well at the huts and on the trail to keep your energy levels up.
-
-### Do you need to book the huts?
-
-Yes. Summer weekends fill up months ahead. Book the Lindauer Hütte through hut-reservation.org and the Carschinahütte on its own website.
-
-### Is there phone signal or WiFi?
-
-Signal is poor on most of the route, and you can't count on WiFi at the huts.
-
-### When can you hike it?
-
-From late June to September, when both huts are open and the paths are usually clear of snow.
 
 ## My reflection
 
