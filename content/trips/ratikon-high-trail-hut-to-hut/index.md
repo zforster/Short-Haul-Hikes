@@ -12,7 +12,7 @@ finish: "Lake Lünersee (top of the Lünerseebahn cable car)"
 nights: 2
 distance_km: 38        # from the GPX (37.8 km)
 ascent_m: 2000         # from the GPX (about 2,020 m)
-hiking_time: "6 to 8 hours a day"
+hiking_time: "6 to 8 hours a day, with breaks"
 difficulty: "Challenging"
 gpx: "route.gpx"
 cover_alt: "Standing on the Schafgafall summit rocks, with Lake Lünersee below"
@@ -45,7 +45,7 @@ The loop starts and finishes at Lake Lünersee, a turquoise lake above the villa
 
 ## How hard is the Rätikon High Trail?
 
-It's a challenging hike, and you'll need a high level of fitness. You'll be on your feet hiking for six to eight hours a day, encountering steep sections of trail and one short exposed stretch with a fixed metal wire to hold, but you don't need any climbing experience. Ensure you eat well at the huts and on the trail to keep your energy levels up.
+It's a challenging hike, and you'll need a high level of fitness. You'll be on your feet hiking for six to eight hours a day, encountering steep sections of trail and one short exposed stretch on day 2, with a steep drop to one side and a fixed metal wire to hold, but you don't need any climbing experience. Ensure you eat well at the huts and on the trail to keep your energy levels up.
 
 ## How long does the Rätikon High Trail take?
 
@@ -199,7 +199,7 @@ You don't need much, as the huts provide the basic amenities: beds, blankets and
 - **Flip-flops or light hut shoes.** The huts ask you to take your hiking boots off when you go inside, so bring something light to change into.
 - **A {{< product "juovi-20000" "portable battery pack" >}}.** The Carschinahütte had no power sockets in our dorm, but I did see some charging points in the main kitchen area.
 - **A comfortable backpack** that transfers the weight onto your hips. I went with the {{< product "osprey-sportlite-30" "Osprey Sportlite 30" >}}, a 30 litre pack.
-- **Navigation.** The route is well signed, but load the GPX on your phone or a GPS watch and carry a paper map as a backup. I used a {{< product "garmin-instinct-e" >}} watch with the GPX from this page loaded, and carried the {{< product "kompass-032" "Kompass 032" >}} paper map (1:25,000), which covers the whole loop.
+- **Navigation.** The route is well signed, but load the GPX on your phone or a GPS watch and carry a paper map as a backup, as phone signal is poor on most of the route. I used a {{< product "garmin-instinct-e" >}} watch with the GPX from this page loaded, and carried the {{< product "kompass-032" "Kompass 032" >}} paper map (1:25,000), which covers the whole loop.
 
 ## My reflection
 

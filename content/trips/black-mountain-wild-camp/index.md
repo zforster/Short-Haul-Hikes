@@ -49,7 +49,7 @@ It's also a good candidate for a first solo wild camp, as you'll likely see othe
 
 ## How hard is it?
 
-It's short but steep, and harder than it looks. The hike to the summit of Fan Brycheiniog is 2.5 miles with about 510m of ascent, and takes around two hours. That sounds short, but the 10 to 15 degree incline is tiring with a full wild camping pack, and it's open moorland, so expect no cover from the elements. You'll need a good level of fitness and cardio.
+It's a moderate hike that's short but steep, and harder than it looks. The hike to the summit of Fan Brycheiniog is 2.5 miles with about 510m of ascent, and takes around two hours. The distance sounds short, but the steeper sections are tiring with a full wild camping pack, and it's open moorland, so expect no cover from the elements. You'll need a good level of fitness and cardio.
 
 ## How long do you need?
 
@@ -148,7 +148,7 @@ You don't need much for one night, but a few things matter more on this hike tha
 - **Water.** I carried two litres and didn't fill up anywhere on the route, so bring all the water you need for the hike, dinner and breakfast, and extra in hot weather. I took an 0.8 L Ecozen flask and a 58 Pattern bottle.
 - **A tent.** I used the {{< product "naturehike-cloud-up-pro" >}} (1.53 kg).
 - **Sleep kit, plus hand warmers.** I used a Simond 5°C sleeping bag and inflatable mat. It can be chilly on the ridge overnight, even in summer, so I put {{< product "hand-warmers" "hand warmers" >}} in the bag to keep warm.
-- **A cooking system.** Any small stove or cooking setup will do.
+- **A cooking system.** Any small stove or cooking setup will do, but don't forget a lighter like I did.
 - **Food.** I like {{< product "wayfayrer-meals" >}}, as they can be eaten hot or cold.
 - **Warm and waterproof layers.** A fleece and a warm hat for the cold after dark and at sunrise, and a waterproof jacket in case of rain.
 - **Tick protection.** {{< product "purple-turtle-permethrin" "Permethrin spray" >}} on your clothes, a tick check before bed, and a {{< product "tickcheck-kit" "tick remover kit" >}} to take off any you find.
