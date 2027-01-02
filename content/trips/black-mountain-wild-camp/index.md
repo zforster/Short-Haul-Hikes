@@ -14,7 +14,7 @@ nights: 1
 distance_km: 8.7      # from the GPX (Komoot route)
 ascent_m: 510          # whole route, from the GPX (Komoot route)
 hiking_time: "About 2 hours up"
-difficulty: "Challenging"
+difficulty: "Moderate"
 gpx: "route.gpx"
 cover_alt: "Hiking across open moorland towards the Black Mountain escarpment"
 countries: ["Wales"]
