@@ -25,7 +25,7 @@ plan:
   getting_there: "Fly to Zurich, then take the direct train to Bludenz, which takes about two and a half hours. From Bludenz station, take the 580 bus to the Lünerseebahn, then the cable car up to the lake."
   sleeping: "The Alpstadt Lifestyle Hotel in Bludenz at each end. On the trail, accommodation is provided at two mountain huts: the Lindauer Hütte and the Carschinahütte, both offering dorm beds, dinner and breakfast."
   food: "Both huts serve dinner and breakfast, and will make you a packed lunch for the next day if you ask the evening before. On day 1, ask the Douglasshütte at the top of the cable car to prepare you sandwiches for lunch before you set off."
-  kit: "A [hut sleeping bag liner](product:naturehike-liner), warm and wet weather kit, and plenty of sun protection, as the route is very exposed and I got sunburnt on the first day. You'll also need [boots](product:scarpa-terra-gtx) or trail trainers, water bottles and cash in euros."
+  kit: "A [hut sleeping bag liner](product:naturehike-liner), warm and wet weather kit, and plenty of sun protection, as there's very little shade on the route and I got sunburnt on the first day. You'll also need [boots](product:scarpa-terra-gtx) or trail trainers, water bottles and cash in euros."
   maps: "The route is well signed, but load the GPX on your phone or [watch](product:garmin-instinct-e) and carry a paper map as a backup. The [Kompass 032 hiking map](product:kompass-032) (1:25,000) covers the whole loop."
   tip: "Take lunch and snacks for day 1."
 ---
@@ -111,7 +111,7 @@ From the Lindauer Hütte, the path heads up through pine forest above the Gauert
 
 {{< photo src="forest_start.jpg" alt="Hiking away along a path through pine forest on the hillside above the Gauertal" caption="Setting off from the Lindauer Hütte into the forest on day 2." >}}
 
-The ridge leads up to the Schwarze Scharte ("black notch"), the highest point of the day at about 2,300 m. The last 100 m or so before the top are exposed, with some loose rock and a steep drop to one side. Despite this, it's a short section and it isn't technical or especially narrow. There's a fixed metal wire to hold onto as you make your way through, so just go at your own pace. I never felt worried crossing it, but as far as I know there's no way round it on this route, so bear that in mind if you're uneasy with heights. We crossed in thick fog, and the dark, jagged pinnacles around the Schwarze Scharte kept looming out of the mist, which gave the whole ridge an eerie, otherworldly feel. We stopped there for a lunch break and ate the packed lunch the Lindauer Hütte had made us.
+The ridge leads up to the Schwarze Scharte ("black notch"), the highest point of the day at about 2,300 m. The last 100 m or so before the top are exposed, with some loose rock and a steep drop to one side. Despite this, it's a short section and it isn't technical or especially narrow. There's a fixed metal wire to hold onto as you make your way through, so just go at your own pace. I never felt worried crossing it, but as far as I know there's no way round it on this route, so bear that in mind if you're uneasy with heights. We crossed in thick fog, which hid the drop off to the side, so expect to see further down on a clear day. The dark, jagged pinnacles around the Schwarze Scharte kept looming out of the mist, which gave the whole ridge an eerie, otherworldly feel. We stopped there for a lunch break and ate the packed lunch the Lindauer Hütte had made us.
 
 {{< photo src="cam_fixed_rope.jpg" alt="A hiker on an exposed rocky ridge path with a fixed metal wire" caption="The fixed metal wire on the exposed section of the ridge." >}}
 
@@ -129,7 +129,7 @@ On the other side, drop down to the Tilisunahütte, another mountain hut, by the
 
 {{< photo src="drone_day2_cave.jpg" alt="A large cave mouth in a grey limestone wall, with paths winding up to it" caption="A cave in the Sulzfluh on day 2." >}}
 
-{{< photo src="carschina_below.jpg" alt="The Carschinahütte on a rocky knoll above boulder-strewn meadow, under a blue sky" caption="The last climb up to the Carschinahütte, perched on its rocky knoll." >}}
+{{< photo src="carschina_below.jpg" alt="The Carschinahütte on a rocky knoll above boulder-strewn meadow, under a blue sky" caption="The last uphill stretch to the Carschinahütte, perched on its rocky knoll." >}}
 
 ### Day 3: The Prättigauer Höhenweg back to Lake Lünersee
 
@@ -141,7 +141,7 @@ The scenery on this day was my favourite of the trip. The path, the Prättigauer
 
 {{< photo src="cam_day3_walls.jpg" alt="A hiker on a grassy path below a long wall of jagged grey peaks" caption="A wall of grey pinnacles rising above the Prättigauer Höhenweg." >}}
 
-Day 3 is gentle and mostly level, through open alpine meadows, with cattle grazing on the slopes and the sound of their bells drifting across the hillside.
+It's a gentle day of hiking through open alpine meadows, with cattle grazing on the slopes and the sound of their bells drifting across the hillside.
 
 {{< photo src="drei_turme.jpg" alt="The limestone peaks of the Rätikon from the Swiss side" caption="Open alpine meadows on the Prättigauer Höhenweg." >}}
 
@@ -219,7 +219,7 @@ The Rätikon High Trail was one of my favourite trips of 2026. There wasn't one 
 
 Getting to the start of the trail from Zurich airport was incredibly easy, and everything was well connected. The only hiccup was a delay on the way out. We travelled during a heatwave that broke Switzerland's June temperature record. Due to the adverse and unusually hot conditions, our train was delayed, stuck on the tracks at Hard-Fussach station, just over the Austrian border, for over two hours. The heat also brought with it the constant threat of thunderstorms and lightning: on each day, the storms gradually built in the late afternoon and broke in the evening.
 
-Our one big mistake came on day 1. After breakfast at the hotel, we arrived at Lake Lünersee to realise we hadn't packed any food for lunch. We had the Douglasshütte make us some sandwiches, but they turned out smaller than we expected. After about 13 km and 800 m of ascent, including the Schafgafall, we were depleted by the time we reached the Lindauer Hütte. The heat didn't help, and with so little shade I got sunburnt on the first day. Towards the end of the day, a storm was chasing us down the valley: the sky darkened behind us, thunder roared and lightning flashed over the peaks. Reaching the hut was a relief, and we were glad to stop for the day for rest, food, a beer and a good night's sleep. We made it inside just before the storm broke, and as we ate dinner the thunder was startlingly loud.
+Our one real mistake came on day 1. After breakfast at the hotel, we arrived at Lake Lünersee to realise we hadn't packed any food for lunch. We had the Douglasshütte make us some sandwiches, but they turned out smaller than we expected. After about 13 km and 800 m of ascent, including the Schafgafall, we were depleted by the time we reached the Lindauer Hütte. The heat didn't help, and with so little shade I got sunburnt on the first day. Towards the end of the day, a storm was chasing us down the valley: the sky darkened behind us, thunder roared and lightning flashed over the peaks. Reaching the hut was a relief, and we were glad to stop for the day for rest, food, a beer and a good night's sleep. We made it inside just before the storm broke, and as we ate dinner the thunder was startlingly loud.
 
 On day 2, fog rolled over the Bilkengrat, the narrow rocky ridge on the way to the Carschinahütte, as we crossed and hid most of the drop. The short exposed section with the metal wire really wasn't that bad. Another storm built up in the afternoon, and again we only just beat it to the hut. That night at the Carschinahütte we had a dinner of pasta with bacon, or "mit Fleisch", as they said.
 

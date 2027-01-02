@@ -53,11 +53,11 @@ One night. Take the Friday or the Monday off and you'll have the rest of the wee
 <li><strong>Late morning:</strong> drive in. It’s about five hours from London.</li>
 <li><strong>Mid to late afternoon:</strong> start hiking. The hike up takes about two hours.</li>
 <li><strong>Sunset:</strong> pitch at Twr y Fan Foel, eat and watch the light go.</li>
-<li><strong>Sunrise:</strong> get up early to watch a dramatic sunrise, with the clag clinging to the valleys below.</li>
+<li><strong>Sunrise:</strong> get up early to watch a dramatic sunrise, with the clag (low cloud) clinging to the valleys below.</li>
 <li><strong>Early morning:</strong> pack up and head down. You can be back at the car by 9am.</li>
 </ul>
 
-Aim to start at least three hours before sunset. The hike is much tougher if you're rushing to beat the light, as you won't give yourself time for short breaks.
+Aim to start at least four hours before sunset. The hike is much tougher if you're rushing to beat the light, as you won't give yourself time for short breaks.
 
 ## Getting there and parking
 
@@ -73,9 +73,9 @@ The last few miles are narrow single track lanes with limited visibility and onl
 
 {{< photo src="picws_du_up.jpg" alt="The gravel trail leading away from the car park" caption="The gravel track out of the car park, heading towards Fan Foel (781m) and Picws Du (749m)." >}}
 
-**1. Car park to the reservoir (0.5 miles).** Follow the gravel track uphill out of the car park. It climbs steadily to a small water reservoir.
+**1. Car park to the reservoir (0.5 miles).** Follow the gravel track uphill out of the car park. It rises steadily to a small water reservoir.
 
-**2. Leave the track for the grass path, then follow it to the foot of the steep path (1.3 miles).** A short distance past the reservoir, a fainter grass path branches off the gravel track towards Fan Foel and Picws Du, the second and third highest peaks on the Black Mountain. This turn is easy to miss. Carry straight on and you'll be heading for the lake, Llyn y Fan Fach.
+**2. Along the grass path to the foot of the ridge (1.3 miles).** A short distance past the reservoir, a fainter grass path branches off the gravel track towards Fan Foel and Picws Du, the second and third highest peaks on the Black Mountain. This turn is easy to miss. Carry straight on and you'll be heading for the lake, Llyn y Fan Fach.
 
 **3. Up to the ridgeline (0.2 miles, about 160 ft).** The grass path leads to a narrow, steep path that winds sharply up between Picws Du and Fan Foel, topping out at about 2,160 ft (660m). It's short but steep. I found this section tough going, as I'd started late and was rushing against the sunset. Halfway up, I stopped for a short water break and took a moment to admire the view of the valley below and of Fan Foel directly opposite.
 
@@ -95,7 +95,7 @@ I pitched at **Twr y Fan Foel**, just left of the summit, on the ridgeline overl
 
 Another option is the far side of Fan Foel, looking out towards Picws Du and Llyn y Fan Fach. I didn't camp there, but it would make a more dramatic pitch, though it's closer to the main trail.
 
-The ridge is exposed, so peg everything out properly. On a windy night, expect the tent to rattle and not much sleep. Pitch a little further back from the edge than I did. When I reviewed the drone footage, there was noticeable soil erosion near my tent.
+The ridge is exposed, so peg everything out properly. On a windy night, expect the tent to rattle and not much sleep. Pitch a little further back from the edge than I did. When I looked back at my drone footage, I noticed soil erosion near my tent.
 
 {{< photo src="drone_008.jpg" alt="A tiny tent on the ridge next to an eroded red edge" caption="Pitched on the ridge for the night, with the moorland stretching away behind." >}}
 
@@ -117,7 +117,7 @@ There are two ways back. Both start by following the ridgeline round to the summ
 
 {{< photo src="fan_foel.jpg" alt="Fan Foel at sunrise" caption="Fan Foel (781m) at sunrise, a subsidiary peak of Fan Brycheiniog." wide="true" >}}
 
-**Quickest: back the way you came.** Retrace your steps down the steep path between the two peaks, across the grass and back onto the gravel track to the car park. This is the way I came down. My full route, with the walk on to the camp and round over Fan Foel in the morning, came to 8.7 km.
+**Quickest: back the way you came.** Retrace your steps down the steep path between the two peaks, across the grass and back onto the gravel track to the car park. This is the way I came down. My full route, with the hike on to the camp and round over Fan Foel in the morning, came to 8.7 km.
 
 **Best, if you have time: over Picws Du.** Carry on over the summit of Picws Du and down to Llyn y Fan Fach, where you pick up the gravel track back to the car park. It's a more varied way down, and the one I'd take with more time.
 
@@ -137,13 +137,13 @@ There are two ways back. Both start by following the ridgeline round to the summ
 
 ## When to go
 
-May to September is best. It gives you the best chance of good weather, long evenings, milder nights and a clear sunrise. Midsummer means a very early alarm for sunrise but the most daylight for the climb.
+May to September is best. It gives you the best chance of good weather, long evenings, milder nights and a clear sunrise. Midsummer means a very early alarm for sunrise but the most daylight for the hike.
 
 ## What to pack for a wild camp
 
 You don't need much for one night, but a few things matter more on this hike than usual:
 
-- **Water.** I carried two litres and didn't fill up anywhere on the route, so bring everything you need for the hike, dinner and breakfast, and extra in hot weather. I took an 0.8 L Ecozen flask and a 58 Pattern bottle.
+- **Water.** I carried two litres and didn't fill up anywhere on the route, so bring all the water you need for the hike, dinner and breakfast, and extra in hot weather. I took an 0.8 L Ecozen flask and a 58 Pattern bottle.
 - **A tent.** I used the {{< product "naturehike-cloud-up-pro" >}} (1.53 kg).
 - **Sleep kit, plus hand warmers.** I used a Simond 5°C sleeping bag and inflatable mat. It can be chilly on the ridge overnight, even in summer, so I put {{< product "hand-warmers" "hand warmers" >}} in the bag to keep warm.
 - **A cooking system.** Any small stove or cooking setup will do.
