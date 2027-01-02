@@ -32,7 +32,7 @@ plan:
 
 The Rätikon is a range of limestone mountains straddling the border between Austria and Switzerland, with the Austrian valleys of Vorarlberg on one side and Switzerland's Prättigau valley on the other. Over the course of three days, this hike takes you across the border from Austria into Switzerland and back again, through a dramatic and varied landscape of lakes, imposing limestone peaks and open alpine pastures. Along the way you stay in mountain huts on both sides of the border, which offer food and accommodation.
 
-The loop starts and finishes at Lake Lünersee, a turquoise lake above the village of Brand that you reach by cable car. Once you've arrived at Lake Lünersee, no further transport is needed on the route: the whole trail can be completed on foot along clear, well marked paths. If you've never done an Alpine hut to hut trip, this is a great option, but you'll need a high level of fitness. You'll want to be comfortable hiking for six to eight hours a day across some steep uphill and downhill sections, but you don't need any climbing experience.
+The loop starts and finishes at Lake Lünersee, a turquoise lake above the village of Brand that you reach by cable car. Once you've arrived at Lake Lünersee, no further transport is needed on the route: the whole trail can be completed on foot along clear, well marked paths. If you've never done an Alpine hut to hut trip, this is a great option, but you'll need a high level of fitness, as you'll be hiking for six to eight hours a day across some steep uphill and downhill sections. You don't need any climbing experience.
 
 {{< before >}}
 - **Book the huts early.** You'll stay in two mountain huts, the Lindauer Hütte and the Carschinahütte. Both have a limited number of beds and summer is the busy hiking season, so weekends can be fully booked months in advance. You'll find how to book each one in the [Booking the huts](#booking-the-huts) section below.
@@ -141,19 +141,19 @@ The scenery on this day was my favourite of the trip. The path, the Prättigauer
 
 {{< photo src="cam_day3_walls.jpg" alt="A hiker on a grassy path below a long wall of jagged grey peaks" caption="A wall of grey pinnacles rising above the Prättigauer Höhenweg." >}}
 
-It's a gentle, mostly level day through open alpine meadows, with cattle grazing on the slopes and the sound of their bells drifting across the hillside.
+Day 3 is gentle and mostly level, through open alpine meadows, with cattle grazing on the slopes and the sound of their bells drifting across the hillside.
 
 {{< photo src="drei_turme.jpg" alt="The limestone peaks of the Rätikon from the Swiss side" caption="Open alpine meadows on the Prättigauer Höhenweg." >}}
 
 Towards the end, the path heads uphill one last time to a gap in the ridge on the Austrian border, and suddenly the whole of Lake Lünersee is laid out below you.
 
+{{< photo src="drone_lunersee.jpg" alt="The turquoise Lünersee from above, surrounded by green slopes and grey peaks" caption="Lake Lünersee from the ridge on the Austrian border, nearly back where we started." wide="true" >}}
+
 {{< photo src="drone_towers_1.jpg" alt="Jagged grey limestone towers with green ridges and mountains behind" caption="Rock towers on the ridge above the Lünersee, near the end of day 3." >}}
 
 {{< photo src="drone_towers_6.jpg" alt="Jagged grey limestone towers with green ridges and mountains behind" caption="Looking past the rock to a pointed green peak." >}}
 
-{{< photo src="drone_lunersee.jpg" alt="The turquoise Lünersee from above, surrounded by green slopes and grey peaks" caption="Lake Lünersee from the ridge on the Austrian border, nearly back where we started." wide="true" >}}
-
-From there it's a short descent back to the lake and the cable car. The last cable car down leaves at 5pm, so keep an eye on the time.
+From the gap in the ridge, it's a short descent back to the lake and the cable car. The last cable car down leaves at 5pm, so keep an eye on the time.
 
 {{< photo src="cam_cows_1.jpg" alt="Cows by a water trough at a farm with a turquoise lake behind" caption="Cows at the Alpe Lünersee, back at the lake at the end of day 3." >}}
 
